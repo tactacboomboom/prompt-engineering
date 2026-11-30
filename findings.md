@@ -42,6 +42,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Aucun contrat de séance : le but écrit était seulement celui du kernel. « Terminé » annoncé sans le bilan face à `but.md`.
 - N1 soumis à l'accord avec une erreur de compte que le contrôle par script ne pouvait pas voir : relire les nombres et le sens avant de demander l'accord.
 
+### Ratés de la séance F (2026-11-30)
+- Clôture lancée sans avoir répondu à la question de l'utilisateur sur l'accès aux artifacts : répondre d'abord, clôturer ensuite.
+- Alerte donnée dans le brief sans lire `.gitignore` (fausse), et contrat annoncé après une relecture partielle : vérifier avant d'annoncer.
+- Commit parti alors que le contrôle du privé avait renvoyé un échec (mot banal, sans conséquence) : le script comptait sur `set -e`, qui n'a pas arrêté. Enchaîner par `&&` ou séparer contrôle et commit en deux appels, et lire le résultat entre les deux.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
