@@ -1,1 +1,2 @@
 date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,lines_del,sub_n,sub_total,pre_hooks,post_hooks,n_fanout,measure_point,end_time,notes,heuristic_violations,ctx_pct_at_close,start_time,active_min
+2026-11-30,0,prompt-engineering,32.89,77,150,84,168,1987,0,0,13,15,15,0,avant_queue,,api_min saisi a la main depuis la status bar; chrono non trouve,,84,,

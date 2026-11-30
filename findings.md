@@ -12,6 +12,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 | Consignes d'accès incomplètes pour les agents | recherches hors du périmètre prévu | écrire les interdits avant le premier lancement |
 | Simplification trop forte ensuite | `prompts/`, licence et nommage oubliés | relire les sources avant de dire « rien d'autre à créer » |
 
+### Ratés constatés à la clôture (2026-11-30)
+- Aucun but écrit dans un fichier en début de séance : la demande a été traduite dans la conversation seulement.
+- Commande suivante lancée après un contrôle qui n'avait pas tourné : `workspace.json` d'Obsidian publié, puis retiré (il reste dans l'historique). Arrêter le script au premier échec avant de publier (`set -e`).
+- Clôture à 84 % de contexte, au-dessus de la cible de 70 %.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
