@@ -47,6 +47,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Alerte donnée dans le brief sans lire `.gitignore` (fausse), et contrat annoncé après une relecture partielle : vérifier avant d'annoncer.
 - Commit parti alors que le contrôle du privé avait renvoyé un échec (mot banal, sans conséquence) : le script comptait sur `set -e`, qui n'a pas arrêté. Enchaîner par `&&` ou séparer contrôle et commit en deux appels, et lire le résultat entre les deux.
 
+### Ratés de la séance G (2026-11-30)
+- Clôture à 88 % pour 60 % prévus : status bar refusée deux fois par l'utilisateur, et l'IA a continué sans autre repère. Sans mesure, proposer la clôture après N4.
+- Comptes rendus trop longs à chaque point d'arrêt : l'utilisateur lisait en diagonale. Donner fait, reste, décision en quelques lignes.
+- Première écriture de N1 perdue dans un heredoc mal fermé, et une citation corrigée sans le vouloir : écrire les longs textes avec l'outil d'écriture, copier les citations depuis la source.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
