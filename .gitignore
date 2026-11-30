@@ -8,7 +8,7 @@ CLAUDE.local.md
 .claude/settings.local.json
 
 # Obsidian : fichiers ouverts et disposition de l'écran
-.obsidian/workspace*.json
+**/.obsidian/workspace*.json
 
 # Système
 .DS_Store
