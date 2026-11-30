@@ -27,6 +27,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - « Décomposition complète » annoncée avec un bilan limité à cocher des critères : l'utilisateur a dû demander l'analyse face à `but.md`. Relire le but en entier avant de dire « fini ».
 - Des déductions de la décomposition présentées comme venant de la source, invisibles pour les critères du contrat (présence de fichiers et de statuts) : marquer ce qui est déduit.
 
+### Ratés de la séance C (2026-11-30)
+- Essai de la décomposition raté (2 oui sur 6) : résumer perd les personnes, les disciplines, les phrases à retenir et les messages de l'humain. Dire à l'avance ce que la décomposition doit conserver, et tester avant de dire « écrit ».
+- Aucun seuil ne s'est déclenché : clôture à 88 % pour 60 % prévus, et notes séparées pour deux blocs sur quatre. Demander la status bar avant d'écrire N2, pas à la fin.
+- Agent de vérification : 68 000 tokens pour 20 000 à 40 000 annoncés, estimation non calée sur un coût déjà mesuré. Reprendre le dernier coût réel.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
