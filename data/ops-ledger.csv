@@ -1,0 +1,1 @@
+date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,lines_del,sub_n,sub_total,pre_hooks,post_hooks,n_fanout,measure_point,end_time,notes,heuristic_violations,ctx_pct_at_close,start_time,active_min

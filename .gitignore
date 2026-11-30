@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Réglages propres à une machine
+CLAUDE.local.md
+.claude/settings.local.json
+
+# Obsidian : fichiers ouverts et disposition de l'écran
+.obsidian/workspace*.json
+
+# Système
+.DS_Store
+Thumbs.db

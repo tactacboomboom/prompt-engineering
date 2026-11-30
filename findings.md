@@ -1,0 +1,37 @@
+# Findings
+Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, avec la date.
+
+## Erreurs de la séance de cadrage (2026-11-30)
+| Erreur | Effet | À faire à la place |
+|---|---|---|
+| 12 agents prévus, sans coût annoncé | une fenêtre d'usage de 5 h épuisée, la suivante entamée à 71 %, rien de construit | chiffrer avant de lancer, commencer par un essai court |
+| Juges sans borne sur le périmètre | de nouveaux défauts à chaque tour, jusqu'à un blocage sur la *définition* de « conforme » | juger le résultat contre la demande, rien d'autre |
+| Comptes rendus dans le vocabulaire des agents | l'utilisateur a perdu le fil et l'intention | dire ce qui change pour l'utilisateur, en mots simples |
+| Conclusions d'agents relayées avant vérification | plusieurs annonces à rectifier ensuite | annoncer après vérification |
+| Gabarit de l'utilisateur résumé dans un contrat | une rubrique perdue | citer la source, ne pas la résumer |
+| Consignes d'accès incomplètes pour les agents | recherches hors du périmètre prévu | écrire les interdits avant le premier lancement |
+| Simplification trop forte ensuite | `prompts/`, licence et nommage oubliés | relire les sources avant de dire « rien d'autre à créer » |
+
+## Architecture de dossier
+- Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
+- Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
+- `CLAUDE.md` : moins de 200 lignes, seulement ce que Claude ne peut pas déduire du dossier. C'est une consigne, pas une garantie : une obligation stricte passe par un hook ou une règle `deny`.
+- Un `CLAUDE.md` parent est hérité ; un `.claude/settings.json` parent ne l'est pas.
+- Repris des audits : `prompts/`, un concept par fichier, préfixe `NN_`, arbre commenté dans le README, licence MIT.
+- Écarté : README en 11 sections et hooks Python (pas de code ici) ; « pas de `.claude/settings.json` dans le repo » (Claude Code prévoit ce fichier).
+
+## Audits : points signalés périmés au 2026-11-30
+Contrôle partiel sur la doc officielle : revérifier avant usage.
+- `version` dans l'en-tête d'un `SKILL.md`.
+- Prefill : pré-remplir le début de la réponse de Claude.
+- Champs d'un sous-agent : seuls `name` et `description` sont requis.
+- Dossier `commands/` : fusionné avec les skills.
+
+## À créer seulement si le besoin arrive
+| Si… | Alors… |
+|---|---|
+| un skill | `.claude/skills/<nom>/SKILL.md`, puis `scripts/`, `references/`, `assets/` au besoin |
+| des tests de skill | `evals/` |
+| des appels à l'API | `.env.example` et `requirements.txt` |
+| du code | un dossier au nom explicite et `tests/` |
+| beaucoup de prompts | `registry.yaml` (titre, description, tags) |
