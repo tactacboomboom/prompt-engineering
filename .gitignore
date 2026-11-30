@@ -13,3 +13,7 @@ CLAUDE.local.md
 # Système
 .DS_Store
 Thumbs.db
+
+# Vault privé : seuls les réglages Obsidian sont suivis
+/PROMPT ENGINEERING/*
+!/PROMPT ENGINEERING/.obsidian/

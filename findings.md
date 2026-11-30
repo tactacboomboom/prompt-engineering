@@ -17,6 +17,16 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Commande suivante lancée après un contrôle qui n'avait pas tourné : `workspace.json` d'Obsidian publié, puis retiré (il reste dans l'historique). Arrêter le script au premier échec avant de publier (`set -e`).
 - Clôture à 84 % de contexte, au-dessus de la cible de 70 %.
 
+### Ratés de la séance A (2026-11-30)
+- `but.md` marqué « validé » alors que plusieurs passages n'avaient pas été relus par l'utilisateur : montrer le texte final exact avant d'écrire « validé ».
+- Contrôle à l'aveugle du contrat sauté à l'ouverture, faute d'accord sur son coût : annoncer le coût dès la première question, et noter « sauté ».
+- Conseil changé en route (petite conversation d'abord, puis la mère d'abord) : relire le premier conseil avant d'en donner un second.
+
+### Ratés de la séance B (2026-11-30)
+- Contrat écrit autour de « la mère » avant la réponse de l'utilisateur, alors que le fichier déposé en était un autre : confirmer l'objet avant d'écrire le contrat.
+- « Décomposition complète » annoncée avec un bilan limité à cocher des critères : l'utilisateur a dû demander l'analyse face à `but.md`. Relire le but en entier avant de dire « fini ».
+- Des déductions de la décomposition présentées comme venant de la source, invisibles pour les critères du contrat (présence de fichiers et de statuts) : marquer ce qui est déduit.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
