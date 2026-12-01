@@ -57,6 +57,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Patch de skill proposé en séance contaminée, sans intention précisée, alors que l'utilisateur constatait seulement qu'il faudrait le mettre à jour. Ne jamais patcher un skill en ligne ; un constat n'est pas une demande.
 - Résultats montrés sans leurs listes, donc impossibles à juger ; et status bar jamais demandée : clôture à 72 % pour 70 % prévus.
 
+### Ratés de la séance L (2026-12-01)
+- « Rien n'est écarté » jugé tenu par l'auteur, alors qu'une partie du contenu n'était que renvoyée à des lignes : contrôler par script que chaque ligne de la source se retrouve dans la décomposition, avant d'écrire « fait ».
+- Reproches et absences écrits contre une source sans relecture croisée (un reproche faux, 57 codes pris pour 78) : relire chaque reproche contre la source, comme en I, avant de le soumettre.
+- Clôture à 85 % pour 70 % prévus : la status bar, refusée par l'utilisateur, n'a pas été remplacée par un autre repère, malgré la leçon de G ; arrêt proposé après N4, puis le travail complet et deux agents dans la même séance.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
