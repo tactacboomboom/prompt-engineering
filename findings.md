@@ -62,6 +62,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Reproches et absences écrits contre une source sans relecture croisée (un reproche faux, 57 codes pris pour 78) : relire chaque reproche contre la source, comme en I, avant de le soumettre.
 - Clôture à 85 % pour 70 % prévus : la status bar, refusée par l'utilisateur, n'a pas été remplacée par un autre repère, malgré la leçon de G ; arrêt proposé après N4, puis le travail complet et deux agents dans la même séance.
 
+### Ratés de la séance M (2026-12-01)
+- Chiffres et schéma présentés comme un fait avant vérification, et mot « cité » non défini : c'est l'utilisateur qui a demandé un agent, puis le sens de « cité ». Définir la mesure avant de donner le chiffre.
+- Réponses longues, tableaux et formulation d'intention proposés sans demande, critères 2 et 3 du contrat oubliés en route : relire le contrat avant chaque nouvelle question.
+- Clôture à 84 % pour 70 % prévus : status bar demandée au dernier moment, comme en C, E, G, J et L. Quatre agents, 237 963 tokens ; estimation dépassée deux fois (un agent, puis le total des trois derniers).
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
