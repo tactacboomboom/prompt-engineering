@@ -67,6 +67,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Réponses longues, tableaux et formulation d'intention proposés sans demande, critères 2 et 3 du contrat oubliés en route : relire le contrat avant chaque nouvelle question.
 - Clôture à 84 % pour 70 % prévus : status bar demandée au dernier moment, comme en C, E, G, J et L. Quatre agents, 237 963 tokens ; estimation dépassée deux fois (un agent, puis le total des trois derniers).
 
+### Ratés de la séance N (2026-12-01)
+- Trop de texte, de tableaux et de schémas : « j'en peux plus », malgré les leçons de G et M. Une idée, un exemple concret, puis s'arrêter.
+- Nom privé écrit dans `bilan-N.md` via une citation, vu à la relecture : passer le contrôle des noms avant d'écrire une citation, pas après.
+- Termes définis à la place de l'utilisateur (« sans enjeu ») et exemple faux pour l'étape 3 (étapes 1 et 2 sautées) : c'est l'utilisateur qui l'a vu. Dérouler l'exemple depuis l'étape 0.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.

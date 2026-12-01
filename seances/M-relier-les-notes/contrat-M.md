@@ -1,6 +1,6 @@
 # Contrat de la séance M (2026-12-01)
 
-État : objet et critères acceptés par l'utilisateur (« go »). Texte final non encore relu.
+État : objet et critères acceptés par l'utilisateur (« go »). Texte final relu en séance N, accepté par l'utilisateur (« c'est bon ») après une correction : la coupure à L111 ne vaut que pour une conversation.
 
 ## Objet
 Définir comment relier les notes de `1 - CONVERSATIONS` et `2 - CONCEPTS`. La séance cadre seulement : aucune note n'est modifiée.
@@ -18,7 +18,7 @@ Usage, mots de l'utilisateur : « on ne mécanise pas ce qu'on a pas compris. Et
 - Idée : un vault par séance (fichiers créés et modifiés, liens) pour voir tout de suite ce qui est fait.
 
 ## Types et comptage
-- Décidé par l'utilisateur : une conversation compte dans les deux types et se coupe en deux, à L111 de son `raw.md` : application avant, méthode à partir de L111.
+- Décidé par l'utilisateur : une seule conversation compte dans les deux types (son nom est en mémoire privée). Elle se coupe à L111 de son `raw.md` : application avant, méthode à partir de L111. Cela ne vaut que pour elle.
 - Proposé par l'IA, non contesté, non confirmé : deux conversations « méthode », deux « application », un dossier de fiches hors types.
 - Proposé par l'IA : un concept compte 1 par conversation (le dossier entier) où la décomposition l'a rattaché. Ce n'est pas une mesure de la présence de l'idée dans le texte.
 
