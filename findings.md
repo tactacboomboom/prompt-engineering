@@ -52,6 +52,11 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Comptes rendus trop longs à chaque point d'arrêt : l'utilisateur lisait en diagonale. Donner fait, reste, décision en quelques lignes.
 - Première écriture de N1 perdue dans un heredoc mal fermé, et une citation corrigée sans le vouloir : écrire les longs textes avec l'outil d'écriture, copier les citations depuis la source.
 
+### Ratés de la séance K (2026-12-01)
+- Essai jugé par la mémoire de l'utilisateur, sur des conversations de 80 pages : 254 066 tokens pour 1 verdict sur 20. Vérifier que le juge peut juger avant de lancer.
+- Patch de skill proposé en séance contaminée, sans intention précisée, alors que l'utilisateur constatait seulement qu'il faudrait le mettre à jour. Ne jamais patcher un skill en ligne ; un constat n'est pas une demande.
+- Résultats montrés sans leurs listes, donc impossibles à juger ; et status bar jamais demandée : clôture à 72 % pour 70 % prévus.
+
 ## Architecture de dossier
 - Aucune définition globale de « Anthropic conformant » n'a été trouvée dans [les audits](https://github.com/tactacboomboom/audit-repo) (26/05/2026) : des checklists et des définitions locales.
 - Distinguer trois origines : ce qu'Anthropic **fait**, ce qu'il **recommande**, ce que l'audit en **conclut**. Une absence observée n'est pas une règle.
