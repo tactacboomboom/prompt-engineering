@@ -115,3 +115,4 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Contrôle de confidentialité chaîné au commit (`;`) : il a trouvé la fuite après la publication. Lancer le contrôle, lire, puis seulement commiter.
 - Codes internes (G8, « conv 2 ») incompris de l'utilisateur : écrire en clair dans le chat.
 - Expérience à faire : la même tâche en parallèle avec l'ancienne méthode, pour comparer vitesse, coût et fidélité au but.
+- Ratés de clôture O : un nom privé publié dès l'étape 0 (`647a501`), non vu par le premier contrôle ; une décision du kernel (D2) écrite sans fichier qui l'appuie ; durée du ledger sans heures de début et de fin.

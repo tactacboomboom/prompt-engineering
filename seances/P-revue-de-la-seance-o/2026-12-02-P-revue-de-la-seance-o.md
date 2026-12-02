@@ -13,13 +13,14 @@ C1 : repo public : noms de conversations et verdicts des juges hors `seances/`.
 C2 : noms et questions en clair dans le chat ; une question à la fois.
 
 [Fichiers à charger]
-`seances/O-lire-le-protocole/contrat-O.md` (état, coûts, status bars, citations), `etape6-decisions.md`, `grille-figee.md`, `findings.md` (section O).
+`seances/O-lire-le-protocole/contrat-O.md` (état, coûts, status bars, citations), `seances/O-lire-le-protocole/etape6-decisions.md`, `seances/O-lire-le-protocole/grille-figee.md`, `findings.md` (section O).
 
 [Action]
 Demander à l'utilisateur la forme de la revue de la séance O (durées et coûts par étape et par catégorie, écarts au protocole, leçons), puis la faire.
 
 [Ouvert]
 Q1 : durées par étape : relevés seulement à partir de l'étape 4 ; une durée a reculé (3h48m puis 3h11m).
-Q2 : corrections du protocole : 6e moment caché (étape 8), étape 9 trop lourde, `but.md` figé ou non.
-Q3 : `graph.json` toujours non commité.
+Q2 : corrections du protocole : 6e moment caché (étape 8), part humaine de l'étape 9 sautée en partie, `but.md` figé ou non.
+Q3 : `.obsidian/graph.json` et `.obsidian/app.json` non commités.
+Q4 : historique git public : noms de conversations depuis `647a501` (étape 0), pas seulement `513978a` ; la décision « b » ne portait que sur `513978a`.
 ---
