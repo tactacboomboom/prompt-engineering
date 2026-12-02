@@ -19,3 +19,6 @@ Appliquer le protocole IA (étapes 0 à 10, une conversation du vault, nom en m�
 - Étape 4 : faite. Grille (Opus) : 26 questions, forme vérifiée par script (0 défaut). Vérification (Haiku) : correspondance 0 écart ; 2 écarts de sens (G10, G29), 1 contradiction avec CLAUDE.md (G10, même objet). Coût : 45 078 + 51 635 = 96 713 tokens, pour 100 000 à 130 000 annoncés.
   Décisions : G10 gardé (alerte jugée fausse par l'IA : n blocs = n-1 paires ; non contredit) ; G29 : « a) » (question transformée gardée).
   Status bar en fin d'étape 4 : « 🧠 71% (141k) … 💰 $5.32  ⏱ 3h33m · api 16m ». Étapes 0 à 3 : non relevées.
+- Étape 5 : faite. 1 agent adverse (Sonnet) : 15 cas limites (`etape5-cas-limites.md`), inventés, aucune conversation lue. Coût : 49 711 tokens, pour 55 000 à 75 000 annoncés.
+- Étape 6 : faite, `etape6-decisions.md` (7 thèmes tranchés) ; grille figée `grille-figee.md` (27 questions, révisée par l'IA de séance, correspondance non revérifiée par un agent).
+  Status bar en fin d'étape 5 : « 🧠 77% (154k) ⚠ … 💰 $6.15  ⏱ 3h48m · api 18m ».
