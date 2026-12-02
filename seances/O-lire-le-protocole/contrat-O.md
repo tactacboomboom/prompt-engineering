@@ -41,4 +41,5 @@ Appliquer le protocole IA (étapes 0 à 10, une conversation du vault, nom en m�
   Status bar de clôture : « 🧠 112% (224k) ⚠ … 💰 $15.98  ⏱ 7h18m · api 41m ». Coût des agents (étapes 1 à 8) : 1 356 359 tokens.
   Phrase de l'utilisateur à la clôture (appui du kernel D2) : « Mais j'ai capté la méta genre sur un autre projet quand on arrive à l'étape 10 on fait un genre de refinement et on relance le protocole. »
 - Clôture (prompt de l'utilisateur), status bar : « 🧠 115% (230k) ⚠ … 💰 $16.28  ⏱ 7h26m · api 42m ». Vérification à l'aveugle : PASSE AVEC RÉSERVES, 6 écarts (`verif-cloture-2026-12-02.md`) ; corrigés : 1, 2, 4, 6. Non corrigés : 3 (historique git, décision de l'utilisateur), 5 (ligne du ledger sans heures : le ledger ne se modifie pas).
+- Après la clôture (ajout d'un sujet à analyser dans le kernel de P), status bar : « 🧠 119% (238k) ⚠ … 💰 $17.54  ⏱ 8h25m · api 45m ».
   Correction de l'incident : un nom de conversation était déjà publié en `647a501` (étape 0), pas seulement en `513978a`.
