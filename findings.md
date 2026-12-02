@@ -52,6 +52,16 @@ Erreurs à ne pas répéter et faits appris. Ajouter en bas de chaque section, a
 - Comptes rendus trop longs à chaque point d'arrêt : l'utilisateur lisait en diagonale. Donner fait, reste, décision en quelques lignes.
 - Première écriture de N1 perdue dans un heredoc mal fermé, et une citation corrigée sans le vouloir : écrire les longs textes avec l'outil d'écriture, copier les citations depuis la source.
 
+### Ratés de la séance I (2026-12-01)
+- Contrat donné seulement dans le chat, aucun fichier de but : la clôture n'a rien d'écrit au départ à comparer. Écrire le contrat dans un fichier dès le « go », même s'il fait cinq lignes.
+- Contrat promettant un bilan et des concepts tout en prévoyant de ne pas tenir : limiter le résultat attendu à ce qui tient dans la séance.
+- Une « erreur de la source » mal appuyée écrite dans N1, retirée après coup ; et le contrôle par script ne porte que sur les mots cités : relire chaque accusation avant de l'écrire.
+
+### Ratés de la séance J (2026-12-01)
+- Absences écrites sans avoir tout lu (« aucun essai », « aucun taux mesuré », « les juges ont validé » recopié de N2) : lire aussi les artifacts joints, ou écrire « non trouvé dans ce qui a été lu ».
+- Conseils donnés sans demander l'usage (3 termes en attente, 3 notes laissées) : l'utilisateur veut compter les conversations par concept. Demander à quoi servira le résultat avant de conseiller d'écarter.
+- Clôture à 84 % pour 70 % prévus, une étape faite sans status bar ; agent de contrôle à 103 179 tokens pour environ 70 000 annoncés. Partir du dernier coût réel, puis ajouter une marge.
+
 ### Ratés de la séance K (2026-12-01)
 - Essai jugé par la mémoire de l'utilisateur, sur des conversations de 80 pages : 254 066 tokens pour 1 verdict sur 20. Vérifier que le juge peut juger avant de lancer.
 - Patch de skill proposé en séance contaminée, sans intention précisée, alors que l'utilisateur constatait seulement qu'il faudrait le mettre à jour. Ne jamais patcher un skill en ligne ; un constat n'est pas une demande.
