@@ -1,0 +1,25 @@
+--- KERNEL /goedel · 2026-12-02 · prompt-engineering ---
+
+[Contexte]
+Projet : extraire de conversations privées une méthode qui mécanise une intention humaine. Séance O finie : premier tour du protocole IA (étapes 0 à 9) appliqué en bootstrap au but « blocs Q/R » ; 6 sommaires écrits dans le vault. Étape 10 non faite, par décision de l'utilisateur (parenthèse, sommaires lus par l'IA).
+
+[Décisions]
+D1 : pas de nouveau cycle sur les sommaires. Raison : « On a pas besoin que les sommaires ainsi créé soient parfait. »
+D2 : sur un autre projet, l'étape 10 devient un « refinement » qui relance le protocole. Raison : constat de l'utilisateur.
+D3 : la status bar mesure, elle ne déclenche pas la clôture ; l'utilisateur décide. Raison : sa demande (mémoire).
+
+[Contraintes]
+C1 : repo public : noms de conversations et verdicts des juges hors `seances/`.
+C2 : noms et questions en clair dans le chat ; une question à la fois.
+
+[Fichiers à charger]
+`seances/O-lire-le-protocole/contrat-O.md` (état, coûts, status bars, citations), `etape6-decisions.md`, `grille-figee.md`, `findings.md` (section O).
+
+[Action]
+Demander à l'utilisateur la forme de la revue de la séance O (durées et coûts par étape et par catégorie, écarts au protocole, leçons), puis la faire.
+
+[Ouvert]
+Q1 : durées par étape : relevés seulement à partir de l'étape 4 ; une durée a reculé (3h48m puis 3h11m).
+Q2 : corrections du protocole : 6e moment caché (étape 8), étape 9 trop lourde, `but.md` figé ou non.
+Q3 : `graph.json` toujours non commité.
+---

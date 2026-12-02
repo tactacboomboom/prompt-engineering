@@ -105,3 +105,13 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 | des appels à l'API | `.env.example` et `requirements.txt` |
 | du code | un dossier au nom explicite et `tests/` |
 | beaucoup de prompts | `registry.yaml` (titre, description, tags) |
+
+### Séance O (2026-12-02) : premier tour du protocole IA, en bootstrap
+- Faire tourner le protocole sur un petit but a plus appris que la lecture étape par étape (« faire est parfois plus profitable que réfléchir »).
+- Coût fixe d'un agent : environ 45 000 tokens, quel que soit le modèle ou la taille de la tâche. Estimer : agents × 45 000, plus la lecture, plus une marge. Les juges qui lisent une conversation entière coûtent 1,25 fois plus que prévu.
+- Le protocole cache un 6e moment humain (désaccords des juges à l'étape 8) ; la part de l'étape 9 a été sautée en partie (« Trop la flemme ») : P22 observé.
+- Haiku juge trop gentiment (1 « non » contre 4 pour Opus sur la même note) ; l'utilisateur a donné raison à Opus partout.
+- Trou de grille trouvé par le réel : aucune question sur la lisibilité des transitions.
+- Contrôle de confidentialité chaîné au commit (`;`) : il a trouvé la fuite après la publication. Lancer le contrôle, lire, puis seulement commiter.
+- Codes internes (G8, « conv 2 ») incompris de l'utilisateur : écrire en clair dans le chat.
+- Expérience à faire : la même tâche en parallèle avec l'ancienne méthode, pour comparer vitesse, coût et fidélité au but.

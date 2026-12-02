@@ -15,3 +15,4 @@ date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,l
 2026-12-01,L,prompt-engineering,4.62,11,162,85,169,564,0,0,5,3,3,0,avant_queue,14:28,,,85,12:43,37
 2026-12-01,M,prompt-engineering,4.71,12,82,84,167,39,4,0,7,1,1,0,avant_queue,15:54,,,84,14:29,56
 2026-12-01,N,prompt-engineering,1.46,4,69,52,105,,,0,3,1,1,0,avant_queue,,,,52,,
+2026-12-02,O,prompt-engineering,15.98,41,438,112,224,1694,4,0,23,1,1,0,avant_queue,,,,112,,
