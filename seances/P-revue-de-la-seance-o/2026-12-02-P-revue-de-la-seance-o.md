@@ -27,4 +27,5 @@ Q5 : isoler les agents fan-out : travailler dans un dossier vierge (sans CLAUDE.
 
 [Mesure]
 Dernière status bar de O : « 🧠 119% (238k) ⚠ … 💰 $17.54  ⏱ 8h25m · api 45m  Δ +1714/-4 ».
+Après compactage automatique (seuil vers 115-120 %) : « 🧠 32% (65k)  🪝 Pre8(Σ195) Post8(Σ314) Sub0(Σ27)  📚 0(Σ6)  💰 $18.01  ⏱ 9h49m · api 46m  Δ +1744/-5 ». Coût du résumé ≈ 0,47 $.
 ---
