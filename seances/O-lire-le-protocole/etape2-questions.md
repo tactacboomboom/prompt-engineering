@@ -8,7 +8,7 @@ Réponses de l'utilisateur : notées sous chaque question, mot pour mot.
 - A1. Le livrable de cette boucle : seulement l'index (compter, titrer, transitions, schéma, note), ou aussi « creuser les conversations pour répondre aux questions sur le protocole », et retrouver le détail brouillon de l'étape 3 ? [O]
   - Réponse : « a. » (seulement l'index : compter, titrer, transitions, schéma, note). Conséquence : A4 et la section H sortent de cette boucle.
 - A2. Quelles conversations : toutes, celles qui portent sur le protocole IA, ou celles qui portent sur l'étape 3 ? [O]
-  - Réponse : « a » (les 6 dossiers du vault : alterite-protocole-ia, classification-denombrement, lfi-artisanat, mecanisation-du-sens, proprietes-ia-claude-code, steppe-livre-audio).
+  - Réponse : « a » (les 6 dossiers de conversation du vault ; noms en mémoire privée).
 - A3. Une conversation = un fichier brut, un fil sur un sujet, ou plusieurs sessions réunies ? [H, O]
   - Proposé par l'IA : un dossier = un `raw.md` = une conversation. Pas de réponse : déduit, non confirmé.
 - A4. Si « répondre aux questions » est dans le livrable : quelles questions (déjà écrites, à formuler, à venir), posées par qui ? [H, O]

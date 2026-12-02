@@ -1,7 +1,7 @@
 # Contrat de la séance O (2026-12-02)
 
 ## Objet
-Appliquer le protocole IA (étapes 0 à 10, `classification-denombrement/raw.md` L545-640, dans le vault) au but `but-QR.md`, une étape à la fois. Demande de l'utilisateur : « on aura pas seulement conclu cette parenthèse des blocs de Q/R, mais on aura aussi fait un premier tour du protocole ia. »
+Appliquer le protocole IA (étapes 0 à 10, une conversation du vault, nom en mémoire privée) au but `but-QR.md`, une étape à la fois. Demande de l'utilisateur : « on aura pas seulement conclu cette parenthèse des blocs de Q/R, mais on aura aussi fait un premier tour du protocole ia. »
 
 ## Règles
 - Rien en direct : la production passe par l'étape 7, après accord sur les agents (nombre et coût).

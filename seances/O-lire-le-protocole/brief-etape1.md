@@ -1,7 +1,7 @@
 # Brief, étape 1 : faire éclater le but
 
 ## Ta tâche
-Lis un seul fichier : `C:\Users\bensa\00_MES-PROJETS\Prompt Engineering\seances\O-lire-le-protocole\but-QR.md`. Découpe ce but en ses noms et expressions-clés, et liste pour chacun les sens possibles, sous forme de questions d'ambiguïté que l'auteur du but devra trancher.
+Lis un seul fichier : `seances/O-lire-le-protocole/but-QR.md` (depuis la racine du projet). Découpe ce but en ses noms et expressions-clés, et liste pour chacun les sens possibles, sous forme de questions d'ambiguïté que l'auteur du but devra trancher.
 
 ## Permis
 - Lire `but-QR.md`.
