@@ -61,3 +61,13 @@ Note de l'IA : F35 et F38 délégués à l'IA (« à ton choix ») ; le choix n'
 
 ## Non tranchées
 - 28 questions classées DÉTAIL (`tri.md`).
+
+## Points de `but.md` contredits ou complétés par les réponses (relevé de l'IA, sans choix)
+| Dans `but.md` | Réponses |
+|---|---|
+| « au plus trois corrections », « Trois changements au plus » | F8 : aucune limite |
+| « tiré de contrat-O.md » | F26, F29, F31 : aussi les logs JSON de la session |
+| « prévu contre réel » | F22 : le prévu vient d'une norme du protocole (le v0 n'en contient aucune) |
+| « rien sur les étapes 0 à 3 » | F28, F29 : à revérifier dans les logs |
+| « Je valides ou rejettes chaque changement » | F54 : rien pour l'instant, « vue de l'esprit » |
+| (absent du but) | F9 : heuristique dans un pool · F13 : la V1 s'enchaîne · F20 : étapes observées comparées au protocole · F39, F43 : détection par script et IA indépendants |

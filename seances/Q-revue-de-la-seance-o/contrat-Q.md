@@ -9,6 +9,12 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - Arrêts de l'humain : étapes 0, 2, 6, 9, 10, et désaccords des juges à l'étape 8. Une question à la fois, en clair.
 - Commit de chaque étape avec accord. Logs publiés (décision de l'utilisateur sur Q2, 2026-12-03).
 - Clôture décidée par l'utilisateur ; status bar relevée à chaque étape.
+- Chaque production d'agent est jugée : verrou par script quand c'est possible, sinon juge isolé avec erreurs semées (clé dans la séance, invisible du juge) ; registre des verrous tenu ici, angles morts déclarés (demande de l'utilisateur, étape 1).
+- Questions et textes d'agents présentés à l'utilisateur mot pour mot, jamais réécrits en ligne ; tout ajout de l'IA dans un fichier « mot pour mot » est marqué `[IA : …]`.
+- `but.md` : seul l'utilisateur en écrit le texte ; l'IA ne propose pas de rédaction.
+
+## Prochaine action (reprise après /clear)
+Fin de l'étape 2 : l'utilisateur écrit le but v2 (points à revoir : tableau en fin de `etape2-reponses.md` et notes de l'IA) ; l'IA le met tel quel dans `but.md`, commit, puis étape 3 (critères) avec la chaîne vierge.
 
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
