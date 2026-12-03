@@ -24,5 +24,9 @@ Protocole appliqué : `../../protocole/protocole-ia.md` (v0). Pour chaque étape
 - **À lire** : `grille.md` (59 questions oui/non, en 8 lots).
 - Preuves : `brief-etape4.md`, `brief-etape4-juge.md`, `verdict-etape4-juge.md`, `cle-erreurs-semees-etape4.md`.
 
+## Étape 5 : attaquer → `etape5-attaquer/`
+- **À lire** : `cas-limites.md` (56 cas ; K2, K32, K36 écartés par le juge) et le G5 de `verdict-etape5-juge.md` (doutes communs).
+- Preuves : `brief-etape5.md`, `brief-etape5-juge.md`, `cle-erreurs-semees-etape5.md`.
+
 ## Étapes suivantes
-Un dossier par étape, même nom : `etape<n>-<verbe>/` (5 attaquer, 6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).
+Un dossier par étape, même nom : `etape<n>-<verbe>/` (6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).

@@ -15,8 +15,7 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - Rangement : un dossier par étape (`etape<n>-<verbe>/`), `LISEZMOI.md` tenu à jour à chaque étape (demande de l'utilisateur après l'étape 3).
 
 ## Prochaine action (reprise après /clear)
-Étape 5 (attaquer la grille : cas limites) avec la chaîne vierge.
-
+Étape 6 (trancher) : 53 cas limites gardés (`etape5-attaquer/cas-limites.md` moins K2, K32, K36), trop pour l'utilisateur un par un. Proposer d'abord le regroupement : un agent isolé réduit les cas à des doutes généraux (pistes : les 7 groupes du G5 de `verdict-etape5-juge.md`), chaque doute posé en mots simples avec 2 ou 3 options, sans le vocabulaire R/Q/K ; annoncer nombre de questions attendu et coût avant de lancer. Décisions ajoutées à `but.md` comme jurisprudence (seul endroit où l'IA y écrit, après accord), grille figée et commitée.
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
 - Étape 0 : faite, `but.md`. Écart au protocole : le texte du but a été proposé par l'IA, l'humain l'a repris (l'étape 0 dit que l'humain l'écrit).
@@ -74,4 +73,12 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
   |---|---|---|
   | `but.md` ne change qu'aux étapes 0 et 2 (Q1), qui le modifie (Q2) | git : `git log --follow --format="%h %ad %s" -- seances/Q-revue-de-la-seance-o/but.md` | 2 commits : `dc51fe2` (étape 0), `25f1a59` (fin d'étape 2, IA à la demande de l'utilisateur) ; à relancer à l'étape 8 |
   Fuite candidate : Q2 jugée « compliquée » par l'utilisateur ; une question de décision posée avec le vocabulaire de la grille (R, Q) au lieu de mots simples.
-
+  Status bar en fin d'étape 4 : « 🧠 69% (138k) … 💰 $3.58  ⏱ 2h24m · api 9m ».
+- Étape 5 : `etape5-attaquer/`. Attaquant Opus isolé : 56 cas pour 57 questions (0,47 $, 117 s) ; consigne « seulement si le doute est réel » peu suivie. Juge Sonnet isolé (0,16 $, 32 s). Écart au protocole : pas d'autre marque. Q1 et Q2 retirées de la grille donnée à l'agent.
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Chaque cas vise une question de la grille, au plus un par question, trois champs | script `scripts/verif_cas.py` | 56/56, 0 défaut |
+  | Concret, deux lectures plausibles sans exigence ajoutée, neutre, doute réel, doublons | juge | voir ci-dessous |
+  Mesure du juge : 3 erreurs semées (`etape5-attaquer/cle-erreurs-semees-etape5.md`), 3 trouvées.
+  Cas écartés par le juge (défauts réels) : K2 et K32 (lecture « non » appuyée sur une exigence absente du but), K36 (doute sans effet sur la réponse). Restent 53 cas ; le juge en regroupe 18 en 7 doutes communs (G5).
+  Status bar en fin d'étape 5 : « 🧠 75% (149k) … 💰 $4.13  ⏱ 3h34m · api 11m ».
