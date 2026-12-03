@@ -14,7 +14,7 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - `but.md` : seul l'utilisateur en écrit le texte ; l'IA ne propose pas de rédaction.
 
 ## Prochaine action (reprise après /clear)
-Fin de l'étape 2 : l'utilisateur écrit le but v2 (points à revoir : tableau en fin de `etape2-reponses.md` et notes de l'IA) ; l'IA le met tel quel dans `but.md`, commit, puis étape 3 (critères) avec la chaîne vierge.
+Étape 3 (critères) sur `but.md` v2, avec la chaîne vierge : annoncer agents, nombre et coût avant de lancer.
 
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
@@ -45,3 +45,4 @@ Fin de l'étape 2 : l'utilisateur écrit le but v2 (points à revoir : tableau e
   Désaccord tri / juge tranché par l'utilisateur : « b » (classement du tri gardé, 40 questions CHANGE).
 - Étape 2 : réponses faites, `etape2-reponses.md` (40 questions CHANGE en 5 lots, mot pour mot ; 28 DÉTAIL non tranchées). Nouvelle version de `but.md` : pas encore écrite par l'utilisateur.
   Status bar en fin de réponses de l'étape 2 : « 🧠 64% (128k) … 💰 $2.91  ⏱ 2h39m · api 8m ».
+- Fin de l'étape 2 : `but.md` v2. Écart à la règle « seul l'utilisateur écrit le but » : texte rédigé par l'IA à la demande de l'utilisateur (« fais le pour moi […] j'en ai marre »), F35, F38, F49 choisis par l'IA à sa demande ; validé par l'utilisateur. Cause probable : 40 questions en 1 h, charge trop lourde pour l'humain (fuite candidate pour la revue).
