@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/seances/R-protocole-en-ligne/cycle-1/index.html" }
+  ]
+}
