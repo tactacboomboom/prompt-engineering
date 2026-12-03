@@ -24,3 +24,18 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
   | Termes oubliés du but | aucun | angle mort déclaré |
   Mesure du juge : 3 erreurs semées (`cle-erreurs-semees-etape1.md`), 3 trouvées, 0 fausse alerte. Limite : les erreurs semées étaient grossières ; le juge n'est pas mesuré sur des fautes subtiles.
   Status bar en fin d'étape 1 : « 🧠 48% (96k) … 💰 $1.61  ⏱ 48m · api 4m ».
+- Avant l'étape 2 : fusion (Sonnet isolé, 0,19 $, 46 s) : 95 questions → 68 à trancher, 1 écartée. Tri (Sonnet isolé, 0,11 $, 18 s) : 40 CHANGE, 28 DÉTAIL. Juge de la fusion et du tri (Sonnet isolé, 0,17 $, 31 s, sur demande de l'utilisateur : « ce qui vient d'être produit on a jugé le taf ? Les fuites ? »).
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Fusion : rien perdu, rien en double | script | 95/95, 0 doublon |
+  | Fusion : pas de réponse, choix ni invention | juge | 0 défaut réel |
+  | Fusion : origines sur la même ambiguïté | juge | 0 défaut réel |
+  | Fusion : ambiguïtés identiques laissées séparées | aucun | angle mort (F1 et F2 vus à l'œil) |
+  | Tri : chaque F classée une fois | script | 68/68 |
+  | Tri : classement juste | juge | 6 désaccords : F1, F30, F50, F56, F57, F59 (DÉTAIL selon le tri, CHANGE selon le juge) |
+  | Faits exacts dans les questions | aucun | angle mort : F1 dit « séance du 2026-12-03 » (O = 2026-12-02), né chez Haiku à l'étape 1, vu à l'œil |
+  Mesure du juge : 3 erreurs semées (`cle-erreurs-semees-etape2.md`), 3 trouvées.
+  Fuites de l'orchestrateur : brief de fusion sans verrou sur la taille (68 questions restent) ; lot 1 présenté à l'utilisateur réécrit in-line, sans juge (ajout du chemin du protocole, deux questions collées), retiré ; la seule question écartée l'a été sur la section « Origine » de `but.md`, écrite par l'IA et non par l'utilisateur.
+  Désaccord tri / juge tranché par l'utilisateur : « b » (classement du tri gardé, 40 questions CHANGE).
+- Étape 2 : réponses faites, `etape2-reponses.md` (40 questions CHANGE en 5 lots, mot pour mot ; 28 DÉTAIL non tranchées). Nouvelle version de `but.md` : pas encore écrite par l'utilisateur.
+  Status bar en fin de réponses de l'étape 2 : « 🧠 64% (128k) … 💰 $2.91  ⏱ 2h39m · api 8m ».

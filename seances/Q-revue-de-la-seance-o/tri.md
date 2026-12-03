@@ -1,0 +1,71 @@
+# CHANGE
+- F2 : Le périmètre des faits examinés (conversation seule ou aussi les fichiers, et bornes de la séance) change les coûts et les fuites listés.
+- F3 : La référence retenue comme « protocole » change ce qui compte comme écart et sur quoi portent les corrections.
+- F6 : La nature du bilan change le contenu du livrable (constat, évaluation ou simple base pour les corrections).
+- F7 : L'étendue et la forme du bilan changent le périmètre couvert et l'existence d'un document à part.
+- F8 : Le nombre minimal exigé change le nombre de changements proposés.
+- F9 : Les formes de correction admises changent le contenu des changements proposés.
+- F13 : L'enchaînement ou non avec la rédaction de la V1 change le périmètre du travail.
+- F14 : La définition des métriques change les mesures présentes dans le livrable.
+- F15 : Le sens de « d'abord » peut changer l'ordre du document ou le poids donné aux métriques.
+- F19 : L'unité des coûts change le contenu et les colonnes du tableau.
+- F20 : La définition des étapes change les lignes du tableau et le rattachement des fuites.
+- F21 : La présence de lignes sans donnée change la forme du tableau.
+- F22 : La source du « prévu » change les valeurs inscrites dans le tableau.
+- F23 : La source du « réel » change les valeurs inscrites dans le tableau et leur fiabilité.
+- F24 : Le calcul ou non de l'écart change le contenu du tableau.
+- F25 : Le type de temps mesuré change les durées inscrites.
+- F26 : La règle d'existence d'une durée change les durées qui figurent dans le tableau.
+- F27 : Le traitement des durées manquantes change la forme du tableau.
+- F28 : Le sens de « rien sur les étapes 0 à 3 » change ce qui est écrit pour ces étapes.
+- F29 : La portée de cette mention change les données des étapes 0 à 3 présentes dans le tableau.
+- F31 : L'autorisation d'autres sources change les données de coûts disponibles.
+- F33 : La recopie ou le retraitement change les valeurs présentées.
+- F34 : Le signalement ou non des données douteuses change le contenu du livrable.
+- F35 : La définition d'une fuite change la liste des fuites.
+- F36 : Le seuil de gravité change le nombre d'écarts listés.
+- F37 : La définition d'un écart change la liste des fuites.
+- F38 : L'inclusion des écarts sans règle écrite change la liste des fuites.
+- F39 : L'autorité qui qualifie un écart peut changer la liste retenue et le processus de production.
+- F40 : L'inclusion des écarts de l'utilisateur change la liste des fuites.
+- F41 : La définition de l'étape de naissance change les étapes inscrites pour chaque fuite.
+- F42 : La notation des origines hors étape change la forme et le contenu de la liste des fuites.
+- F43 : La définition de « vu » change l'étape de détection inscrite pour chaque fuite.
+- F44 : La portée de « non vu » change la valeur inscrite pour les écarts découverts après la séance.
+- F45 : Le niveau de rédaction attendu change la forme des changements proposés.
+- F46 : L'exigence de règles différentes peut changer les changements retenus.
+- F47 : Le sens de « appuyé sur » change les changements admissibles et leur justification.
+- F48 : L'admission des fuites non vues comme appui change les changements pouvant être proposés.
+- F49 : Le nombre de fuites par changement peut changer la sélection et la justification des changements.
+- F54 : La possibilité d'amender change la forme finale des changements validés.
+- F58 : La portée de l'interdiction d'ajout change les contenus autorisés dans le livrable.
+
+# DÉTAIL
+- F1
+- F4
+- F5
+- F10
+- F11
+- F12
+- F16
+- F17
+- F18
+- F30
+- F32
+- F50
+- F51
+- F52
+- F53
+- F55
+- F56
+- F57
+- F59
+- F60
+- F61
+- F62
+- F63
+- F64
+- F65
+- F66
+- F67
+- F68
