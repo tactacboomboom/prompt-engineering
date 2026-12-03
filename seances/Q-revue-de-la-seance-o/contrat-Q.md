@@ -14,7 +14,7 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - `but.md` : seul l'utilisateur en écrit le texte ; l'IA ne propose pas de rédaction.
 
 ## Prochaine action (reprise après /clear)
-Étape 3 (critères) sur `but.md` v2, avec la chaîne vierge : annoncer agents, nombre et coût avant de lancer.
+Étape 4 (grille oui/non) sur les 59 critères de `selection.md`, avec la chaîne vierge : annoncer agents, nombre et coût avant de lancer ; grille répartie entre plusieurs juges (P6, une dizaine de critères chacun) ; format des citations à revoir (« » imbriqués du but).
 
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
@@ -46,3 +46,17 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - Étape 2 : réponses faites, `etape2-reponses.md` (40 questions CHANGE en 5 lots, mot pour mot ; 28 DÉTAIL non tranchées). Nouvelle version de `but.md` : pas encore écrite par l'utilisateur.
   Status bar en fin de réponses de l'étape 2 : « 🧠 64% (128k) … 💰 $2.91  ⏱ 2h39m · api 8m ».
 - Fin de l'étape 2 : `but.md` v2. Écart à la règle « seul l'utilisateur écrit le but » : texte rédigé par l'IA à la demande de l'utilisateur (« fais le pour moi […] j'en ai marre »), F35, F38, F49 choisis par l'IA à sa demande ; validé par l'utilisateur. Cause probable : 40 questions en 1 h, charge trop lourde pour l'humain (fuite candidate pour la revue).
+  Status bar en fin d'étape 2 (compteurs remis à zéro par le /clear) : « 🧠 32% (64k) … 💰 $0.71  ⏱ 12m · api 2m ».
+- Étape 3 : agents isolés (chaîne vierge, `~/ateliers/Q-etape3*`), section « Origine » de `but.md` retirée de leur copie. Producteurs : Haiku 62 critères (0,02 $, 73 s), Opus 56 (0,29 $, 57 s). Sélecteur Sonnet : 57 retenus, 5 écartés (0,24 $, 44 s). Juge Sonnet (0,16 $, 24 s). Écart au protocole : pas d'autre marque.
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Citations exactes de `but.md` (producteurs) | script `scripts/verif_citations.py` | 118/118 |
+  | Citations exactes (sélection) | même script | 57/57 |
+  | Chaque candidat placé une fois | script `scripts/verif_selection.py` | 118/118, 0 inconnu |
+  | Citation contient le nom, rien d'ajouté, origines cohérentes, écarts justes, couverture du but | juge | voir ci-dessous |
+  Mesure du juge : 3 erreurs semées (`cle-erreurs-semees-etape3.md`), 3 trouvées ; son bloc R56 et « premier tour » en G5 découlent des erreurs semées (pas de fausse alerte).
+  Défaut réel trouvé par le juge (G5) : « non vu » et « une fuite « non vue » compte » n'ont plus de critère ; leurs 3 candidats (A·C48, A·C56, B·C44) ont été écartés car leur citation est tronquée. Cause : le format `Citation : « … »` ne peut pas contenir de guillemets « » imbriqués, or le but en contient (brief de l'orchestrateur, né à l'étape 3).
+  Vu par l'IA, non jugé : R1 et R2 citent l'en-tête de `but.md` (« Ne change pas pendant la boucle. », « L'IA n'y touche pas. »), règles sur le but et non sur le livrable ; 57 critères alors que le protocole (P6) plafonne une grille à une dizaine par juge.
+  Décision de l'utilisateur : « oui » (R58 « non vu » et R59 « fuite non vue comme appui » remis dans `selection.md`, marqués `[IA : …]`, sans agent ; verrous relancés : 59/59 citations, 118/118 candidats) ; « ok pour les remarques » (R1, R2 gardés ; grille répartie entre plusieurs juges à l'étape 4).
+  Status bar en fin d'étape 3 : « 🧠 55% (111k) … 💰 $2.41  ⏱ 2h59m · api 6m ».
+  Remarque de l'utilisateur : « tu les doc que tu créé je ne sais ni où les consulter ni ils sont bien ranger par étape du protocole » (fuite candidate : production non rangée par étape, rien pour s'y retrouver).
