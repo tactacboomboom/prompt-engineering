@@ -20,5 +20,9 @@ Protocole appliqué : `../../protocole/protocole-ia.md` (v0). Pour chaque étape
 - **À lire** : `selection.md` (59 critères retenus, chacun avec sa citation du but).
 - Preuves : `criteres-haiku.md`, `criteres-opus.md` (candidats), `brief-etape3.md`, `brief-etape3-selection.md`, `brief-etape3-juge.md`, `verdict-etape3-juge.md`, `cle-erreurs-semees-etape3.md`.
 
+## Étape 4 : définir → `etape4-definir/`
+- **À lire** : `grille.md` (59 questions oui/non, en 8 lots).
+- Preuves : `brief-etape4.md`, `brief-etape4-juge.md`, `verdict-etape4-juge.md`, `cle-erreurs-semees-etape4.md`.
+
 ## Étapes suivantes
-Un dossier par étape, même nom : `etape<n>-<verbe>/` (4 définir, 5 attaquer, 6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).
+Un dossier par étape, même nom : `etape<n>-<verbe>/` (5 attaquer, 6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).

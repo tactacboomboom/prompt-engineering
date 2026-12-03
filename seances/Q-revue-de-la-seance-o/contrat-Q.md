@@ -15,7 +15,7 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - Rangement : un dossier par étape (`etape<n>-<verbe>/`), `LISEZMOI.md` tenu à jour à chaque étape (demande de l'utilisateur après l'étape 3).
 
 ## Prochaine action (reprise après /clear)
-Étape 4 (grille oui/non) sur les 59 critères de `etape3-nommer/selection.md`, avec la chaîne vierge : annoncer agents, nombre et coût avant de lancer ; grille répartie entre plusieurs juges (P6, une dizaine de critères chacun) ; format des citations à revoir (« » imbriqués du but).
+Étape 5 (attaquer la grille : cas limites) avec la chaîne vierge.
 
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
@@ -61,3 +61,17 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
   Décision de l'utilisateur : « oui » (R58 « non vu » et R59 « fuite non vue comme appui » remis dans `etape3-nommer/selection.md`, marqués `[IA : …]`, sans agent ; verrous relancés : 59/59 citations, 118/118 candidats) ; « ok pour les remarques » (R1, R2 gardés ; grille répartie entre plusieurs juges à l'étape 4).
   Status bar en fin d'étape 3 : « 🧠 55% (111k) … 💰 $2.41  ⏱ 2h59m · api 6m ».
   Remarque de l'utilisateur : « tu les doc que tu créé je ne sais ni où les consulter ni ils sont bien ranger par étape du protocole » (fuite candidate : production non rangée par étape, rien pour s'y retrouver).
+- Étape 4 : `etape4-definir/`. Rédacteur Opus isolé : 59 questions, 8 lots de 10 au plus (0,33 $, ~60 s). Juge Sonnet isolé (0,15 $, 48 s). Écart au protocole : pas de contrôle de contradiction avec le CLAUDE.md (P7), déclaré avant de lancer. Les citations ne sont plus dans le format de sortie (le problème des « » imbriqués ne se pose pas).
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Une question par critère, numéros, forme fermée, « ? », preuve, lots ≤ 10 | script `scripts/verif_grille.py` | 59/59 ; 1 alerte (Q22, « ou » d'énumération) fausse |
+  | Même chose que le critère, pas d'ajout, une seule chose, preuve suffisante, doublons | juge | voir ci-dessous |
+  Mesure du juge : 3 erreurs semées (`etape4-definir/cle-erreurs-semees-etape4.md`), 3 trouvées ; en G5 il voit le doublon semé Q46/Q47 mais pas Q40/Q41 (Q40 déjà signalée en G1).
+  Défauts réels signalés par le juge : Q1 (la preuve, un but cité dans le livrable, ne montre pas que `but.md` est resté inchangé) et Q2 (porte sur le livrable, alors que R2 interdit à l'IA de modifier le but). Les deux viennent de R1 et R2, l'en-tête de `but.md` (remarque de l'IA à l'étape 3).
+  Vu par l'IA : `but.md` a été modifié par l'IA en v2, à la demande de l'utilisateur ; R1 et R2 seraient donc déjà « non » si on les lit comme des règles sur le fichier.
+  Décision de l'utilisateur : « Q1 oui », et pour Q2 « Je sais pas frère choisi » ; choix de l'IA : même traitement. Q1 et Q2 sortent de la grille des juges (57 questions restent), marquées `[IA : …]` dans `grille.md`.
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | `but.md` ne change qu'aux étapes 0 et 2 (Q1), qui le modifie (Q2) | git : `git log --follow --format="%h %ad %s" -- seances/Q-revue-de-la-seance-o/but.md` | 2 commits : `dc51fe2` (étape 0), `25f1a59` (fin d'étape 2, IA à la demande de l'utilisateur) ; à relancer à l'étape 8 |
+  Fuite candidate : Q2 jugée « compliquée » par l'utilisateur ; une question de décision posée avec le vocabulaire de la grille (R, Q) au lieu de mots simples.
+
