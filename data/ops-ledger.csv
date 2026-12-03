@@ -18,3 +18,4 @@ date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,l
 2026-12-02,O,prompt-engineering,15.98,41,438,112,224,1694,4,0,23,1,1,0,avant_queue,,,,112,,
 2026-12-03,P,prompt-engineering,4.78,14,152,100,201,613,1,0,4,0,0,0,avant_queue,,,,100,,
 2026-12-03,Q,prompt-engineering,5.2,14,88,96,192,548,1,0,3,0,0,0,avant_queue,12:00,"Protocole IA étapes 0-10 sur la revue de O. Agents isolés (claude -p, ateliers) : 28 runs, 21,88 USD (27 relevés 21,55 + étape 4 Opus 0,33 du contrat), 62 min de calcul. Orchestrateur : environ 12,2 USD sur 3 tronçons (2,91 + 4,13 + 5,20). Total séance environ 34 USD.",,96,10:14,106
+2026-12-03,R,prompt-engineering,1.9,5,54,47,93,24,0,0,4,2,2,0,avant_queue,,,,47,,
