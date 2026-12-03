@@ -5,103 +5,69 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Protocole</title>
 <style>
-  :root {
-    --fond: #faf8f4;
-    --texte: #222;
-    --doux: #6b6b6b;
-    --toi: #b4532a;
-    --ia: #2a6fb4;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--fond);
-    color: var(--texte);
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 1.15rem;
-    line-height: 1.6;
-  }
-  main {
-    max-width: 38rem;
-    margin: 0 auto;
-    padding: 3rem 1.25rem 4rem;
-  }
-  h1 {
-    font-size: 2.2rem;
-    margin: 0 0 0.3rem;
-    letter-spacing: 0.02em;
-  }
-  .legende {
-    color: var(--doux);
-    margin: 0 0 2.5rem;
-    font-size: 1rem;
-  }
-  ol {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    counter-reset: etape -1;
-  }
-  li {
-    counter-increment: etape;
-    position: relative;
-    padding: 1rem 0 1rem 3.2rem;
-    border-top: 1px solid #e6e1d8;
-    overflow-wrap: anywhere;
-  }
-  li::before {
-    content: counter(etape);
-    position: absolute;
-    left: 0;
-    top: 1rem;
-    width: 2.2rem;
-    height: 2.2rem;
-    border-radius: 50%;
+  html, body { margin: 0; height: 100%; }
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: 2.6rem;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    gap: 0.25rem;
+    align-items: flex-end;
+    padding: 0 0.75rem;
+    background: #f0f0f0;
+    border-bottom: 1px solid #ccc;
     font-family: system-ui, sans-serif;
+    z-index: 1;
+  }
+  nav a {
+    padding: 0.45rem 0.9rem;
+    color: #444;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 6px 6px 0 0;
     font-size: 0.95rem;
-    font-weight: 600;
-    color: #fff;
   }
-  li.toi::before { background: var(--toi); }
-  li.ia::before { background: var(--ia); }
-  .qui {
-    font-family: system-ui, sans-serif;
-    font-size: 0.75rem;
+  nav a.actif {
+    background: #fff;
+    color: #000;
+    border-color: #ccc;
+    margin-bottom: -1px;
     font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    padding: 0.1rem 0.5rem;
-    border-radius: 1rem;
-    margin-left: 0.4rem;
-    vertical-align: 0.15em;
   }
-  .toi .qui { color: var(--toi); background: #f5e3da; }
-  .ia .qui { color: var(--ia); background: #dde8f5; }
-  strong { font-size: 1.2rem; }
-  p { margin: 0.3rem 0 0; }
-  code { font-size: 0.95em; background: #eee9df; padding: 0 0.25rem; border-radius: 3px; }
+  iframe {
+    position: fixed;
+    top: 2.6rem; left: 0;
+    width: 100%;
+    height: calc(100% - 2.6rem);
+    border: 0;
+  }
 </style>
 </head>
 <body>
-<main>
-<h1>Protocole</h1>
-<p class="legende">Onze étapes. En <span style="color:var(--toi)">orange</span>, c'est toi ; en <span style="color:var(--ia)">bleu</span>, c'est l'IA.</p>
-<ol>
-<li class="toi"><strong>Niyya</strong><span class="qui">toi</span><p>Tu écris ton intention en une phrase dans <code>but.md</code> ; l'IA n'y touche jamais.</p></li>
-<li class="ia"><strong>Éclater</strong><span class="qui">IA</span><p>Deux IA découpent le but en mots et listent leurs sens possibles, sous forme de questions.</p></li>
-<li class="toi"><strong>Préciser</strong><span class="qui">toi</span><p>Tu réponds aux questions ; le but passe en version suivante.</p></li>
-<li class="ia"><strong>Nommer</strong><span class="qui">IA</span><p>Des IA proposent des critères ; chacun doit citer une phrase du but.</p></li>
-<li class="ia"><strong>Définir</strong><span class="qui">IA</span><p>Une IA transforme chaque critère en question oui/non.</p></li>
-<li class="ia"><strong>Attaquer</strong><span class="qui">IA</span><p>Une IA adverse invente des cas où la grille hésite entre deux réponses.</p></li>
-<li class="toi"><strong>Trancher</strong><span class="qui">toi</span><p>Tu choisis ; tes décisions s'ajoutent au but et la grille est figée.</p></li>
-<li class="ia"><strong>Exécuter</strong><span class="qui">IA</span><p>Une IA produit le livrable à partir d'un seul brief.</p></li>
-<li class="ia"><strong>Juger</strong><span class="qui">IA</span><p>Au moins deux juges indépendants répondent oui/non à chaque question, avec une citation.</p></li>
-<li class="toi"><strong>Réel</strong><span class="qui">toi</span><p>Un script tire au sort quelques éléments ; tu les vérifies toi-même.</p></li>
-<li class="toi"><strong>Boucler</strong><span class="qui">toi</span><p>L'IA rédige le rapport ; tu décides quoi corriger, et la boucle repart.</p></li>
-</ol>
-</main>
+<nav>
+  <a href="#v1">1 Vierge</a>
+  <a href="#v2">2 Belle</a>
+</nav>
+<iframe title="Version du protocole"></iframe>
+<script>
+  // Une version = un dossier site/vN/ figé. Ajouter un onglet : un lien dans <nav>.
+  var liens = document.querySelectorAll("nav a");
+  var derniere = liens[liens.length - 1].getAttribute("href").slice(1);
+  var cadre = document.querySelector("iframe");
+  function afficher() {
+    var v = location.hash.slice(1);
+    var connue = false;
+    liens.forEach(function (a) {
+      var ok = a.getAttribute("href") === "#" + v;
+      a.classList.toggle("actif", ok);
+      if (ok) connue = true;
+    });
+    if (!connue) { location.replace("#" + derniere); return; }
+    cadre.src = "/site/" + v + "/index.html";
+  }
+  window.addEventListener("hashchange", afficher);
+  afficher();
+</script>
 </body>
 </html>

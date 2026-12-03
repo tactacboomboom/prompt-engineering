@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocole</title>
+<style>
+  :root {
+    --fond: #faf8f4;
+    --texte: #222;
+    --doux: #6b6b6b;
+    --toi: #b4532a;
+    --ia: #2a6fb4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--fond);
+    color: var(--texte);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.15rem;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 4rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+    margin: 0 0 0.3rem;
+    letter-spacing: 0.02em;
+  }
+  .legende {
+    color: var(--doux);
+    margin: 0 0 2.5rem;
+    font-size: 1rem;
+  }
+  ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    counter-reset: etape -1;
+  }
+  li {
+    counter-increment: etape;
+    position: relative;
+    padding: 1rem 0 1rem 3.2rem;
+    border-top: 1px solid #e6e1d8;
+    overflow-wrap: anywhere;
+  }
+  li::before {
+    content: counter(etape);
+    position: absolute;
+    left: 0;
+    top: 1rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #fff;
+  }
+  li.toi::before { background: var(--toi); }
+  li.ia::before { background: var(--ia); }
+  .qui {
+    font-family: system-ui, sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.1rem 0.5rem;
+    border-radius: 1rem;
+    margin-left: 0.4rem;
+    vertical-align: 0.15em;
+  }
+  .toi .qui { color: var(--toi); background: #f5e3da; }
+  .ia .qui { color: var(--ia); background: #dde8f5; }
+  strong { font-size: 1.2rem; }
+  p { margin: 0.3rem 0 0; }
+  code { font-size: 0.95em; background: #eee9df; padding: 0 0.25rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Protocole</h1>
+<p class="legende">Onze étapes. En <span style="color:var(--toi)">orange</span>, c'est toi ; en <span style="color:var(--ia)">bleu</span>, c'est l'IA.</p>
+<ol>
+<li class="toi"><strong>Niyya</strong><span class="qui">toi</span><p>Tu écris ton intention en une phrase dans <code>but.md</code> ; l'IA n'y touche jamais.</p></li>
+<li class="ia"><strong>Éclater</strong><span class="qui">IA</span><p>Deux IA découpent le but en mots et listent leurs sens possibles, sous forme de questions.</p></li>
+<li class="toi"><strong>Préciser</strong><span class="qui">toi</span><p>Tu réponds aux questions ; le but passe en version suivante.</p></li>
+<li class="ia"><strong>Nommer</strong><span class="qui">IA</span><p>Des IA proposent des critères ; chacun doit citer une phrase du but.</p></li>
+<li class="ia"><strong>Définir</strong><span class="qui">IA</span><p>Une IA transforme chaque critère en question oui/non.</p></li>
+<li class="ia"><strong>Attaquer</strong><span class="qui">IA</span><p>Une IA adverse invente des cas où la grille hésite entre deux réponses.</p></li>
+<li class="toi"><strong>Trancher</strong><span class="qui">toi</span><p>Tu choisis ; tes décisions s'ajoutent au but et la grille est figée.</p></li>
+<li class="ia"><strong>Exécuter</strong><span class="qui">IA</span><p>Une IA produit le livrable à partir d'un seul brief.</p></li>
+<li class="ia"><strong>Juger</strong><span class="qui">IA</span><p>Au moins deux juges indépendants répondent oui/non à chaque question, avec une citation.</p></li>
+<li class="toi"><strong>Réel</strong><span class="qui">toi</span><p>Un script tire au sort quelques éléments ; tu les vérifies toi-même.</p></li>
+<li class="toi"><strong>Boucler</strong><span class="qui">toi</span><p>L'IA rédige le rapport ; tu décides quoi corriger, et la boucle repart.</p></li>
+</ol>
+</main>
+</body>
+</html>
