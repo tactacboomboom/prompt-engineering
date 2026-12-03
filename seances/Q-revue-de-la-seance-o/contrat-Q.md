@@ -14,7 +14,7 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
 - `but.md` : seul l'utilisateur en écrit le texte ; l'IA ne propose pas de rédaction.
 - Rangement : un dossier par étape (`etape<n>-<verbe>/`), `LISEZMOI.md` tenu à jour à chaque étape (demande de l'utilisateur après l'étape 3).
 
-## Prochaine action (reprise après /clear)
+## Prochaine action (reprise après /clear) — périmée, voir la fin
 Étape 6 (trancher) : 53 cas limites gardés (`etape5-attaquer/cas-limites.md` moins K2, K32, K36), trop pour l'utilisateur un par un. Proposer d'abord le regroupement : un agent isolé réduit les cas à des doutes généraux (pistes : les 7 groupes du G5 de `verdict-etape5-juge.md`), chaque doute posé en mots simples avec 2 ou 3 options, sans le vocabulaire R/Q/K ; annoncer nombre de questions attendu et coût avant de lancer. Décisions ajoutées à `but.md` comme jurisprudence (seul endroit où l'IA y écrit, après accord), grille figée et commitée.
 ## État
 - Avant l'étape 0 : protocole rangé en v0 (`294c2d4`), demande de l'utilisateur (« c'est pas normal que le fichier ne soit pas rangé quelque part en v0 »).
@@ -95,4 +95,15 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
   | Pas d'exigence ajoutée, cohérence avec les cas, citation qui appuie, compatibilité | juge | 3/3 erreurs semées trouvées, 0 défaut réel |
   Jurisprudence J1 à J11 ajoutée à `but.md` (seule écriture de l'IA dans le but, à la demande de l'utilisateur). Grille figée : `etape6-trancher/grille-figee.md` (57 questions) ; empreintes SHA-256 dans `etape6-trancher/empreintes.txt` (fichiers en CRLF sur la machine).
   Status bar : non relevée (utilisateur absent).
+- Étape 7 (en cours) : `etape7-executer/`. Sources de O extraites par `scripts/extraire_log.py` (transcript horodaté, usage par appel, 21 sous-agents, coût de session ; copie mise en forme, sans analyse). Détection par script : agent Sonnet isolé, écrit et lance `detect_fuites.py` (0,64 $, 100 s) : 153 détections, 33 règles ; relancé par l'orchestrateur, sortie identique. Producteur Opus isolé, phase 1 sans voir le script : 69 fuites (`fuites-ia.md`, 3,10 $, 453 s) ; phase 2 (fusion et livrable) par reprise de la même session.
+  Dépassement de coût : 5 à 7 $ annoncés pour les étapes 6 à 10 ; 6 $ dépensés à la fin de la phase 1 ; nouvelle estimation 10 à 12 $, acceptée par l'utilisateur (« 2 a », 4 juges gardés).
+  Fuite vue par l'utilisateur (« chaque fois qu'on lance un agent et que je te laisse écrire le prompt. Il faudrait relancer le protocole IA pour eclater preciser nommer definir […] l'ia orchestre les autres avec ses propres mots […] je ne sais pas ce qui a été fait ou pris en compte […] C'est fractale tout ce bordel ! ») : les briefs écrits par l'orchestrateur sont des petits buts qui ne passent par aucune étape du protocole ni aucun juge. Exemple : brief des trancheurs de l'étape 6, critère « choisis celle qui protège le mieux la vérifiabilité », ajouté par l'IA, a pesé sur la jurisprudence. Correctif proposé (non appliqué, décision de l'utilisateur « 1 a » : finir l'étape 7 telle quelle) : gabarit de brief fixe validé une fois, brief = citations du but + fichiers, ajouts de l'orchestrateur listés en clair à part, juge « brief contre but ».
+  Fin de l'étape 7 : phase 2 du producteur, 8,63 $ (1 241 s) ; livrable `etape7-executer/revue-O.md` (613 lignes). Budget de 10 à 12 $ dépassé (15 $) : arrêt, options présentées ; décision de l'utilisateur « B » (4 juges avec les traces). `fuites-script.md` contient des données privées (e-mail, chemins, noms du vault) : gardé hors de git.
+- Étape 8 : `etape8-juger/`. 4 juges isolés (Opus et Sonnet × 2 moitiés de grille ; 3,84 $). Ajouts de l'orchestrateur listés dans `ajouts-orchestrateur-etape8.md`. Citations 114/114 ; accord 54/57, kappa 0,74 ; désaccords Q27, Q29, Q33 tranchés par l'orchestrateur (`arbitrage-desaccords.md`) : 49 oui, 8 non. Angle mort : pas d'erreurs semées pour ces juges.
+- Étape 9 : `etape9-reel/`. Attendu écrit par l'IA avant le tirage ; tirage par `scripts/tirage.py` (graine = empreinte du livrable ; script corrigé après un premier tirage, même graine) ; vérification par un agent Sonnet isolé (0,62 $) : 7 exacts, 2 faux, nés de `scripts/extraire_log.py` (marqueur de troncature compté comme texte).
+- Étape 10 : `etape10-boucler/rapport.md`, écrit par l'IA sans agent. Coût des étapes 6 à 10 : 19,15 $.
+  Remarques de l'utilisateur : « il m'épuise plus que avant de l'utiliser et avec mon ancienne façon de fonçer » ; « si tu lance un prompt à un agent tu auras toi même choisi les mots […] qui l'aura éclaté, précisé, nommé, défini, attaqué, tranché ? […] C'est ça le problème. »
+
+## Prochaine action
+Point final avec l'utilisateur : quand utiliser le protocole, comment couper la fractale des briefs (gabarit fixe, ajouts listés, attaque du brief). Puis clôture (/goedel, ledger) si l'utilisateur la décide.
 

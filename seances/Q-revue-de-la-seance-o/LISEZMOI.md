@@ -34,5 +34,17 @@ Protocole appliqué : `../../protocole/protocole-ia.md` (v0). Pour chaque étape
 - Preuves : `brief-etape6*.md`, `decisions-opus.md`, `decisions-sonnet.md`, `verdict-etape6-juge*.md`, `cle-erreurs-semees-etape6*.md`.
 - Tranché par l'IA à la demande de l'utilisateur, pas par l'utilisateur.
 
-## Étapes suivantes
-Un dossier par étape, même nom : `etape<n>-<verbe>/` (6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).
+## Étape 7 : exécuter → `etape7-executer/`
+- **À lire** : `revue-O.md` (le livrable).
+- Preuves : `brief-etape7-script.md`, `brief-etape7-producteur.md`, `detect_fuites.py`, `fuites-ia.md`. `fuites-script.md` reste hors de git (données privées).
+
+## Étape 8 : juger → `etape8-juger/`
+- **À lire** : `arbitrage-desaccords.md` (verdict final : 49 oui, 8 non).
+- Preuves : `brief-etape8-juge.md`, `ajouts-orchestrateur-etape8.md`, `grille-partie1.md`, `grille-partie2.md`, `verdicts-opus.md`, `verdicts-sonnet.md`.
+
+## Étape 9 : le réel → `etape9-reel/`
+- **À lire** : `echantillon.md` (7 exacts, 2 faux).
+- Preuves : `attendu-avant-tirage.md`, `tirage.md`, `brief-etape9.md`.
+
+## Étape 10 : boucler → `etape10-boucler/`
+- **À lire** : `rapport.md`.
