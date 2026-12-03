@@ -9,3 +9,5 @@ Version 2 (2026-12-03) : remplir chaque étape de tout ce qu'on a appris, à rai
 4. les 22 règles IA.
 
 L'horizon bouge selon les idées de l'utilisateur. Chaque cycle s'en approche d'un petit pas.
+
+Séance S (2026-12-03) : sous-but 1 atteint (cycle 4, page belle). Idée de l'utilisateur, cycle 5 : chaque avancée devient un onglet figé (`site/vN/`), sous une barre fixe (`site/index.html`) ; onglets 1 Vierge et 2 Belle en ligne. Sous-but 2 (heuristiques) = cycle 6, onglet 3, en mode courant (Q1 tranchée) ; but proposé, non validé.

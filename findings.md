@@ -122,3 +122,8 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Chaîne de dossiers vierges (bacs entrée, producteur, juge ; seul l'orchestrateur touche au projet) : réussie au premier essai, 0,72 $ pour un producteur et un juge (`seances/P-revue-de-la-seance-o/atelier/`).
 - La durée horloge de la status bar inclut les pauses et le travail sur d'autres sessions : ce n'est pas le temps de travail de l'utilisateur.
 - Ratés de P : aucun contrat écrit, le but d'entrée (revue de O) remplacé en route ; `/n1n4` fait in-line sur conseil de l'IA, sans dire que ses fuites ne seraient pas mesurables (vu par l'utilisateur) ; clôture à 100 % de contexte.
+
+### Séance S (2026-12-03) : cycles 4 et 5, site versionné
+- Après un push, la première lecture `curl` renvoie parfois l'ancienne page (cache Vercel) : deux fois une fausse alerte. Attendre quelques secondes et relire avant de conclure.
+- « Oui à tout » sur des questions à choix (Q1 : protocole complet ou mode courant) ne tranche rien : reposer la question. Reposée en S, réponse de l'utilisateur : « mode courant ».
+- Ratés de S : la status bar demandée deux fois, reçue seulement à la clôture ; « le rapport de 600 lignes » deviné (`revue-O.md`) et non confirmé par l'utilisateur ; la séance S n'a pas de dossier propre, ses cycles sont rangés dans celui de R.
