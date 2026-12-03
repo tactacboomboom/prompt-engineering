@@ -17,3 +17,7 @@ Thumbs.db
 # Vault privé : seuls les réglages Obsidian sont suivis
 /PROMPT ENGINEERING/*
 !/PROMPT ENGINEERING/.obsidian/
+
+# Contrôle des fuites de la séance Q : contient des noms privés
+seances/Q-revue-de-la-seance-o/etape7-executer/detect_fuites.py
+seances/Q-revue-de-la-seance-o/etape7-executer/fuites-script.md
