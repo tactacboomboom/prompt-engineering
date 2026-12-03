@@ -116,3 +116,9 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Codes internes (G8, « conv 2 ») incompris de l'utilisateur : écrire en clair dans le chat.
 - Expérience à faire : la même tâche en parallèle avec l'ancienne méthode, pour comparer vitesse, coût et fidélité au but.
 - Ratés de clôture O : un nom privé publié dès l'étape 0 (`647a501`), non vu par le premier contrôle ; une décision du kernel (D2) écrite sans fichier qui l'appuie ; durée du ledger sans heures de début et de fin.
+
+### Séance P (2026-12-03) : chaîne vierge, décomposition hors protocole
+- Un agent lancé par l'outil Agent reçoit tous les CLAUDE.md, la mémoire et les noms des autres projets, quel que soit le dossier indiqué : les agents de O n'étaient pas isolés. Isoler = `claude -p --disable-slash-commands` lancé depuis un dossier hors de `00_MES-PROJETS` ; reste le CLAUDE.md global (sa règle « demander avant de modifier » : autoriser l'écriture dans le brief).
+- Chaîne de dossiers vierges (bacs entrée, producteur, juge ; seul l'orchestrateur touche au projet) : réussie au premier essai, 0,72 $ pour un producteur et un juge (`seances/P-revue-de-la-seance-o/atelier/`).
+- La durée horloge de la status bar inclut les pauses et le travail sur d'autres sessions : ce n'est pas le temps de travail de l'utilisateur.
+- Ratés de P : aucun contrat écrit, le but d'entrée (revue de O) remplacé en route ; `/n1n4` fait in-line sur conseil de l'IA, sans dire que ses fuites ne seraient pas mesurables (vu par l'utilisateur) ; clôture à 100 % de contexte.
