@@ -82,3 +82,17 @@ Appliquer le protocole IA (`protocole/protocole-ia.md`, v0, étapes 0 à 10) au 
   Mesure du juge : 3 erreurs semées (`etape5-attaquer/cle-erreurs-semees-etape5.md`), 3 trouvées.
   Cas écartés par le juge (défauts réels) : K2 et K32 (lecture « non » appuyée sur une exigence absente du but), K36 (doute sans effet sur la réponse). Restent 53 cas ; le juge en regroupe 18 en 7 doutes communs (G5).
   Status bar en fin d'étape 5 : « 🧠 75% (149k) … 💰 $4.13  ⏱ 3h34m · api 11m ».
+- Étape 6 : `etape6-trancher/`. Regroupeur Opus isolé : 53 cas → 10 doutes, 1 isolé (0,45 $, 85 s). Juge Sonnet (0,17 $, 30 s). Doute 1 corrigé sur décision de l'utilisateur (« ok »), marqué `[IA : …]`.
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Chaque cas placé une fois, ≤ 10 doutes, champs, pas de code R/Q/K | script `scripts/verif_doutes.py` | 53/53, 10 doutes, 0 défaut |
+  | Cas bien rattachés, options fidèles, neutralité, compréhensible | juge | 3/3 erreurs semées trouvées ; défauts réels : D1 (corrigé), D4 et D10 (jugés discutables, gardés) |
+  Écart majeur au protocole : l'étape 6 est une étape humaine. Après le doute 1 posé, l'utilisateur : « J'en peux plus frère termine toutes les étapes sans moi. Fais au mieux, mets des juges, challenge le tout essaye de répondre au mieux. J'ai plus aucune attention là. » Fuite candidate : P22 (part humaine sautée), comme en O.
+  Tranché par l'IA : 2 trancheurs isolés (Opus 0,71 $, 171 s ; Sonnet 0,25 $, 66 s), d'accord sur 6 doutes ; Sonnet a inventé une option « C » sur 4 doutes. Arbitre Opus isolé (0,57 $, 99 s) : 11 règles, 7 désaccords tranchés. Juge Sonnet de la jurisprudence (0,17 $, 35 s).
+  | Verrou | Type | Résultat |
+  |---|---|---|
+  | Citations exactes du but (trancheurs, arbitre) | script `scripts/verif_citations.py` | 22/22, 11/11 |
+  | Pas d'exigence ajoutée, cohérence avec les cas, citation qui appuie, compatibilité | juge | 3/3 erreurs semées trouvées, 0 défaut réel |
+  Jurisprudence J1 à J11 ajoutée à `but.md` (seule écriture de l'IA dans le but, à la demande de l'utilisateur). Grille figée : `etape6-trancher/grille-figee.md` (57 questions) ; empreintes SHA-256 dans `etape6-trancher/empreintes.txt` (fichiers en CRLF sur la machine).
+  Status bar : non relevée (utilisateur absent).
+

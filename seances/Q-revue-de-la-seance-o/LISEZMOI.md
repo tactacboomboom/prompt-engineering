@@ -28,5 +28,11 @@ Protocole appliqué : `../../protocole/protocole-ia.md` (v0). Pour chaque étape
 - **À lire** : `cas-limites.md` (56 cas ; K2, K32, K36 écartés par le juge) et le G5 de `verdict-etape5-juge.md` (doutes communs).
 - Preuves : `brief-etape5.md`, `brief-etape5-juge.md`, `cle-erreurs-semees-etape5.md`.
 
+## Étape 6 : trancher → `etape6-trancher/`
+- **À lire** : la section « Jurisprudence » de `../but.md` (11 règles) ; `doutes.md` (les 10 doutes) ; `jurisprudence.md` (règles avec désaccords tranchés).
+- Grille figée : `grille-figee.md`, empreintes `empreintes.txt`.
+- Preuves : `brief-etape6*.md`, `decisions-opus.md`, `decisions-sonnet.md`, `verdict-etape6-juge*.md`, `cle-erreurs-semees-etape6*.md`.
+- Tranché par l'IA à la demande de l'utilisateur, pas par l'utilisateur.
+
 ## Étapes suivantes
 Un dossier par étape, même nom : `etape<n>-<verbe>/` (6 trancher, 7 exécuter, 8 juger, 9 le réel, 10 boucler).

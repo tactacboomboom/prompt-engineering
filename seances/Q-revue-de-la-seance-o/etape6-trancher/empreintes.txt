@@ -1,0 +1,3 @@
+80452cbc735be6ed5c951cc8e3a9f226cd8336ffd950f96e4adf76ef668268d3 *but.md
+ceef6026f875e7a339fa24d1de4bf6cefe8a4ceb018a21e4371a2343921b4da1 *etape6-trancher/but-agents.md
+8e757523914c5b739e9a74af3923eaccd341bfaef6ba5adfd9090cc97794b3d7 *etape6-trancher/grille-figee.md
