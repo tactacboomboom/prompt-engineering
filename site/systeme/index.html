@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mon système</title>
+<style>
+  :root { --fond: #faf8f4; --texte: #222; --doux: #6b6b6b; --toi: #b4532a; --ia: #2a6fb4; --trait: #e6e1d8; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte);
+    font-family: Georgia, "Times New Roman", serif; font-size: 1.1rem; line-height: 1.6; }
+  main { max-width: 40rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2.2rem; margin: 0 0 0.3rem; letter-spacing: 0.02em; }
+  .legende { color: var(--doux); margin: 0 0 2rem; font-size: 1rem; }
+  .qui { font-family: system-ui, sans-serif; font-size: 0.8rem; font-weight: 600;
+    padding: 0.1rem 0.5rem; border-radius: 1rem; color: #fff; vertical-align: middle; }
+  .toi { background: var(--toi); } .ia { background: var(--ia); }
+  section { border-top: 1px solid var(--trait); padding: 1.2rem 0 0.4rem; }
+  h2 { font-size: 1.35rem; margin: 0 0 0.5rem; }
+  h2 .n { font-family: system-ui, sans-serif; color: var(--doux); margin-right: 0.4rem; }
+  ul, ol { margin: 0.3rem 0 0.8rem; padding-left: 1.3rem; }
+  code { font-family: Consolas, monospace; font-size: 0.92em; background: #efebe3; padding: 0 0.25rem; border-radius: 3px; }
+  blockquote { margin: 0.6rem 0; padding: 0.4rem 0.9rem; border-left: 3px solid var(--toi); background: #f3eee6; }
+  pre { background: #efebe3; padding: 0.8rem 1rem; border-radius: 6px; font-size: 0.9rem; overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Mon système</h1>
+<p class="legende">Le protocole, avec l'atelier, et le concept de l'horizon et du micro but par séance.
+Moi <span class="qui toi">toi</span>, je donne le sens : l'horizon, le micro but, et je tranche.
+L'agent <span class="qui ia">IA</span> fait le reste et prouve ce qu'il dit. Il y a 5 temps, toujours dans le même ordre.</p>
+
+<section>
+<h2><span class="n">1</span>Horizon : où je vais <span class="qui toi">toi</span></h2>
+<ul>
+<li>Fichier <code>horizon/AAAA-MM-JJ.md</code> : mon but global, <strong>100 % mes mots</strong>, rien d'autre.</li>
+<li>Il n'est jamais modifié. Quand mon but change, j'écris un nouveau fichier daté. C'est la date la plus récente qui compte.</li>
+<li>Il change rarement. C'est lui qui donne la direction à tous les micro buts.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">2</span>Micro but : ce que je fais aujourd'hui <span class="qui toi">toi</span> <span class="qui ia">IA</span></h2>
+<ul>
+<li>J'écris ce que je veux aujourd'hui. L'agent recopie mes mots tels quels dans <code>micro/AAAA-MM-JJ.md</code>.</li>
+<li>Il met ce but en forme avec le gabarit :</li>
+</ul>
+<blockquote>« Aujourd'hui je [verbe] [objet], pour [partie de l'horizon], c'est fait quand [preuve visible]. »</blockquote>
+<ul>
+<li>Il ajoute une DoD : 2 à 4 phrases vérifiables par oui ou non, et chaque phrase cite mes mots exacts.</li>
+<li>S'il y a une ambiguïté, il me pose <strong>une</strong> question à la fois. Il ne choisit pas à ma place.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">3</span>Porte : le micro but est-il bon ? <span class="qui ia">IA</span> <span class="qui toi">toi</span></h2>
+<p>On ne commence que si les 5 réponses sont oui :</p>
+<ol>
+<li>Il est relié à l'horizon.</li>
+<li>Il tient en une séance (moins de 70 % du contexte).</li>
+<li>La preuve vient du réel, pas d'un « j'ai rempli ».</li>
+<li>La preuve se juge par oui ou non.</li>
+<li>On peut échouer.</li>
+</ol>
+<p>Si une réponse est non, l'agent recoupe un but plus petit. Je valide le texte final, puis on démarre.</p>
+</section>
+
+<section>
+<h2><span class="n">4</span>Atelier : faire le travail <span class="qui ia">IA</span></h2>
+<ul>
+<li>Par défaut, on prend la solution la plus simple : l'agent travaille seul, dans la séance.</li>
+<li>On passe à l'atelier seulement si le travail demande plusieurs agents ou un jugement indépendant. Un contrat décrit les étapes. Des agents neufs écrivent chacun dans leur propre dossier de sortie. Le lanceur vérifie chaque sortie et arrête tout au premier échec. Ensuite, <strong>2 juges neufs</strong> jugent le travail, sans voir ce que le producteur dit de son propre travail.</li>
+<li>Avant de lancer des agents, l'agent annonce leur nombre et leur coût, et il attend mon accord.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">5</span>Clôture : ce qui reste <span class="qui ia">IA</span></h2>
+<ul>
+<li>L'agent relit la DoD phrase par phrase et répond oui ou non, avec la preuve.</li>
+<li>Les erreurs et les leçons de la séance vont dans <code>findings.md</code>.</li>
+<li>Il écrit une note de passation pour la séance suivante, puis on commite.</li>
+<li>Une séance compte même si tout n'est pas fini : on livre vite, on ajuste vite.</li>
+</ul>
+</section>
+
+<section>
+<h2>Le kit à poser dans un projet</h2>
+<pre>MODE-EMPLOI.md     les 5 temps, en une page
+porte.md           les 5 oui et le gabarit
+horizon/           mon but global, un fichier daté par version
+micro/             mon but du jour, un fichier daté par séance
+CLAUDE-lignes.md   les règles à coller dans le CLAUDE.md du projet</pre>
+<p>Pour démarrer : ouvrir Claude dans le dossier du projet et dire « lis MODE-EMPLOI.md et démarre ».</p>
+</section>
+</main>
+</body>
+</html>
