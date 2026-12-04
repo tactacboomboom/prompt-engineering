@@ -1,0 +1,2 @@
+Consigne : pour chaque question de ton entrée (questions-buts), choisis le sens que la DEMANDE ou l'HORIZON appuient, avec une citation mot pour mot de l'un de ces deux textes. La citation doit être AUTRE que l'expression ambiguë elle-même : la phrase ambiguë ne se tranche pas toute seule. Si aucune citation ne tranche, écris FINALE avec les deux sens restants. Fusionne les questions qui portent sur la même ambiguïté (garde le plus petit numéro).
+N'ajoute aucune exigence. La PORTE n'est pas une source de citation.

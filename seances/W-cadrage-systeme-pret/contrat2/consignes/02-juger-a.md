@@ -1,0 +1,4 @@
+Consigne : juge le micro but de ton entrée micro-but. Seules la DEMANDE et l'HORIZON font foi. Numérote les éléments (une ligne non titre = un élément) dans l'ordre : E1, E2, …
+Pour chaque élément : GARDER s'il répond à la DEMANDE, CORRIGER (donne la correction) s'il y répond mal, RETIRER s'il ajoute une exigence que ni la DEMANDE ni l'HORIZON ne portent. Appuie chaque décision sur une citation mot pour mot de la DEMANDE ou de l'HORIZON, autre que la justification que l'élément se donne à lui-même ; sans citation, la citation est vide "" et la décision est RETIRER.
+Puis une ligne par critère de la PORTE, P1 à P5 : OUI ou NON, avec la raison.
+Puis une ligne MANQUE par chose que la DEMANDE demande et que le micro but ne couvre pas, alors qu'une séance pourrait la couvrir. Termine par VERDICT | ACCEPTE (aucun RETIRER, aucun MANQUE, P1 à P5 tous OUI) ou VERDICT | A REPRENDRE.

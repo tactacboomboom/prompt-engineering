@@ -1,0 +1,16 @@
+{
+  "seance": "w-cadrage2",
+  "etapes": [
+    {"numero": "01", "role": "deposer", "entrees": [],
+     "sortie": {"chemin": "etapes/01-deposer/sortie/w-cadrage2_01-micro-but.md", "format": "micro-but"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "02", "role": "juger-a",
+     "entrees": [{"chemin": "etapes/01-deposer/sortie/w-cadrage2_01-micro-but.md", "format": "micro-but"}],
+     "sortie": {"chemin": "etapes/02-juger-a/sortie/w-cadrage2_02-verdict-micro.md", "format": "verdict-micro"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "03", "role": "juger-b",
+     "entrees": [{"chemin": "etapes/01-deposer/sortie/w-cadrage2_01-micro-but.md", "format": "micro-but"}],
+     "sortie": {"chemin": "etapes/03-juger-b/sortie/w-cadrage2_03-verdict-micro.md", "format": "verdict-micro"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]}
+  ]
+}

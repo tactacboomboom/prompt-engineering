@@ -1,0 +1,12 @@
+E1 | "Aujourd'hui je pose le protocole IA écrit dans le dossier du projet pilote, pour pouvoir l'utiliser lundi 7 décembre 2026" | GARDER | "que je peux utiliser lundi prochain à mon projet" | variante a de la FINALE Q5 : lundi prochain lu comme lundi 7 décembre 2026, le système est posé dans le projet pilote et la preuve est un usage réel, à garder si l'utilisateur choisit a
+E2 | "Aujourd'hui je pose le protocole IA écrit dans le dossier du projet pilote, pour pouvoir l'utiliser lundi 14 décembre 2026" | GARDER | "Ce que je veux c'est mon système prêt à l'emploi" | variante b de la FINALE Q5 : même micro but avec lundi prochain lu comme lundi 14 décembre 2026, à garder si l'utilisateur choisit b, une seule des deux variantes restera
+E3 | "Le protocole IA écrit se trouve dans le dossier du projet pilote." | GARDER | "que je peux utiliser lundi prochain à mon projet" | pour l'utiliser au projet pilote, le système doit être présent dans ce projet
+E4 | "Il s'agit du protocole IA comme méthode écrite, pas de l'outillage des séances." | GARDER | "Si j'arrive à extraire le système agnostique intemporel qui permet de transférer une intention vers une exécution" | le système visé est une méthode agnostique, ce qui précise le sens retenu en Q2 sans ajouter d'exigence
+E5 | "Je démarre la première étape du protocole sur le projet pilote sans demander d'explication à l'agent." | GARDER | "que je peux utiliser lundi prochain" | c'est l'utilisateur qui doit pouvoir utiliser le système, démarrer seul prouve qu'il est prêt à l'emploi pour lui
+E6 | "La première étape démarre même si le protocole n'est pas complet ni figé." | GARDER | "définir une intention trop complexe, c'était reculer le moment de la confrontation au réel" | évite d'attendre un protocole complet avant le premier usage réel
+P1 | OUI | relié à l'horizon par la confrontation au réel du protocole IA et par le fait que ce soit l'utilisateur qui sache le faire, sans epic comme choisi pour la séance W
+P2 | OUI | poser le protocole écrit dans un dossier et tenter d'en démarrer la première étape tient largement dans une séance
+P3 | OUI | la preuve est le démarrage effectif de la première étape sur le projet pilote, pas le fait d'avoir déposé le fichier
+P4 | OUI | soit l'utilisateur démarre la première étape seul, soit il doit demander une explication à l'agent
+P5 | OUI | l'échec est possible si le protocole écrit ne suffit pas pour démarrer la première étape sans aide
+VERDICT | ACCEPTE

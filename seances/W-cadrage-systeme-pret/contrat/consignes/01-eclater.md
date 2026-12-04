@@ -1,0 +1,2 @@
+Consigne : applique l'étape « éclater » à la DEMANDE ci-dessous. Repère chaque expression de la DEMANDE qui admet au moins deux sens pour écrire le micro but de la prochaine séance de travail. Pour chacune, donne les deux sens les plus différents qui restent plausibles.
+Ne réponds à aucune question. N'ajoute aucune exigence : seuls les mots de la DEMANDE et de l'HORIZON font foi. La PORTE dit comment le micro but sera jugé, ce n'est pas une exigence de contenu.

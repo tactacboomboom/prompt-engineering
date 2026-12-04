@@ -1,0 +1,27 @@
+{
+  "seance": "w-cadrage",
+  "etapes": [
+    {"numero": "01", "role": "eclater", "entrees": [],
+     "sortie": {"chemin": "etapes/01-eclater/sortie/w-cadrage_01-questions-buts.md", "format": "questions-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "02", "role": "trancher",
+     "entrees": [{"chemin": "etapes/01-eclater/sortie/w-cadrage_01-questions-buts.md", "format": "questions-buts"}],
+     "sortie": {"chemin": "etapes/02-trancher/sortie/w-cadrage_02-tranche-buts.md", "format": "tranche-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "03", "role": "produire",
+     "entrees": [{"chemin": "etapes/01-eclater/sortie/w-cadrage_01-questions-buts.md", "format": "questions-buts"},
+                 {"chemin": "etapes/02-trancher/sortie/w-cadrage_02-tranche-buts.md", "format": "tranche-buts"}],
+     "sortie": {"chemin": "etapes/03-produire/sortie/w-cadrage_03-micro-but.md", "format": "micro-but"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "04", "role": "juger-a",
+     "entrees": [{"chemin": "etapes/02-trancher/sortie/w-cadrage_02-tranche-buts.md", "format": "tranche-buts"},
+                 {"chemin": "etapes/03-produire/sortie/w-cadrage_03-micro-but.md", "format": "micro-but"}],
+     "sortie": {"chemin": "etapes/04-juger-a/sortie/w-cadrage_04-verdict-micro.md", "format": "verdict-micro"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "05", "role": "juger-b",
+     "entrees": [{"chemin": "etapes/02-trancher/sortie/w-cadrage_02-tranche-buts.md", "format": "tranche-buts"},
+                 {"chemin": "etapes/03-produire/sortie/w-cadrage_03-micro-but.md", "format": "micro-but"}],
+     "sortie": {"chemin": "etapes/05-juger-b/sortie/w-cadrage_05-verdict-micro.md", "format": "verdict-micro"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]}
+  ]
+}
