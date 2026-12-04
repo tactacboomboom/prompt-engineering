@@ -1,0 +1,21 @@
+{
+  "seance": "exemple",
+  "etapes": [
+    {
+      "numero": "01",
+      "role": "producteur",
+      "entrees": [],
+      "sortie": {"chemin": "etapes/01-producteur/sortie/exemple_01-liste-fruits.json", "format": "liste-fruits"},
+      "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]
+    },
+    {
+      "numero": "02",
+      "role": "consommateur",
+      "entrees": [
+        {"chemin": "etapes/01-producteur/sortie/exemple_01-liste-fruits.json", "format": "liste-fruits"}
+      ],
+      "sortie": {"chemin": "etapes/02-consommateur/sortie/exemple_02-longueurs-fruits.md", "format": "longueurs-fruits"},
+      "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]
+    }
+  ]
+}

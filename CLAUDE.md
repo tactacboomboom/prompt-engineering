@@ -20,6 +20,7 @@ Fichiers clés :
 - Séance : un objectif, dans `seances/<lettre>-<slug>/AAAA-MM-JJ-<lettre>-<slug>.md` (slug en kebab-case).
 - Prompt : un concept par fichier, `prompts/NN_<concept>.md`. Les versions vivent dans git, jamais dans le nom (`_v2`, `_final`).
 - Ledger : ajouter des lignes, ne jamais modifier l'en-tête.
+- Horizon : `horizon/AAAA-MM-JJ.md` = le but de l'utilisateur, 100 % ses mots, rien d'autre. Un fichier par version, figé, jamais modifié ; la date la plus récente fait foi.
 - Une leçon apprise va dans `findings.md`. Elle ne devient une règle ici que si l'oublier ferait refaire l'erreur.
 
 ## Outils

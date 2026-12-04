@@ -1,0 +1,2 @@
+{"erreur": "E012", "heuristiques": "AUCUNE"}
+Raison : L'élément faux de l'acte est l'oubli de l'étape 0 dans les étapes mises en ligne ; aucune heuristique de ph.jsonl ne porte sur la liste des étapes à reprendre quand on fixe le but d'un cycle, et PH-1 (l'utilisateur tape la phrase d'intention) ne porte que sur l'auteur du texte : pour en tirer l'empêchement, il faudrait supposer que le « but du cycle 2 » est la phrase d'intention et que l'utilisateur, lui, aurait inclus l'étape 0.
