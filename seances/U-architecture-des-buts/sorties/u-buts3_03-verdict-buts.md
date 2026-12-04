@@ -1,0 +1,21 @@
+E1 | "Le but est enregistré dans un fichier" | GARDER | "Ok, le graver ça c'est sûr." | enregistrer le but dans un fichier est le sens retenu de graver
+E2 | "Le fichier du but est l'objet" | GARDER | "Or, moi c'est mon outil de travail." | le fichier du but est désigné comme l'outil de travail quotidien de l'utilisateur
+E3 | "Un fichier de but contient le texte brut" | GARDER | "Je veux le but pur avec 100% de mes mots." | le texte brut sans ajout ni structure ni découpage est le but pur demandé
+E4 | "Le but est rangé en deux niveaux séparés" | GARDER | "Le déocuper en attracteur global, en micro but." | les deux niveaux demandés sont rangés séparément comme retenu
+E5 | "Attracteur global : le texte de l'horizon entier" | GARDER | "L'intention horizon vers quoi il faut tendre" | l'attracteur global est l'horizon tel quel et reste rangé selon l'existant
+E6 | "Micro but : l'intention du jour" | GARDER | "l'intention du jour qui permet de ship aujourd'hui et d'avoir un retour du réel." | le micro but reprend la définition de l'utilisateur et reçoit son propre dossier
+E7 | "Les deux dossiers sont la structure de rangement" | GARDER | "moi je veux l'architecture sur comment versionner mon but également." | les deux dossiers donnent la structure de rangement des buts demandée
+E8 | "Les fichiers de `horizon/` changent rarement" | GARDER | "Chaque intention à une volatilité." | la fréquence de changement de chaque dossier suit la volatilité propre à chaque niveau
+E9 | "Chaque version est un fichier daté distinct" | GARDER | "Je veux une architecture qui permet le versionnage." | un fichier daté et distinct par version rend le versionnage possible et prolonge l'existant
+E10 | "Le versionnage repose sur l'arborescence des dossiers" | GARDER | "Mais le versionner, le mettre en évidence rapidement." | dossiers et nommage daté suffisent à versionner et à repérer les versions
+E11 | "L'architecture fixe la structure où les versions" | GARDER | "moi je veux l'architecture sur comment versionner mon but également." | la structure de rangement et la règle de création d'une version disent comment versionner le but
+E12 | "Le but courant se voit d'un coup d'œil" | GARDER | "Le retrouver facilement." | la date la plus récente désigne sans effort le but courant
+E13 | "Le fichier qui fait foi se localise" | GARDER | "Le retrouver facilement." | on retrouve le fichier qui fait foi, une ancienne version et un passage précis
+E14 | "Aucune navigation n'est ajoutée à l'intérieur" | GARDER | "Déjà, architecture + but pur" | garder les repères hors du texte préserve le but pur exigé en premier
+E15 | "Un emplacement hors des fichiers de but" | GARDER | "Ensuite on verra pour le sommaire etc." | le sommaire est prévu hors des fichiers de but et rempli plus tard comme l'utilisateur l'a tranché
+E16 | "L'archi de l'atelier couvre l'organisation des dossiers" | CORRIGER | "En fait, il nous faut l'archi de l'atelier, l'archi des buts également." | la source ATELIER ne place pas les dossiers de buts et ne dit pas que chaque séance part du but qui fait foi. Correction : L'archi de l'atelier couvre l'organisation des dossiers et des étapes de chaque séance (racine, contrat, formats, étapes, lanceur, journal) ; la source de l'atelier ne fixe aucune place aux dossiers de buts et ne dit pas d'où part une séance
+E17 | "Chaque séance a une racine unique" | GARDER | "Or, moi je veux et construire des objets, et je dois construire le système qui permet de les construire." | résumé fidèle de la racine de séance de la source ATELIER, emplacement laissé ouvert comme dans la source
+E18 | "Chaque étape a son dossier `etapes/NN-<rôle>/`" | GARDER | "Et que je puisse bien le faire en collaboration avec un agent IA conversationnel." | résumé fidèle des dossiers d'étape et du contrat de la source ATELIER
+E19 | "Le lanceur est le seul à déplacer" | GARDER | "Celle qui contient les verrous automatiques." | résumé fidèle du lanceur et de ses contrôles dans la source ATELIER
+E20 | "`horizon/` et `micro/` sont à la racine" | GARDER | "Le retrouver facilement." | des dossiers de buts à une place fixe hors des séances se retrouvent facilement, et le rappel de la règle retirée est fidèle à la source ATELIER
+VERDICT | ACCEPTE

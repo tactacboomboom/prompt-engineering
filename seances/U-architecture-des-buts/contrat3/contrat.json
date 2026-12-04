@@ -1,0 +1,16 @@
+{
+  "seance": "u-buts3",
+  "etapes": [
+    {"numero": "01", "role": "reviser", "entrees": [],
+     "sortie": {"chemin": "etapes/01-reviser/sortie/u-buts3_01-architecture-buts.md", "format": "architecture-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "02", "role": "juger-a",
+     "entrees": [{"chemin": "etapes/01-reviser/sortie/u-buts3_01-architecture-buts.md", "format": "architecture-buts"}],
+     "sortie": {"chemin": "etapes/02-juger-a/sortie/u-buts3_02-verdict-buts.md", "format": "verdict-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "03", "role": "juger-b",
+     "entrees": [{"chemin": "etapes/01-reviser/sortie/u-buts3_01-architecture-buts.md", "format": "architecture-buts"}],
+     "sortie": {"chemin": "etapes/03-juger-b/sortie/u-buts3_03-verdict-buts.md", "format": "verdict-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]}
+  ]
+}

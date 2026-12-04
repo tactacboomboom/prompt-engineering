@@ -1,0 +1,27 @@
+{
+  "seance": "u-buts",
+  "etapes": [
+    {"numero": "01", "role": "eclater", "entrees": [],
+     "sortie": {"chemin": "etapes/01-eclater/sortie/u-buts_01-questions-buts.md", "format": "questions-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "02", "role": "trancher",
+     "entrees": [{"chemin": "etapes/01-eclater/sortie/u-buts_01-questions-buts.md", "format": "questions-buts"}],
+     "sortie": {"chemin": "etapes/02-trancher/sortie/u-buts_02-tranche-buts.md", "format": "tranche-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "03", "role": "produire",
+     "entrees": [{"chemin": "etapes/01-eclater/sortie/u-buts_01-questions-buts.md", "format": "questions-buts"},
+                 {"chemin": "etapes/02-trancher/sortie/u-buts_02-tranche-buts.md", "format": "tranche-buts"}],
+     "sortie": {"chemin": "etapes/03-produire/sortie/u-buts_03-architecture-buts.md", "format": "architecture-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "04", "role": "juger-a",
+     "entrees": [{"chemin": "etapes/02-trancher/sortie/u-buts_02-tranche-buts.md", "format": "tranche-buts"},
+                 {"chemin": "etapes/03-produire/sortie/u-buts_03-architecture-buts.md", "format": "architecture-buts"}],
+     "sortie": {"chemin": "etapes/04-juger-a/sortie/u-buts_04-verdict-buts.md", "format": "verdict-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]},
+    {"numero": "05", "role": "juger-b",
+     "entrees": [{"chemin": "etapes/02-trancher/sortie/u-buts_02-tranche-buts.md", "format": "tranche-buts"},
+                 {"chemin": "etapes/03-produire/sortie/u-buts_03-architecture-buts.md", "format": "architecture-buts"}],
+     "sortie": {"chemin": "etapes/05-juger-b/sortie/u-buts_05-verdict-buts.md", "format": "verdict-buts"},
+     "outils": ["Read", "Write(sortie/**)", "Edit(sortie/**)"]}
+  ]
+}

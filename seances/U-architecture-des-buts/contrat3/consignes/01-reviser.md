@@ -1,0 +1,6 @@
+Consigne : écris la version 3 de l'architecture des buts de l'utilisateur. Pars de l'ARCHITECTURE V2 ci-dessous et des deux verdicts indépendants VERDICT A et VERDICT B rendus sur elle (ils s'accordent sur toutes les décisions).
+Règles :
+1. Un élément que les deux juges GARDENT reste tel quel. Un élément que les deux juges CORRIGENT reçoit la correction sur laquelle ils s'accordent.
+2. La question finale Q13 est tranchée par l'utilisateur : option b (un emplacement hors des fichiers de but est prévu pour un sommaire et un index séparé, aux repères communs à l'utilisateur et à l'agent, rempli plus tard). Écris cet élément une fois, justifié par [Q13], et retire l'option a. Aucune ligne ne porte FINALE.
+3. Les deux juges demandent que l'architecture de l'atelier soit décrite ici plutôt que par un renvoi. Résume-la à partir de la source ATELIER ci-dessous, en quelques éléments seulement : l'organisation des dossiers et des étapes, et la place des dossiers `horizon/` et `micro/` par rapport à elle. N'invente rien que la source ATELIER ne dise pas ; justifie ces éléments par la citation de la DEMANDE qui demande l'archi de l'atelier.
+Chaque élément porte sa justification entre crochets ([Q<n>] ou ["citation mot pour mot de la DEMANDE ou de l'HORIZON"]). Aucune exigence inventée, pas de code, reste court.

@@ -1,0 +1,2 @@
+Consigne : applique l'étape « éclater » à la DEMANDE ci-dessous. Repère chaque expression de la DEMANDE qui admet au moins deux sens pour concevoir une architecture des buts (par exemple : versionner, mettre en évidence, retrouver, attracteur global, micro but, but pur, architecture des buts). Pour chacune, donne les deux sens les plus différents qui restent plausibles.
+Ne réponds à aucune question. N'ajoute aucune exigence : seuls les mots de la DEMANDE et de l'HORIZON font foi. L'EXISTANT décrit l'état actuel, ce n'est pas une exigence.
