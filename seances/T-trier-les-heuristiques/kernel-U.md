@@ -17,6 +17,6 @@ Lancer l'architecture des buts (budget validé : 3 $) avec `../atelier/atelier.p
 
 [Ouvert]
 Q1 : le tableau de l'instance master n'a pas le projet `atelier` (à faire par le master).
-Q2 : rien n'est commité dans Prompt Engineering (séance T, horizon, `outils/atelier/`, `CLAUDE.md`, `findings.md`).
+Q2 : séance T commitée (4ae40d2), non poussée ; `revue-O.md` (fins de ligne + 4 lignes) et `.obsidian/` laissés hors commit.
 Q3 : protocole IA v1 (leçons de T) non rédigé ; passe heuristiques non faite.
 ---
