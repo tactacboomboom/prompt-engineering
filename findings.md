@@ -133,3 +133,9 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Des juges successifs renvoient toujours « à reprendre » : limiter les tours à 2 ou 3. Un seuil que le but ne tranche pas (certain contre probable) devient un champ de sortie compté par un script, pas un choix.
 - Faille du protocole, étape « trancher » : quand la seule preuve donnée pour trancher une ambiguïté est la phrase ambiguë elle-même, rien n'est tranché, c'est juste reformulé (Q11 : « connaissances qui servent nos intérêts » devenu « tri, on garde seulement »). Exiger une citation autre que la phrase en cause.
 - Ratés de T : briefs et scripts produits en parallèle sans format commun (les scripts ne lisaient pas la sortie) ; des noms de fichiers sources qui trompaient sur la séance (`findings-depuis-P.md` contenait S) ; une chaîne qui continuait après une sortie manquante. Fixer d'abord le contrat (formats, noms), et arrêter la chaîne au premier fichier manquant.
+
+### Séance X (2026-12-04) : kit du système et onglet « Mon système »
+- `claude -p` : le prompt doit venir avant `--allowedTools`, sinon il est pris pour un nom d'outil et rien ne part (0 $ perdu, un lancement raté).
+- Juges lancés en arrière-plan (`&` puis `wait`) : leur `resultat.json` a disparu, donc pas de coût affiché. Coût retrouvé à partir des tokens des journaux `~/.claude/projects/<dossier>/*.jsonl`, avec un prix calé sur un agent dont le coût est connu. Lancer les juges un par un, ou écrire le JSON avec un chemin absolu.
+- Un horizon fictif ambigu fait poser une question au testeur : le critère « sans poser de question » mesurait l'exemple, pas le mode d'emploi. Choisir un exemple sans ambiguïté, ou juger « les étapes sont suivies ».
+- Kit posé par l'utilisateur dans un sous-dossier `kit/`, sans les règles du CLAUDE.md : la consigne « à la racine » ne suffisait pas. Donner le chemin complet et vérifier par script (fichiers identiques, règles comptées).
