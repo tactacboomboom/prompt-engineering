@@ -139,3 +139,9 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Juges lancés en arrière-plan (`&` puis `wait`) : leur `resultat.json` a disparu, donc pas de coût affiché. Coût retrouvé à partir des tokens des journaux `~/.claude/projects/<dossier>/*.jsonl`, avec un prix calé sur un agent dont le coût est connu. Lancer les juges un par un, ou écrire le JSON avec un chemin absolu.
 - Un horizon fictif ambigu fait poser une question au testeur : le critère « sans poser de question » mesurait l'exemple, pas le mode d'emploi. Choisir un exemple sans ambiguïté, ou juger « les étapes sont suivies ».
 - Kit posé par l'utilisateur dans un sous-dossier `kit/`, sans les règles du CLAUDE.md : la consigne « à la racine » ne suffisait pas. Donner le chemin complet et vérifier par script (fichiers identiques, règles comptées).
+
+### Séance AA (2026-12-05) : protocole IA sur l'horizon, sans l'utilisateur
+- Seuil « 3 modèles sur 3, citation d'une autre phrase » : 0 ambiguïté tranchée sur 24. Le texte seul ne tranche pas ses ambiguïtés ; l'utilisateur a répondu aux 14 questions fusionnées en un message.
+- Juges à 12/12 pendant que la reconstruction à l'aveugle trouvait 8 écarts sur 23 : une grille qui couvre 16 phrases sur 57 rend les juges aveugles au reste. Mesurer le sens par reconstruction (lettres comparées par script) et par couverture, pas par les juges.
+- Coût réel : 34 lancements, 6,62 $ (0,05 à 0,50 $ par agent), loin des 45 000 tokens fixes de O.
+- Ratés : tours successifs copiés dans `donnees-tourN/` au lieu d'un commit par tour (vu par l'utilisateur) ; format de reconstruction à une seule lettre, alors que des réponses en valaient deux (3 faux silences) ; l'orchestrateur a lu les sorties pour diagnostiquer ; clôture à 80 % pour 70 % prévus.

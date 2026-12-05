@@ -1,0 +1,463 @@
+{
+ "resolues": [],
+ "ouvertes": [
+  {
+   "id": "A1",
+   "question": "Que devient l'horizon actuel ?",
+   "options": {
+    "A": "L'horizon actuel est abandonné et remplacé par l'assemblage des pièces du puzzle.",
+    "B": "L'horizon actuel reste, mais il n'est plus la priorité : la priorité est d'assembler toutes les pièces.",
+    "C": "L'horizon actuel est réécrit à partir des pièces dénombrées, sans y ajouter des phrases."
+   },
+   "choix": [
+    "AUCUNE",
+    "B",
+    "B"
+   ],
+   "citations_valides": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "A2",
+   "question": "Que veut dire « en même temps » ?",
+   "options": {
+    "A": "Toutes les pièces sont construites en parallèle, dans une même période de travail.",
+    "B": "Toutes les pièces sont pensées ensemble dans un seul système cohérent, même si on les construit l'une après l'autre.",
+    "C": "Aucune pièce n'est livrée seule : on ne livre que l'assemblage complet."
+   },
+   "choix": [
+    "B",
+    "AUCUNE",
+    "B"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "A3",
+   "question": "Qu'est-ce qu'une « pièce du puzzle » ?",
+   "options": {
+    "A": "Une pièce est une « catégorie » (une couche : le duo, les règles, le traducteur, l'intention, scrum, l'orchestration).",
+    "B": "Une pièce est une des « dizaines de choses » étudiées ensemble, à ranger ensuite dans des catégories.",
+    "C": "Une pièce est un fichier ou un outil déjà fabriqué dans ce projet."
+   },
+   "choix": [
+    "B",
+    "AUCUNE",
+    "B"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "A4",
+   "question": "Qui forme le kernel ?",
+   "options": {
+    "A": "L'utilisateur et cet agent conversationnel précis (Claude).",
+    "B": "L'utilisateur et n'importe quel agent conversationnel : c'est « mon utilisation d'un agent conversationnel » qui compte.",
+    "C": "Le duo en tant que catégorie, avec ses responsabilités, quel que soit l'humain ou l'agent."
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "B"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "A5",
+   "question": "Qu'est-ce que le traducteur ?",
+   "options": {
+    "A": "La couche de décomposition elle-même : éclater, préciser, nommer, definir, attaquer, trancher, executer, juger.",
+    "B": "Un langage informatique (formats, contrats) que l'agent reçoit à la place du langage humain.",
+    "C": "Un outil ou un programme séparé qui convertit le langage humain en langage machine."
+   },
+   "choix": [
+    "A",
+    "B",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "A6",
+   "question": "D'où vient le « retour réel » ?",
+   "options": {
+    "A": "De l'usage réel du morceau livré par l'utilisateur lui-même.",
+    "B": "D'utilisateurs ou d'un marché extérieurs au duo.",
+    "C": "D'un jugement ou d'un test automatique du morceau livré."
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "A7",
+   "question": "Que veut dire « linéager » ?",
+   "options": {
+    "A": "Relier chaque morceau à la partie de l'horizon d'où il vient, pour garder une trace.",
+    "B": "Vérifier, avant de le faire, qu'un morceau n'est pas une digression de l'horizon.",
+    "C": "Ordonner les morceaux en une suite, jour après jour, qui converge vers l'horizon."
+   },
+   "choix": [
+    "AUCUNE",
+    "A",
+    "A"
+   ],
+   "citations_valides": [
+    false,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "A8",
+   "question": "Que compte le budget en $ ?",
+   "options": {
+    "A": "Le coût d'usage de l'agent (abonnement, jetons, API).",
+    "B": "Tout le coût du projet, y compris le temps de l'utilisateur.",
+    "C": "Un plafond fixé à l'avance, que scrum et ses rituels doivent respecter."
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "A9",
+   "question": "Qu'est-ce que « l'instance 1 » ?",
+   "options": {
+    "A": "L'instance Claude principale, avec qui l'utilisateur parle et qui envoie l'équipe.",
+    "B": "La première de plusieurs instances Claude code qui travaillent en même temps.",
+    "C": "Un rôle d'orchestration précis, tenu par l'agent, à côté des rôles de l'utilisateur."
+   },
+   "choix": [
+    "A",
+    "AUCUNE",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "A10",
+   "question": "Où en est le pool de 52 rôles ?",
+   "options": {
+    "A": "Le pool de 52 rôles existe déjà ; il reste à le relier à la formation de l'équipe.",
+    "B": "Le pool est encore à fabriquer (« Que j'ai fabriqué mon pool de rôle ») ; le nombre 52 est une cible.",
+    "C": "Le nombre 52 est indicatif : le pool peut grandir ou diminuer."
+   },
+   "choix": [
+    "B",
+    "B",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "A11",
+   "question": "La confiance dans quoi ?",
+   "options": {
+    "A": "La confiance dans le résultat livré par l'équipe pour le but du jour.",
+    "B": "La confiance dans le choix des rôles de l'équipe.",
+    "C": "La confiance que l'on converge, presque sûrement, vers l'horizon."
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "A12",
+   "question": "Qu'est-ce qu'une « contamination » ?",
+   "options": {
+    "A": "Le contexte d'une instance qui passe dans une autre instance.",
+    "B": "Une instance qui modifie des fichiers hors de son dossier ou de son rôle.",
+    "C": "L'interprétation de l'agent qui se mêle aux mots de l'utilisateur (quiproquo)."
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "B1",
+   "question": "Qu'est-ce que le kernel, autour duquel gravite le projet ?",
+   "options": {
+    "A": "Le duo « toi et moi » en tant que personnes agissantes : « C'est ce duo qui permet d'agir »",
+    "B": "« Mon utilisation d'un agent conversationnel », c'est-à-dire ma pratique, quel que soit l'agent ou l'instance",
+    "C": "Le duo avec ses « résponsabilités » et « les règles qui nous obliges à bien travailler ensemble »",
+    "D": "Le duo avec les règles et le « traducteur entre toi et moi »"
+   },
+   "choix": [
+    "A",
+    "AUCUNE",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B2",
+   "question": "Que veut dire assembler les pièces « en même temps » ?",
+   "options": {
+    "A": "Toutes les pièces doivent être construites et fonctionner ensemble avant de s'en servir",
+    "B": "Toutes les pièces doivent être vues et reliées dans une même vision, puis construites une par une",
+    "C": "Une version minimale de chaque pièce est faite d'emblée, puis toutes sont améliorées ensemble"
+   },
+   "choix": [
+    "B",
+    "AUCUNE",
+    "B"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B3",
+   "question": "Quel est le rapport entre « pièces » et « catégories » ?",
+   "options": {
+    "A": "Les catégories regroupent plusieurs pièces : on compte d'abord les pièces, puis on les classe",
+    "B": "Une pièce et une catégorie sont la même chose : chaque couche citée est une pièce",
+    "C": "Les catégories sont les couches déjà citées dans « comment je vois les choses », et les pièces sont à retrouver parmi les « dizaines de choses » étudiées"
+   },
+   "choix": [
+    "C",
+    "AUCUNE",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B4",
+   "question": "Qu'est-ce que le « traducteur » doit être ?",
+   "options": {
+    "A": "La « couche de décomposition : éclater, préciser, nommer, definir, attaquer, trancher, executer, juger », suivie comme un protocole",
+    "B": "Un programme qui transforme mes phrases en « langage informatique » avant que tu les reçoives",
+    "C": "Le protocole de décomposition, dont le résultat est écrit dans un format machine vérifiable"
+   },
+   "choix": [
+    "C",
+    "C",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "B5",
+   "question": "Qu'est-ce qu'un morceau assez petit, avec un « retour réel » ?",
+   "options": {
+    "A": "Un « but du jour » : un ticket quotidien livré et jugé dans la journée",
+    "B": "Un livrable confronté à des utilisateurs ou au monde extérieur, quelle que soit sa durée",
+    "C": "Un livrable dont la réussite est vérifiée par un juge ou un script"
+   },
+   "choix": [
+    "A",
+    "AUCUNE",
+    "A"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B6",
+   "question": "Que doit-il arriver à un morceau qui n'est pas rattaché à l'horizon (« linéagés sans fuites ») ?",
+   "options": {
+    "A": "Il est interdit : on ne peut pas l'exécuter",
+    "B": "Il est signalé, et je décide si on l'exécute",
+    "C": "Il peut conduire à réviser l'horizon, puisque « plus je travail dessus, plus ma vision s'éclaircie »",
+    "D": "Il est exécuté mais compté à part comme digression"
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "B7",
+   "question": "Qu'attends-tu de la plage de temps et du budget ?",
+   "options": {
+    "A": "Une estimation pour atteindre tout l'horizon, révisée au fil des retours",
+    "B": "Une limite fixée d'avance, à laquelle le découpage de l'horizon doit se plier",
+    "C": "Une plage et un budget par sprint, selon « scrum et ses rituels », sans engagement sur l'horizon entier"
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "B8",
+   "question": "Comment les rôles sont-ils répartis entre toi, l'instance 1 et l'équipe ?",
+   "options": {
+    "A": "Moi et l'instance 1 tenons chacun plusieurs rôles",
+    "B": "Je tiens plusieurs rôles, dont celui que tient aussi l'instance 1",
+    "C": "Moi et l'instance 1 pilotons (plusieurs rôles), et l'équipe d'autres instances fait le travail"
+   },
+   "choix": [
+    "C",
+    "AUCUNE",
+    "C"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B9",
+   "question": "Le pool de 52 rôles doit-il être complet avant de former des équipes ?",
+   "options": {
+    "A": "Oui : les 52 rôles sont fabriqués et enrichis d'abord",
+    "B": "Non : un rôle est fabriqué ou enrichi quand un but du jour en a besoin",
+    "C": "Les 52 sont listés d'abord, puis enrichis au fil des « sessions »"
+   },
+   "choix": [
+    "A",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "B10",
+   "question": "Comment le « seuil de confiance » doit-il être établi ?",
+   "options": {
+    "A": "Par un chiffre mesuré, à atteindre avant d'accepter un travail",
+    "B": "Par la composition de l'équipe : producteur, juge et script adaptés au but",
+    "C": "Par des vérifications passées ou échouées (juge et script), sans chiffre"
+   },
+   "choix": [
+    "B",
+    "AUCUNE",
+    "B"
+   ],
+   "citations_valides": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "B11",
+   "question": "Sous quelle forme veux-tu le savoir ?",
+   "options": {
+    "A": "Un état que je consulte quand je veux",
+    "B": "Un rapport produit à chaque rituel ou à chaque fin de but du jour",
+    "C": "Des contrôles automatiques qui bloquent ou alertent dès que quelque chose n'est pas respecté"
+   },
+   "choix": [
+    "AUCUNE",
+    "AUCUNE",
+    "AUCUNE"
+   ],
+   "citations_valides": [
+    false,
+    false,
+    false
+   ]
+  },
+  {
+   "id": "B12",
+   "question": "À quoi reconnaît-on que le système visé par cet horizon est réussi ?",
+   "options": {
+    "A": "Il est réutilisable tel quel pour chacun de mes « projets en tête », de tout domaine",
+    "B": "Il a permis de mener un premier « projet d'envergure » jusqu'au bout",
+    "C": "Les conditions énumérées (bonnes pratiques, horizons et tickets, lignage, pool de rôle, suivi) sont toutes en place"
+   },
+   "choix": [
+    "C",
+    "A",
+    "C"
+   ],
+   "citations_valides": [
+    true,
+    true,
+    true
+   ]
+  }
+ ]
+}

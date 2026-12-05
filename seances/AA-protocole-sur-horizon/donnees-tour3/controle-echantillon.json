@@ -1,0 +1,30 @@
+{
+ "controles": [
+  {
+   "index": 10,
+   "ajoute_du_sens": false,
+   "explication": "Simple fusion des deux phrases de « Et il nous faut un kernel à notre projet. Comme ça on saura autour de quoi gravite notre projet. », sans rien ajouter ni déformer."
+  },
+  {
+   "index": 15,
+   "ajoute_du_sens": false,
+   "explication": "Remplacer « Tu » par « L'agent » est couvert par la réponse Q4 (« B. » : toi et n'importe quel agent), le reste reprend « Tu reste toujours une machine, et une machine, ça a besoin de langage informatique. »"
+  },
+  {
+   "index": 24,
+   "ajoute_du_sens": false,
+   "explication": "La phrase reformule fidèlement « vient le fait de linéager ce découpage de l'horizon en petits morceaux. Car si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon. » ; le « doit » reste dans l'esprit du texte, même s'il ne mentionne pas le « fork » toléré en Q8."
+  },
+  {
+   "index": 31,
+   "ajoute_du_sens": false,
+   "explication": "Reprend fidèlement « disons que toi tu es la \"master session\". Et que on envoie au charbon des agents qui font le boulot dans d'autres instance via le pilote qu'on a construit \"atelier\". » en gardant le « En gros », mais sans dire que l'utilisateur considère que cela « reste à définir »."
+  },
+  {
+   "index": 51,
+   "ajoute_du_sens": false,
+   "explication": "Reprend « Alors je vais pouvoir réellement fabriquer n'importe quoi. Et Dieu sait que j'ai plein de projets en tête. » en changeant seulement le temps du verbe, sans changer le sens."
+  }
+ ],
+ "ajouts": 0
+}

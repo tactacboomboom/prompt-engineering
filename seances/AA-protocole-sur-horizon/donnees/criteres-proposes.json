@@ -1,0 +1,101 @@
+{
+ "criteres": [
+  {
+   "nom": "assemblage-simultane-des-pieces",
+   "phrase_source": "Ce que je veux, c'est assembler toutes les pièces du puzzle en même temps."
+  },
+  {
+   "nom": "denombrer-pieces-et-categories",
+   "phrase_source": "Il faut déjà commencer par dénombrer les pièces du puzzle. Ensuite, on saura combien de \"catégories\" on doit assembler."
+  },
+  {
+   "nom": "kernel-duo-humain-ia",
+   "phrase_source": "Le kernel, c'est toi et moi. Mon utilisation d'un agent conversationnel. C'est ce duo qui permet d'agir."
+  },
+  {
+   "nom": "regles-de-bonne-collaboration",
+   "phrase_source": "Ensuite les règles qui nous obliges à bien travailler ensemble."
+  },
+  {
+   "nom": "traducteur-langage-humain-machine",
+   "phrase_source": "ce qu'il faut, c'est un traducteur entre moi qui te parle en langage humain. Et toi qui reçoit du langage machine."
+  },
+  {
+   "nom": "decoupage-horizon-livraisons-rapides",
+   "phrase_source": "son ingénierie pour découper l'horizon en morceau tellement petit, qu'il est possible de \"ship vite + retour réel\""
+  },
+  {
+   "nom": "lignage-convergence-vers-horizon",
+   "phrase_source": "si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon."
+  },
+  {
+   "nom": "temps-et-budget-scrum",
+   "phrase_source": "je peux déterminer une plage de temps et un budget en $ pour atteindre l'horizon ? Ca c'est scrum et ses rituels."
+  },
+  {
+   "nom": "orchestration-multi-roles",
+   "phrase_source": "une ingénierie d'orchestration, qu'on a pas vraiment encore démarré, mais où je serais plusieurs rôles et l'instance 1 aussi."
+  },
+  {
+   "nom": "equipe-du-jour-pool-roles",
+   "phrase_source": "cette équipe est composé d'un set de rôle choisi dans un pool de 52 rôles. Tous enrichi par des théorèmes, et des heuristiques de sessions."
+  },
+  {
+   "nom": "suivi-etat-et-respect",
+   "phrase_source": "Et que je sais systématiquement, où on en est, si ça avance, si tout est respecté."
+  },
+  {
+   "nom": "finalite-fabriquer-tout-projet",
+   "phrase_source": "Alors je vais pouvoir réellement fabriquer n'importe quoi."
+  },
+  {
+   "nom": "priorite-assembler-le-puzzle",
+   "phrase_source": "Ce que je veux en priorité : ce n'est pas conserver mon horizon, ou ajouter des phrase dans mon horizon. Ce que je veux, c'est assembler toutes les pièces du puzzle en même temps."
+  },
+  {
+   "nom": "denombrer-pieces-d-abord",
+   "phrase_source": "Il faut déjà commencer par dénombrer les pièces du puzzle."
+  },
+  {
+   "nom": "kernel-duo-humain-agent",
+   "phrase_source": "Le kernel, c'est toi et moi. Mon utilisation d'un agent conversationnel."
+  },
+  {
+   "nom": "regles-de-collaboration",
+   "phrase_source": "Ensuite les règles qui nous obliges à bien travailler ensemble."
+  },
+  {
+   "nom": "traducteur-humain-machine",
+   "phrase_source": "ce qu'il faut, c'est un traducteur entre moi qui te parle en langage humain. Et toi qui reçoit du langage machine."
+  },
+  {
+   "nom": "decomposition-en-huit-etapes",
+   "phrase_source": "éclater, préciser, nommer, definir, attaquer, trancher, executer, juger"
+  },
+  {
+   "nom": "horizon-decoupe-en-petits-morceaux",
+   "phrase_source": "Cette distinction entre l'horizon, et le présent. Et son ingénierie pour découper l'horizon en morceau tellement petit, qu'il est possible de \"ship vite + retour réel\"."
+  },
+  {
+   "nom": "lineage-sans-divergence",
+   "phrase_source": "Car si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon."
+  },
+  {
+   "nom": "temps-et-budget-scrum",
+   "phrase_source": "je peux déterminer une plage de temps et un budget en $ pour atteindre l'horizon ? Ca c'est scrum et ses rituels."
+  },
+  {
+   "nom": "orchestration-pas-encore-demarree",
+   "phrase_source": "Et une ingénierie d'orchestration, qu'on a pas vraiment encore démarré, mais où je serais plusieurs rôles et l'instance 1 aussi."
+  },
+  {
+   "nom": "equipe-pool-52-roles",
+   "phrase_source": "Et cette équipe est composé d'un set de rôle choisi dans un pool de 52 rôles."
+  },
+  {
+   "nom": "suivi-systematique-avancement",
+   "phrase_source": "Et que je sais systématiquement, où on en est, si ça avance, si tout est respecté."
+  }
+ ],
+ "rejetes": []
+}

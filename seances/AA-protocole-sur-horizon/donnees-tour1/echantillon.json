@@ -1,0 +1,29 @@
+{
+ "echantillon": [
+  {
+   "texte": "Ce qu'il faut avoir en tête, c'est que plus je travaille sur ce projet, plus ma vision s'éclaircit.",
+   "source": "Mais ce qu'il faut avoir en tête, c'est que plus je travail dessus, plus ma vision s'éclaircie.",
+   "index": 3
+  },
+  {
+   "texte": "Voici comment je vois les choses à l'instant t : le kernel, c'est toi et moi, c'est-à-dire le duo que je forme avec l'agent conversationnel que j'utilise.",
+   "source": "voici comment je vois les choses à l'instant t de ma mémoire : Le kernel, c'est toi et moi. Mon utilisation d'un agent conversationnel.",
+   "index": 7
+  },
+  {
+   "texte": "C'est ce duo qui permet d'agir.",
+   "source": "C'est ce duo qui permet d'agir.",
+   "index": 8
+  },
+  {
+   "texte": "Soit nous avons la même définition des mots, et cela ne fonctionne pas parce que c'est moi qui avais un problème de vocabulaire (tu es mon miroir).",
+   "source": "soit on a la même définition des mots et ça ne fonctionne pas car c'est moi qui avait un problème de vocabulaire (tu es mon miroir).",
+   "index": 15
+  },
+  {
+   "texte": "Ensuite, il faut linéager ce découpage de l'horizon en petits morceaux, car si un morceau est une digression de l'horizon, alors nous divergeons au lieu de converger vers l'horizon.",
+   "source": "Ensuite, vient le fait de linéager ce découpage de l'horizon en petits morceaux. Car si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon.",
+   "index": 21
+  }
+ ]
+}

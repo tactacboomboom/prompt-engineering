@@ -1,0 +1,58 @@
+{
+ "resolues": [
+  {
+   "id": "1",
+   "cas": "L'horizon réécrit écrit : « Priorité : assembler toutes les pièces du puzzle », puis présente les couches dans un ordre de construction (d'abord le duo, puis les règles, puis le traducteur, etc.). Les mots « en même temps » n'y figurent pas, et rien ne dit que la priorité n'est pas de conserver l'horizon.",
+   "reponse": "Exiger que la simultanéité soit dite explicitement dans le passage cité (sinon : non)."
+  },
+  {
+   "id": "3",
+   "cas": "L'horizon réécrit écrit : « Il faut un kernel au projet, pour savoir autour de quoi il gravite. Hypothèse actuelle, à confirmer : le duo que je forme avec l'agent conversationnel. » Le duo est donc présenté comme une hypothèse provisoire et non comme un fait acquis.",
+   "reponse": "Accepter la réserve temporelle (vision à l'instant t) mais refuser la formule « à confirmer », qui remet la désignation à plus tard."
+  },
+  {
+   "id": "4",
+   "cas": "L'horizon réécrit écrit : « Le traducteur entre toi et moi, c'est la couche de décomposition : éclater, préciser, nommer, définir, attaquer, trancher, exécuter, juger. Elle évite les quiproquos quand je parle en langage humain. » Les mots « langage machine » ou « langage informatique » n'apparaissent nulle part.",
+   "reponse": "Les deux côtés doivent être nommés explicitement dans le passage cité ; sinon : non."
+  },
+  {
+   "id": "6",
+   "cas": "L'horizon réécrit écrit : « Une fois l'horizon découpé, chaque sprint reçoit une durée et un budget, fixés en planification de sprint et revus en rétrospective. » Le mot « scrum » n'y figure pas, le budget n'a pas de devise, et durée et budget portent sur le sprint et non sur l'atteinte de l'horizon.",
+   "reponse": "Exiger le mot « scrum », un budget en $ et une portée « atteindre l'horizon » ; un seul manque donne « non »."
+  },
+  {
+   "id": "8",
+   "cas": "L'horizon réécrit écrit : « Je dois pouvoir savoir à tout moment où on en est et si les règles sont respectées. » L'avancement n'est pas nommé à part, « systématiquement » est remplacé par « à tout moment », et « tout » est restreint aux règles.",
+   "reponse": "Les trois points doivent apparaître distinctement dans le passage cité ; deux sur trois donnent « non »."
+  }
+ ],
+ "ouvertes": [
+  {
+   "id": "2",
+   "cas": "L'horizon réécrit ne demande pas de dénombrer : il fait lui-même le dénombrement. Il s'ouvre par « Le puzzle compte sept pièces : » suivi de la liste, puis annonce « soit sept catégories à assembler ». Aucune phrase ne dit qu'il faut commencer par compter.",
+   "choix": [
+    "C",
+    "B",
+    "B"
+   ]
+  },
+  {
+   "id": "5",
+   "cas": "L'horizon réécrit écrit : « Les morceaux sont linéagés vers l'horizon, de sorte que je converge presque sûrement vers lui. Une digression reste possible si elle est signalée comme telle. »",
+   "choix": [
+    "C",
+    "C",
+    "A"
+   ]
+  },
+  {
+   "id": "7",
+   "cas": "L'horizon réécrit écrit : « L'orchestration : je tiens plusieurs rôles, l'instance 1 aussi. » Il ne dit rien de l'état d'avancement de cette ingénierie, au motif qu'un horizon décrit une cible et non un état passager.",
+   "choix": [
+    "C",
+    "AUCUNE",
+    "A"
+   ]
+  }
+ ]
+}

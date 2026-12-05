@@ -1,0 +1,271 @@
+{
+ "seance": "aa",
+ "etapes": [
+  {
+   "numero": "01",
+   "role": "eclateur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/01-eclateur/sortie/aa_01-questions.json",
+    "format": "questions"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "02",
+   "role": "eclateur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/02-eclateur/sortie/aa_02-questions.json",
+    "format": "questions"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "03",
+   "role": "preciseur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/03-preciseur/sortie/aa_03-reponses.json",
+    "format": "reponses"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "04",
+   "role": "preciseur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/04-preciseur/sortie/aa_04-reponses.json",
+    "format": "reponses"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "05",
+   "role": "preciseur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/05-preciseur/sortie/aa_05-reponses.json",
+    "format": "reponses"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "06",
+   "role": "nommeur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/06-nommeur/sortie/aa_06-criteres.json",
+    "format": "criteres"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "07",
+   "role": "nommeur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/07-nommeur/sortie/aa_07-criteres.json",
+    "format": "criteres"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "08",
+   "role": "selecteur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/08-selecteur/sortie/aa_08-criteres-retenus.json",
+    "format": "criteres"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "09",
+   "role": "definisseur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/09-definisseur/sortie/aa_09-grille.json",
+    "format": "grille"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "10",
+   "role": "reconstructeur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/10-reconstructeur/sortie/aa_10-reponses-depuis-grille.json",
+    "format": "reponses"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "11",
+   "role": "attaquant",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/11-attaquant/sortie/aa_11-cas-limites.json",
+    "format": "cas"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "12",
+   "role": "trancheur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/12-trancheur/sortie/aa_12-decisions.json",
+    "format": "decisions"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "13",
+   "role": "trancheur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/13-trancheur/sortie/aa_13-decisions.json",
+    "format": "decisions"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "14",
+   "role": "trancheur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/14-trancheur/sortie/aa_14-decisions.json",
+    "format": "decisions"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "15",
+   "role": "producteur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/15-producteur/sortie/aa_15-horizon-reecrit.json",
+    "format": "reecriture"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "16",
+   "role": "juge",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/16-juge/sortie/aa_16-verdicts.json",
+    "format": "verdicts"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "17",
+   "role": "juge",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/17-juge/sortie/aa_17-verdicts.json",
+    "format": "verdicts"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "18",
+   "role": "reconstructeur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/18-reconstructeur/sortie/aa_18-reponses-depuis-livrable.json",
+    "format": "reponses"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  },
+  {
+   "numero": "19",
+   "role": "verificateur",
+   "entrees": [],
+   "sortie": {
+    "chemin": "etapes/19-verificateur/sortie/aa_19-controles-echantillon.json",
+    "format": "controles"
+   },
+   "outils": [
+    "Read",
+    "Write(sortie/**)",
+    "Edit(sortie/**)"
+   ]
+  }
+ ]
+}

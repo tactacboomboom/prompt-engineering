@@ -1,0 +1,30 @@
+{
+ "controles": [
+  {
+   "index": 3,
+   "ajoute_du_sens": false,
+   "explication": "Simple correction orthographique de « plus je travail dessus, plus ma vision s'éclaircie », où « dessus » renvoie bien au projet évoqué juste avant (« on a beaucoup travaillé dans ce projet »)."
+  },
+  {
+   "index": 11,
+   "ajoute_du_sens": false,
+   "explication": "Les deux parties viennent mot pour mot de la réponse Q2 (« j'ai beaucoup travaillé ces derniers mois » et « Toutes les briques de l'horizons dont je te parle existent quelque part dans mon éco-système »), seuls l'orthographe et le pronom sont ajustés."
+  },
+  {
+   "index": 14,
+   "ajoute_du_sens": false,
+   "explication": "« Autour duquel gravite le projet » reprend « on saura autour de quoi gravite notre projet », et « le duo […] avec l'agent conversationnel » correspond à « C'est ce duo » et à la réponse Q4 B (toi et n'importe quel agent)."
+  },
+  {
+   "index": 39,
+   "ajoute_du_sens": false,
+   "explication": "Reformulation fidèle de la réponse Q9 (« ça c'est à définir » puis l'objectif à terme du modèle de prédiction), sans rien ajouter."
+  },
+  {
+   "index": 50,
+   "ajoute_du_sens": false,
+   "explication": "La phrase change la condition « Si j'ai les bonnes pratiques… » (condition pour « fabriquer n'importe quoi ») en un besoin ; le sens reste le même, et Q10 le confirme (« Je ne connais pas encore toute les bonne pratiques pour ne rien contaminer »)."
+  }
+ ],
+ "ajouts": 0
+}

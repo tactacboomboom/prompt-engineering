@@ -1,0 +1,100 @@
+{
+ "cas": [
+  {
+   "id": "1",
+   "nom": "priorite-assembler-le-puzzle",
+   "cas": "L'horizon réécrit écrit : « Priorité : assembler toutes les pièces du puzzle », puis présente les couches dans un ordre de construction (d'abord le duo, puis les règles, puis le traducteur, etc.). Les mots « en même temps » n'y figurent pas, et rien ne dit que la priorité n'est pas de conserver l'horizon.",
+   "lecture_1": "Le critère est satisfait : l'assemblage de toutes les pièces est bien désigné comme priorité, et « toutes » suffit à couvrir l'idée d'un assemblage d'ensemble. L'horizon dit « assembler toutes les pièces du puzzle en même temps », la réécriture en reprend l'essentiel.",
+   "lecture_2": "Le critère n'est pas satisfait : la simultanéité (« en même temps ») est le cœur de la priorité, et une présentation couche après couche décrit un assemblage successif, ce qui est autre chose. L'absence de l'opposition avec « conserver mon horizon » aggrave l'écart.",
+   "options": {
+    "A": "Exiger que la simultanéité soit dite explicitement dans le passage cité (sinon : non).",
+    "B": "Accepter « toutes les pièces » comme suffisant, tant qu'aucune phrase n'impose un assemblage pièce après pièce.",
+    "C": "Exiger en plus la présence de l'opposition : la priorité n'est ni de conserver l'horizon ni d'y ajouter des phrases."
+   }
+  },
+  {
+   "id": "2",
+   "nom": "denombrer-pieces-et-categories",
+   "cas": "L'horizon réécrit ne demande pas de dénombrer : il fait lui-même le dénombrement. Il s'ouvre par « Le puzzle compte sept pièces : » suivi de la liste, puis annonce « soit sept catégories à assembler ». Aucune phrase ne dit qu'il faut commencer par compter.",
+   "lecture_1": "Le critère est satisfait, et même dépassé : le dénombrement est placé en premier dans le texte et relié au nombre de catégories. L'horizon dit « Il faut déjà commencer par dénombrer les pièces du puzzle » : la réécriture a obéi.",
+   "lecture_2": "Le critère n'est pas satisfait : il demande que l'horizon réécrit « demande de commencer par dénombrer ». Un résultat de comptage figé n'est pas une demande ; il fait disparaître l'étape, et le nombre annoncé n'est pas vérifiable depuis le texte d'origine, qui ne donne aucun total.",
+   "options": {
+    "A": "Un dénombrement déjà effectué en tête du texte vaut satisfaction du critère.",
+    "B": "Seule une consigne explicite de dénombrer d'abord satisfait le critère ; un comptage déjà fait ne suffit pas.",
+    "C": "Accepter le comptage déjà fait seulement si le texte dit aussi que ce compte est la première étape et qu'il détermine le nombre de catégories."
+   }
+  },
+  {
+   "id": "3",
+   "nom": "kernel-duo-humain-ia",
+   "cas": "L'horizon réécrit écrit : « Il faut un kernel au projet, pour savoir autour de quoi il gravite. Hypothèse actuelle, à confirmer : le duo que je forme avec l'agent conversationnel. » Le duo est donc présenté comme une hypothèse provisoire et non comme un fait acquis.",
+   "lecture_1": "Le critère est satisfait : le kernel est nommé et identifié au duo. Le caractère provisoire est fidèle à l'horizon, qui dit « Et il nous faut un kernel à notre projet » et parle « à l'instant t de ma mémoire ».",
+   "lecture_2": "Le critère n'est pas satisfait : il demande que l'horizon réécrit « désigne » le duo comme kernel. Une hypothèse à confirmer ne désigne rien ; l'horizon affirme sans réserve « Le kernel, c'est toi et moi ».",
+   "options": {
+    "A": "Une désignation provisoire ou hypothétique suffit, pourvu que le duo soit le seul candidat nommé.",
+    "B": "Le duo doit être affirmé comme kernel sans réserve ; toute formule conditionnelle donne « non ».",
+    "C": "Accepter la réserve temporelle (vision à l'instant t) mais refuser la formule « à confirmer », qui remet la désignation à plus tard."
+   }
+  },
+  {
+   "id": "4",
+   "nom": "traducteur-langage-humain-machine",
+   "cas": "L'horizon réécrit écrit : « Le traducteur entre toi et moi, c'est la couche de décomposition : éclater, préciser, nommer, définir, attaquer, trancher, exécuter, juger. Elle évite les quiproquos quand je parle en langage humain. » Les mots « langage machine » ou « langage informatique » n'apparaissent nulle part.",
+   "lecture_1": "Le critère est satisfait : un traducteur est prévu, son entrée (langage humain) est dite, et l'horizon lui-même assimile traducteur et décomposition (« C'est pour ça qu'on a créé cette couche de décomposition »). Le côté machine se déduit du mot « traducteur ».",
+   "lecture_2": "Le critère n'est pas satisfait : la preuve exige les deux côtés de la traduction, dont le langage machine reçu par l'agent (« toi qui reçoit du langage machine »). Un seul côté est nommé, et le même passage sert déjà de preuve au critère des huit étapes.",
+   "options": {
+    "A": "Les deux côtés doivent être nommés explicitement dans le passage cité ; sinon : non.",
+    "B": "Le mot « traducteur » plus le côté humain suffisent ; le côté machine peut rester implicite.",
+    "C": "Accepter qu'un même passage prouve à la fois ce critère et celui des huit étapes, à condition que le langage machine y soit nommé."
+   }
+  },
+  {
+   "id": "5",
+   "nom": "lineage-sans-divergence",
+   "cas": "L'horizon réécrit écrit : « Les morceaux sont linéagés vers l'horizon, de sorte que je converge presque sûrement vers lui. Une digression reste possible si elle est signalée comme telle. »",
+   "lecture_1": "Le critère est satisfait : le lineage vers l'horizon est imposé et opposé à la digression, et la formule probabiliste vient de l'horizon lui-même (« je converge, presque sûrement vers l'horizon »).",
+   "lecture_2": "Le critère n'est pas satisfait : il veut que « chaque morceau » soit linéagé afin qu'« aucune digression » ne fasse diverger. Autoriser une digression signalée contredit l'exigence « linéagés sans fuites », et « les morceaux » ne dit pas « chaque morceau ».",
+   "options": {
+    "A": "Toute tolérance explicite d'une digression donne « non », même signalée.",
+    "B": "Une digression signalée et tracée est compatible avec le critère, puisque le lineage reste connu.",
+    "C": "Accepter « presque sûrement » (mot de l'horizon) mais refuser la phrase qui autorise la digression."
+   }
+  },
+  {
+   "id": "6",
+   "nom": "temps-et-budget-scrum",
+   "cas": "L'horizon réécrit écrit : « Une fois l'horizon découpé, chaque sprint reçoit une durée et un budget, fixés en planification de sprint et revus en rétrospective. » Le mot « scrum » n'y figure pas, le budget n'a pas de devise, et durée et budget portent sur le sprint et non sur l'atteinte de l'horizon.",
+   "lecture_1": "Le critère est satisfait : plage de temps, budget et rituels sont présents après le découpage ; sprint, planification et rétrospective sont des rituels de scrum, donc scrum est désigné par ses rituels.",
+   "lecture_2": "Le critère n'est pas satisfait : la preuve exige la mention de scrum et du budget en $, et l'horizon vise le temps et le budget « pour atteindre l'horizon », pas ceux d'un sprint. Trois éléments demandés manquent à la lettre.",
+   "options": {
+    "A": "Exiger le mot « scrum », un budget en $ et une portée « atteindre l'horizon » ; un seul manque donne « non ».",
+    "B": "Accepter les rituels nommés comme équivalent de scrum et un budget sans devise, mais exiger que temps et budget portent sur l'horizon entier.",
+    "C": "Accepter le passage tel quel : l'intention (temps + budget + rituels après découpage) est couverte."
+   }
+  },
+  {
+   "id": "7",
+   "nom": "orchestration-pas-encore-demarree",
+   "cas": "L'horizon réécrit écrit : « L'orchestration : je tiens plusieurs rôles, l'instance 1 aussi. » Il ne dit rien de l'état d'avancement de cette ingénierie, au motif qu'un horizon décrit une cible et non un état passager.",
+   "lecture_1": "Le critère est satisfait pour l'essentiel : l'orchestration et les rôles multiples des deux côtés sont là ; l'état « pas encore démarré » est un constat daté, voué à devenir faux, qui n'a pas sa place dans un horizon.",
+   "lecture_2": "Le critère n'est pas satisfait : son nom même et sa preuve exigent l'état « pas encore vraiment démarré ». L'horizon dit « qu'on a pas vraiment encore démarré » ; le taire fait croire que l'orchestration existe déjà.",
+   "options": {
+    "A": "La mention de l'état non démarré est obligatoire ; son absence donne « non ».",
+    "B": "L'état est facultatif : orchestration + rôles multiples de l'utilisateur et de l'instance 1 suffisent.",
+    "C": "Accepter une formule de futur (« à construire », « à venir ») comme équivalent de l'état non démarré, mais pas le silence."
+   }
+  },
+  {
+   "id": "8",
+   "nom": "suivi-etat-et-respect",
+   "cas": "L'horizon réécrit écrit : « Je dois pouvoir savoir à tout moment où on en est et si les règles sont respectées. » L'avancement n'est pas nommé à part, « systématiquement » est remplacé par « à tout moment », et « tout » est restreint aux règles.",
+   "lecture_1": "Le critère est satisfait : savoir où l'on en est à tout moment, c'est aussi savoir si cela avance ; « à tout moment » vaut « systématiquement » ; le respect est couvert.",
+   "lecture_2": "Le critère n'est pas satisfait : la preuve exige les trois points distincts, et l'horizon les sépare (« où on en est, si ça avance, si tout est respecté »). Une position n'est pas un mouvement, et « les règles » est plus étroit que « tout ».",
+   "options": {
+    "A": "Les trois points doivent apparaître distinctement dans le passage cité ; deux sur trois donnent « non ».",
+    "B": "Accepter que « où on en est » englobe l'avancement, mais exiger que le respect porte sur tout et non sur les seules règles.",
+    "C": "Accepter le passage tel quel : l'exigence d'un suivi permanent de l'état et du respect est couverte."
+   }
+  }
+ ]
+}

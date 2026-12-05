@@ -1,0 +1,73 @@
+{
+ "detail": {
+  "A1": {
+   "attendu": [
+    "B"
+   ],
+   "obtenu": "B"
+  },
+  "A3": {
+   "attendu": [
+    "B",
+    "C"
+   ],
+   "obtenu": "AUCUNE"
+  },
+  "A4": {
+   "attendu": [
+    "B"
+   ],
+   "obtenu": "B"
+  },
+  "B1": {
+   "attendu": [
+    "B"
+   ],
+   "obtenu": "B"
+  },
+  "B4": {
+   "attendu": [
+    "A",
+    "C"
+   ],
+   "obtenu": "C"
+  },
+  "A6": {
+   "attendu": [
+    "A"
+   ],
+   "obtenu": "A"
+  },
+  "B5": {
+   "attendu": [
+    "A"
+   ],
+   "obtenu": "A"
+  },
+  "B6": {
+   "attendu": [
+    "D"
+   ],
+   "obtenu": "D"
+  },
+  "B11": {
+   "attendu": [
+    "A",
+    "B"
+   ],
+   "obtenu": "AUCUNE"
+  },
+  "B12": {
+   "attendu": [
+    "A",
+    "B"
+   ],
+   "obtenu": "AUCUNE"
+  }
+ },
+ "identiques": 7,
+ "ajouts": 0,
+ "pertes": 3,
+ "contraires": 0,
+ "total": 10
+}

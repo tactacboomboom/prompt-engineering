@@ -1,0 +1,29 @@
+{
+ "echantillon": [
+  {
+   "texte": "Plus je travaille sur ce projet, plus ma vision s'éclaircit.",
+   "source": "plus je travail dessus, plus ma vision s'éclaircie",
+   "index": 3
+  },
+  {
+   "texte": "J'ai beaucoup travaillé ces derniers mois : toutes les briques de l'horizon dont je parle existent quelque part dans mon écosystème.",
+   "source": "Toutes les briques de l'horizons dont je te parle existent quelque part dans mon éco-système",
+   "index": 11
+  },
+  {
+   "texte": "Voici comment je vois les choses à l'instant t : le kernel, autour duquel gravite le projet, c'est le duo que je forme avec l'agent conversationnel, c'est-à-dire mon utilisation d'un agent conversationnel.",
+   "source": "Le kernel, c'est toi et moi. Mon utilisation d'un agent conversationnel.",
+   "index": 14
+  },
+  {
+   "texte": "La plage de temps et le budget sont à définir ; l'objectif à terme est, à l'aide d'un modèle de prédiction basé sur des dizaines de sessions, de pouvoir bien calibrer le budget et le temps alloués au travail.",
+   "source": "Mais disons que l'objectif à terme c'est à l'aide d'un modèle de prédiction, basé sur des dizaines de sessions, pouvoir être en mesure de bien calibrer le budget et le temps alloué au travail.",
+   "index": 39
+  },
+  {
+   "texte": "À l'instant t, je me dis que j'ai besoin des bonnes pratiques pour travailler en instance Claude Code sans contamination ni autres problèmes.",
+   "source": "Si j'ai les bonnes pratiques pour travailler en instance claude code sans contamination ni autres problèmes.",
+   "index": 50
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "grille": [
+  {
+   "nom": "priorite-assembler-le-puzzle",
+   "question": "L'horizon réécrit pose-t-il comme priorité d'assembler toutes les pièces du puzzle en même temps, et non de conserver l'horizon ou d'y ajouter des phrases ?",
+   "preuve_attendue": "Un passage cité de l'horizon réécrit qui désigne comme priorité l'assemblage de toutes les pièces du puzzle en même temps."
+  },
+  {
+   "nom": "denombrer-pieces-et-categories",
+   "question": "L'horizon réécrit demande-t-il de commencer par dénombrer les pièces du puzzle, pour savoir ensuite combien de catégories assembler ?",
+   "preuve_attendue": "Un passage cité qui place le dénombrement des pièces en premier et le relie au nombre de catégories à assembler."
+  },
+  {
+   "nom": "kernel-duo-humain-ia",
+   "question": "L'horizon réécrit désigne-t-il comme kernel du projet le duo formé par l'utilisateur et l'agent conversationnel ?",
+   "preuve_attendue": "Un passage cité qui nomme le kernel et l'identifie au duo utilisateur et agent conversationnel, autour duquel gravite le projet."
+  },
+  {
+   "nom": "regles-de-bonne-collaboration",
+   "question": "L'horizon réécrit contient-il des règles qui obligent l'utilisateur et l'agent à bien travailler ensemble ?",
+   "preuve_attendue": "Un passage cité qui mentionne ces règles et leur caractère obligatoire pour le travail du duo."
+  },
+  {
+   "nom": "traducteur-langage-humain-machine",
+   "question": "L'horizon réécrit prévoit-il un traducteur entre l'utilisateur, qui parle en langage humain, et l'agent, qui reçoit du langage machine ?",
+   "preuve_attendue": "Un passage cité qui décrit ce traducteur et les deux côtés de la traduction : langage humain en entrée, langage machine reçu par l'agent."
+  },
+  {
+   "nom": "decomposition-en-huit-etapes",
+   "question": "L'horizon réécrit énonce-t-il la couche de décomposition avec ses huit étapes : éclater, préciser, nommer, définir, attaquer, trancher, exécuter, juger ?",
+   "preuve_attendue": "Un passage cité qui énumère les huit étapes de la décomposition."
+  },
+  {
+   "nom": "horizon-decoupe-en-petits-morceaux",
+   "question": "L'horizon réécrit distingue-t-il l'horizon du présent et prévoit-il de découper l'horizon en morceaux assez petits pour permettre « ship vite + retour réel » ?",
+   "preuve_attendue": "Un passage cité qui distingue horizon et présent, et un passage cité qui relie la petite taille des morceaux à la livraison rapide avec retour réel."
+  },
+  {
+   "nom": "lineage-sans-divergence",
+   "question": "L'horizon réécrit exige-t-il que chaque morceau du découpage soit linéagé à l'horizon, afin qu'aucune digression ne fasse diverger ?",
+   "preuve_attendue": "Un passage cité qui impose le lineage des morceaux vers l'horizon et l'oppose à la digression ou à la divergence."
+  },
+  {
+   "nom": "temps-et-budget-scrum",
+   "question": "L'horizon réécrit prévoit-il, après le découpage, de déterminer une plage de temps et un budget en $ pour atteindre l'horizon au moyen de scrum et de ses rituels ?",
+   "preuve_attendue": "Un passage cité qui mentionne la plage de temps, le budget en $ et scrum avec ses rituels."
+  },
+  {
+   "nom": "orchestration-pas-encore-demarree",
+   "question": "L'horizon réécrit présente-t-il une ingénierie d'orchestration pas encore vraiment démarrée, où l'utilisateur tient plusieurs rôles et l'instance 1 aussi ?",
+   "preuve_attendue": "Un passage cité qui mentionne l'orchestration, son état pas encore vraiment démarré et les plusieurs rôles tenus par l'utilisateur et par l'instance 1."
+  },
+  {
+   "nom": "equipe-du-jour-pool-roles",
+   "question": "L'horizon réécrit prévoit-il de former, pour le but du jour, une équipe de rôles choisis dans un pool de 52 rôles, tous enrichis par des théorèmes et des heuristiques de sessions ?",
+   "preuve_attendue": "Un passage cité qui mentionne l'équipe formée pour le but du jour, le pool de 52 rôles et leur enrichissement par des théorèmes et des heuristiques de sessions."
+  },
+  {
+   "nom": "suivi-etat-et-respect",
+   "question": "L'horizon réécrit exige-t-il de savoir systématiquement où l'on en est, si cela avance et si tout est respecté ?",
+   "preuve_attendue": "Un passage cité qui exige ce suivi systématique et couvre les trois points : état actuel, avancement, respect."
+  }
+ ],
+ "forme_fautive": [],
+ "bijection": true
+}

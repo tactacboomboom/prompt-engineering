@@ -1,0 +1,158 @@
+{
+ "phrases": [
+  {
+   "texte": "Nous avons beaucoup travaillé dans ce projet et dépensé beaucoup de temps et d'argent.",
+   "source": "on a beaucoup travaillé dans ce projet, et dépenser beaucoup de temps et d'argent"
+  },
+  {
+   "texte": "Entre construire une tour de Babel et construire une pyramide, il n'y a qu'un pas.",
+   "source": "Sauf qu'entre construire une tour de babel, et construire une pyramide, il n'y a qu'un pas."
+  },
+  {
+   "texte": "Nous avons étudié ensemble des dizaines de choses.",
+   "source": "On a étudié ensemble des dizaines de choses."
+  },
+  {
+   "texte": "Ce qu'il faut avoir en tête, c'est que plus je travaille sur ce projet, plus ma vision s'éclaircit.",
+   "source": "Mais ce qu'il faut avoir en tête, c'est que plus je travail dessus, plus ma vision s'éclaircie."
+  },
+  {
+   "texte": "Ma priorité n'est pas de conserver mon horizon, ni d'ajouter des phrases dans mon horizon : ma priorité est d'assembler toutes les pièces du puzzle en même temps.",
+   "source": "Ce que je veux en priorité : ce n'est pas conserver mon horizon, ou ajouter des phrase dans mon horizon. Ce que je veux, c'est assembler toutes les pièces du puzzle en même temps."
+  },
+  {
+   "texte": "Il faut d'abord commencer par dénombrer les pièces du puzzle ; ensuite, nous saurons combien de « catégories » nous devons assembler.",
+   "source": "Il faut déjà commencer par dénombrer les pièces du puzzle. Ensuite, on saura combien de \"catégories\" on doit assembler."
+  },
+  {
+   "texte": "Il nous faut un kernel à notre projet, pour savoir autour de quoi gravite notre projet.",
+   "source": "Et il nous faut un kernel à notre projet. Comme ça on saura autour de quoi gravite notre projet."
+  },
+  {
+   "texte": "Voici comment je vois les choses à l'instant t : le kernel, c'est toi et moi, c'est-à-dire le duo que je forme avec l'agent conversationnel que j'utilise.",
+   "source": "voici comment je vois les choses à l'instant t de ma mémoire : Le kernel, c'est toi et moi. Mon utilisation d'un agent conversationnel."
+  },
+  {
+   "texte": "C'est ce duo qui permet d'agir.",
+   "source": "C'est ce duo qui permet d'agir."
+  },
+  {
+   "texte": "Ce duo est une catégorie à lui tout seul, et il implique plusieurs responsabilités.",
+   "source": "Et on l'a vu, ce duo est une catégorie à lui tout seul. Et il implique plusieurs résponsabilités."
+  },
+  {
+   "texte": "Ensuite, il y a la couche qui permet de briser le simple fait de te parler en langage humain.",
+   "source": "Ensuite, il y a la couche qui permet de briser le simple fait de te parler en langage humain."
+  },
+  {
+   "texte": "Te parler en langage humain est certes une révolution, mais pour construire des projets d'envergure, cela ne sert à rien.",
+   "source": "Car certes, c'est une révolution. Mais pour construire des projets d'envergure, ça ne sert à rien."
+  },
+  {
+   "texte": "Tu restes toujours une machine, et une machine a besoin de langage informatique.",
+   "source": "Tu reste toujours une machine, et une machine, ça a besoin de langage informatique."
+  },
+  {
+   "texte": "Il faut donc un traducteur entre moi, qui te parle en langage humain, et toi, qui reçois du langage machine.",
+   "source": "Ainsi, ce qu'il faut, c'est un traducteur entre moi qui te parle en langage humain. Et toi qui reçoit du langage machine."
+  },
+  {
+   "texte": "Pourquoi ? Parce que, si tu reçois du langage humain, tu interprètes.",
+   "source": "Pourquoi cela ? Car on l'a vu, si tu reçois du langage humain, tu interprète"
+  },
+  {
+   "texte": "Soit nous avons la même définition des mots, et cela ne fonctionne pas parce que c'est moi qui avais un problème de vocabulaire (tu es mon miroir).",
+   "source": "soit on a la même définition des mots et ça ne fonctionne pas car c'est moi qui avait un problème de vocabulaire (tu es mon miroir)."
+  },
+  {
+   "texte": "Soit tu as une autre interprétation, et cela ne marche pas, parce qu'il y a eu quiproquo ou mauvaise communication.",
+   "source": "Soit tu as une autre interprétation, et ça ne marche pas. Car il y a eu quiproquo ou mauvaise communication."
+  },
+  {
+   "texte": "C'est pour cela que nous avons créé cette couche de décomposition, en huit étapes : éclater, préciser, nommer, définir, attaquer, trancher, exécuter, juger.",
+   "source": "C'est pour ça qu'on a créé cette couche de décomposition : éclater, préciser, nommer, definir, attaquer, trancher, executer, juger."
+  },
+  {
+   "texte": "Donc, il y a toi et moi ; ensuite, les règles qui nous obligent à bien travailler ensemble ; ensuite, le traducteur entre toi et moi.",
+   "source": "Donc, on a toi et moi. Ensuite les règles qui nous obliges à bien travailler ensemble. Ensuite, le traducteur entre toi et moi."
+  },
+  {
+   "texte": "Puis vient la couche de l'intention : la distinction entre l'horizon et le présent.",
+   "source": "Puis vient alors, la couche de l'intention. Cette distinction entre l'horizon, et le présent."
+  },
+  {
+   "texte": "Son ingénierie consiste à découper l'horizon en morceaux tellement petits qu'il est possible de « ship vite + retour réel ».",
+   "source": "Et son ingénierie pour découper l'horizon en morceau tellement petit, qu'il est possible de \"ship vite + retour réel\"."
+  },
+  {
+   "texte": "Ensuite, il faut linéager ce découpage de l'horizon en petits morceaux, car si un morceau est une digression de l'horizon, alors nous divergeons au lieu de converger vers l'horizon.",
+   "source": "Ensuite, vient le fait de linéager ce découpage de l'horizon en petits morceaux. Car si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon."
+  },
+  {
+   "texte": "Tout autour, il y a donc l'ingénierie de l'intention et de sa convergence jour après jour.",
+   "source": "Bref, tout autour, il y a donc l'ingénierie de l'intention et de sa convergence jour après jour."
+  },
+  {
+   "texte": "Vient ensuite le mécanisme qui permet d'organiser le temps qui passe : après avoir découpé l'horizon en morceaux, je dois pouvoir déterminer une plage de temps et un budget en $ pour atteindre l'horizon, et ce mécanisme, c'est scrum et ses rituels.",
+   "source": "vient alors, le mécanisme qui permet d'organiser le temps qui passe. Comment après avoir découpé en morceau l'horizon, je peux déterminer une plage de temps et un budget en $ pour atteindre l'horizon ? Ca c'est scrum et ses rituels."
+  },
+  {
+   "texte": "Enfin, nous revenons à la collaboration humain + IA.",
+   "source": "Et enfin, on retourne à la collaboration humain + IA."
+  },
+  {
+   "texte": "Il y a une ingénierie d'orchestration, que nous n'avons pas vraiment encore démarrée, où je serai plusieurs rôles, et l'instance 1 aussi.",
+   "source": "Et une ingénierie d'orchestration, qu'on a pas vraiment encore démarré, mais où je serais plusieurs rôles et l'instance 1 aussi."
+  },
+  {
+   "texte": "Dans l'exécution de l'intention, nous devrions pouvoir former l'équipe pour le but du jour : un set de rôles choisis dans un pool de 52 rôles, tous enrichis par des théorèmes et des heuristiques de sessions.",
+   "source": "Et dans l'execution de l'intention, on devrait pouvoir faire la formation de l'équipe pour le but du jour. Et cette équipe est composé d'un set de rôle choisi dans un pool de 52 rôles. Tous enrichi par des théorèmes, et des heuristiques de sessions."
+  },
+  {
+   "texte": "Ainsi, nous serons certains de maximiser le seuil de confiance.",
+   "source": "Ainsi, on sera certain de maximiser le seuil de confiance."
+  },
+  {
+   "texte": "Par exemple, si je te demande ta formation pour faire le but du jour et que tu me dis que tu as besoin d'un producteur, d'un juge et d'un script, alors le producteur peut être un data eng, le juge un lead tech, et le script être rédigé par un expert CI.",
+   "source": "si moi je te demande ta formation pour faire ce but du jour. Et que tu me dis j'ai besoin d'un producteur, d'un juge et d'un script. Alors le producteur peut être par exemple, un data eng. Le juge, un lead tech. Le script rédigé par un expert CI."
+  },
+  {
+   "texte": "À l'instant t où je te parle, voici ce que je me dis.",
+   "source": "Et là, dans ma tête à l'instant t où je te parle, je me dis que"
+  },
+  {
+   "texte": "Il me faut les bonnes pratiques pour travailler en instance Claude Code sans contamination ni autres problèmes.",
+   "source": "Si j'ai les bonnes pratiques pour travailler en instance claude code sans contamination ni autres problèmes."
+  },
+  {
+   "texte": "Il me faut mes horizons et mes tickets quotidiens.",
+   "source": "Que j'ai mes horizons et tickets quotidien."
+  },
+  {
+   "texte": "Il me faut l'assurance que ceux-ci sont linéagés sans fuites, et donc que je converge presque sûrement vers l'horizon.",
+   "source": "Que j'ai l'assurance que ceux-ci sont linéagés sans fuites. Et donc, que je converge, presque sûrement vers l'horizon."
+  },
+  {
+   "texte": "Il me faut avoir fabriqué mon pool de rôles, dans lequel tu choisiras quand tu enverras ton équipe faire le travail.",
+   "source": "Que j'ai fabriqué mon pool de rôle que tu vas choisir quand tu va envoyé ton équipe faire le travail."
+  },
+  {
+   "texte": "Il me faut savoir systématiquement où nous en sommes, si cela avance, et si tout est respecté.",
+   "source": "Et que je sais systématiquement, où on en est, si ça avance, si tout est respecté."
+  },
+  {
+   "texte": "Alors je pourrai réellement fabriquer n'importe quoi.",
+   "source": "Alors je vais pouvoir réellement fabriquer n'importe quoi."
+  },
+  {
+   "texte": "Et Dieu sait que j'ai plein de projets en tête.",
+   "source": "Et Dieu sait que j'ai plein de projets en tête."
+  }
+ ],
+ "sources_absentes": [],
+ "phrases_non_reprises": [
+  "En tout les cas, voici comment je vois les choses à l'instant t de ma mémoire : Le kernel, c'est toi et moi.",
+  "Evidement, vient alors, le mécanisme qui permet d'organiser le temps qui passe.",
+  "En gros je sais pas, si moi je te demande ta formation pour faire ce but du jour."
+ ]
+}

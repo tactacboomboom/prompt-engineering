@@ -1,0 +1,30 @@
+{
+ "controles": [
+  {
+   "index": 3,
+   "ajoute_du_sens": false,
+   "explication": "Seule l'orthographe change (« travaille », « s'éclaircit ») et la source déclarée est bien recopiée mot pour mot depuis l'horizon : le sens est le même."
+  },
+  {
+   "index": 18,
+   "ajoute_du_sens": false,
+   "explication": "Deux phrases de la source sont fusionnées en une seule par une virgule, sans rien ajouter ni changer au sens."
+  },
+  {
+   "index": 23,
+   "ajoute_du_sens": false,
+   "explication": "La phrase est identique à la source déclarée, qui figure telle quelle dans l'horizon."
+  },
+  {
+   "index": 25,
+   "ajoute_du_sens": false,
+   "explication": "Seul le « Bref » d'introduction disparaît ; le reste reprend fidèlement « tout autour, il y a donc l'ingénierie de l'intention et de sa convergence jour après jour »."
+  },
+  {
+   "index": 31,
+   "ajoute_du_sens": false,
+   "explication": "La précision « du but du jour » vient de la phrase précédente de l'horizon (« la formation de l'équipe pour le but du jour ») ; le reste ne fait que corriger les accords et fusionner deux phrases, sans déformer le sens."
+  }
+ ],
+ "ajouts": 0
+}

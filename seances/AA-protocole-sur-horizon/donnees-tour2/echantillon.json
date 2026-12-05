@@ -1,0 +1,29 @@
+{
+ "echantillon": [
+  {
+   "texte": "Ce qu'il faut avoir en tête, c'est que plus je travaille dessus, plus ma vision s'éclaircit.",
+   "source": "ce qu'il faut avoir en tête, c'est que plus je travail dessus, plus ma vision s'éclaircie",
+   "index": 3
+  },
+  {
+   "texte": "Soit tu as une autre interprétation, et ça ne marche pas, car il y a eu quiproquo ou mauvaise communication.",
+   "source": "Soit tu as une autre interprétation, et ça ne marche pas. Car il y a eu quiproquo ou mauvaise communication.",
+   "index": 18
+  },
+  {
+   "texte": "Ensuite, vient le fait de linéager ce découpage de l'horizon en petits morceaux.",
+   "source": "Ensuite, vient le fait de linéager ce découpage de l'horizon en petits morceaux.",
+   "index": 23
+  },
+  {
+   "texte": "Tout autour, il y a donc l'ingénierie de l'intention et de sa convergence jour après jour.",
+   "source": "tout autour, il y a donc l'ingénierie de l'intention et de sa convergence jour après jour.",
+   "index": 25
+  },
+  {
+   "texte": "Cette équipe du but du jour est composée d'un set de rôles choisis dans un pool de 52 rôles, tous enrichis par des théorèmes et des heuristiques de sessions.",
+   "source": "Et cette équipe est composé d'un set de rôle choisi dans un pool de 52 rôles. Tous enrichi par des théorèmes, et des heuristiques de sessions.",
+   "index": 31
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "echantillon": [
+  {
+   "texte": "Il nous faut un kernel à notre projet, pour savoir autour de quoi gravite notre projet.",
+   "source": "Et il nous faut un kernel à notre projet. Comme ça on saura autour de quoi gravite notre projet.",
+   "index": 10
+  },
+  {
+   "texte": "L'agent reste toujours une machine, et une machine a besoin de langage informatique.",
+   "source": "Tu reste toujours une machine, et une machine, ça a besoin de langage informatique.",
+   "index": 15
+  },
+  {
+   "texte": "Ensuite, chaque morceau de ce découpage doit être linéagé à l'horizon : si un morceau est une digression de l'horizon, alors nous divergeons au lieu de converger vers l'horizon.",
+   "source": "Ensuite, vient le fait de linéager ce découpage de l'horizon en petits morceaux. Car si un morceau est une digression de l'horizon, alors on diverge au lieu de converger vers l'horizon.",
+   "index": 24
+  },
+  {
+   "texte": "En gros, l'agent avec qui je travaille est la « master session », et nous envoyons au charbon des agents qui font le travail dans d'autres instances, via le pilote que nous avons construit, « atelier ».",
+   "source": "Mais en gros, disons que toi tu es la \"master session\". Et que on envoie au charbon des agents qui font le boulot dans d'autres instance via le pilote qu'on a construit \"atelier\".",
+   "index": 31
+  },
+  {
+   "texte": "Alors je pourrai réellement fabriquer n'importe quoi, et Dieu sait que j'ai plein de projets en tête.",
+   "source": "Alors je vais pouvoir réellement fabriquer n'importe quoi. Et Dieu sait que j'ai plein de projets en tête.",
+   "index": 51
+  }
+ ]
+}

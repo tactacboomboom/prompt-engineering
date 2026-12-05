@@ -1,0 +1,30 @@
+{
+ "controles": [
+  {
+   "index": 3,
+   "ajoute_du_sens": false,
+   "explication": "Reformulation fidèle avec l'orthographe corrigée : « dessus » devient « sur ce projet », ce que le contexte appuie (« on a beaucoup travaillé dans ce projet »), et seul le « Mais » d'enchaînement disparaît."
+  },
+  {
+   "index": 7,
+   "ajoute_du_sens": false,
+   "explication": "Parler du duo avec l'agent conversationnel s'appuie sur la phrase suivante de l'horizon (« C'est ce duo qui permet d'agir. ») ; « de ma mémoire » est omis, ce qui réduit un peu la nuance sans rien ajouter ni déformer."
+  },
+  {
+   "index": 8,
+   "ajoute_du_sens": false,
+   "explication": "Phrase reprise mot pour mot de l'horizon : « C'est ce duo qui permet d'agir. »"
+  },
+  {
+   "index": 15,
+   "ajoute_du_sens": false,
+   "explication": "Ce sont seulement des changements de registre (« on » devient « nous », « ça » devient « cela », « car » devient « parce que ») et la correction de « avait » en « avais », sans changement de sens."
+  },
+  {
+   "index": 21,
+   "ajoute_du_sens": false,
+   "explication": "Les deux phrases sources sont fusionnées fidèlement ; passer de « vient le fait de linéager » à « il faut linéager » rend la phrase un peu plus prescriptive, mais cela correspond au fait que l'horizon énumère ce qui est nécessaire, donc pas de déformation."
+  }
+ ],
+ "ajouts": 0
+}

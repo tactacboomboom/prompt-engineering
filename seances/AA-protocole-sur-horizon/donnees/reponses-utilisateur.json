@@ -1,0 +1,124 @@
+{
+ "reponses": [
+  {
+   "n": 1,
+   "question": "Que devient l'horizon actuel ?",
+   "options": "A abandonné · B reste mais n'est plus la priorité · C réécrit",
+   "reponse": "B"
+  },
+  {
+   "n": 2,
+   "question": "Qu'est-ce qu'une « pièce » du puzzle ?",
+   "options": "A une catégorie (couche) · B une des « dizaines de choses » étudiées · C un fichier ou un outil déjà fabriqué",
+   "reponse": "B et C. \n\nEt bien, j'ai beaucoup travaillé ces derniers mois. \nToutes les briques de l'horizons dont je te parle existent quelque part dans mon éco-système : \n- GitHub\n- C:\n- G:\n- Obsidian\n- Les sessions précédentes et leurs findings de mes projets dans : \"C:\\Users\\<utilisateur>\\00_MES-PROJETS\"\n\n."
+  },
+  {
+   "n": 3,
+   "question": "Que veut dire « en même temps » ?",
+   "options": "",
+   "reponse": "Bonne question. En même temps voulait dire que lorsque tout est prêt, on pourra tout \"merge\" et faire un test en prod. Le code en prod est celui qui possède toutes les couches. Et chaque couche doit d'abord être fonctionnelle dans son paradigme à lui."
+  },
+  {
+   "n": 4,
+   "question": "Qui forme le kernel ?",
+   "options": "A toi et Claude précisément · B toi et n'importe quel agent : c'est ta pratique · C duo + responsabilités et règles · D duo + règles + traducteur",
+   "reponse": "B."
+  },
+  {
+   "n": 5,
+   "question": "Le traducteur, c'est quoi ?",
+   "options": "A la décomposition elle-même · B un programme qui convertit · C la décomposition avec un résultat en format machine vérifiable",
+   "reponse": "A mais ce qu'on a de A c'est un pilote. L'idée c'est de tendre vers C."
+  },
+  {
+   "n": 6,
+   "question": "Un morceau assez petit, avec un « retour réel » ?",
+   "options": "A un but du jour livré et jugé dans la journée, par ton propre usage · B confronté au monde extérieur · C vérifié par juge ou script",
+   "reponse": "A"
+  },
+  {
+   "n": 7,
+   "question": "Que veut dire « linéager » ?",
+   "options": "",
+   "reponse": "Ce concept vient de la chaîne de document MRD->Code où j'ai tenté de fabriquer justement cette chaîne de l'intention linéagée avec preuves par scripts (projets non finalisé) de l'horizon au micro-but."
+  },
+  {
+   "n": 8,
+   "question": "Que devient un morceau non rattaché à l'horizon ?",
+   "options": "A interdit · B signalé, tu décides · C fait réviser l'horizon · D exécuté mais compté comme digression",
+   "reponse": "Je dirais qu'il s'agit d'un \"fork\". Donc plus vers D. Je ne sais pas ce que ça implique pour le moment de digressé. Seul la confrontation au réel nous le dira."
+  },
+  {
+   "n": 9,
+   "question": "La plage de temps et le budget en $ ?",
+   "options": "",
+   "reponse": "Justement, ça c'est à définir. Mais disons que l'objectif à terme c'est à l'aide d'un modèle de prédiction, basé sur des dizaines de sessions, pouvoir être en mesure de bien calibrer le budget et le temps alloué au travail."
+  },
+  {
+   "n": 10,
+   "question": "« L'instance 1 » et la répartition des rôles ?",
+   "options": "",
+   "reponse": "Très difficile à définir, mais en gros, là toi et moi on travail ensemble n'est-ce pas ? Et tu as envoyé ton équipe dans différentes instance claude à la suite n'est-ce pas ? Bref ça reste à définir. Je ne connais pas encore toute les bonne pratiques pour ne rien contaminer, orchestrer les choses de la bonne manière. Mais en gros, disons que toi tu es la \"master session\". Et que on envoie au charbon des agents qui font le boulot dans d'autres instance via le pilote qu'on a construit \"atelier\"."
+  },
+  {
+   "n": 11,
+   "question": "Le pool de 52 rôles ?",
+   "options": "A existe déjà · B à fabriquer · C fabriqué au besoin",
+   "reponse": "Là : \"https://clairespecs.vercel.app/ecosystem.html\" et ses onglets : \"\n\n🗺️ Ecosystem\n📐 SOLID & Pipeline\n🧬 Nature\n👔 Métiers\n🏛️ Préfecture\n🔬 Théorèmes\n🧑‍💻 Rôles IT\n\n\" sauf l'onglet 🗺️ Ecosystem qui n'a rien à voir."
+  },
+  {
+   "n": 12,
+   "question": "Le « seuil de confiance » : sur quoi, et comment l'établir ?",
+   "options": "",
+   "reponse": "Je sais pas justement ça c'est de la théorie industrielle. On avait déjà évoqué dans la décomposition d'un conv claude.ai les contributeurs et leurs travaux. Mais y'a la norme iso quelque chose, la loi de goodhart, etc. En fait, on doit construire un système comme l'industrie. Avec les règles de l'industrie (on ne réinvente pas la roue, on l'adapte à nous) qui permet d'éviter les fuites à 95%. Pour l'instant c'est pas défini. Dis toi que ce que je dis n'est pas à 100 % défini. C'est une esquisse, une escence. Qui va se préciser au fur et à mesure."
+  },
+  {
+   "n": 13,
+   "question": "Qu'est-ce qu'une « contamination » ?",
+   "options": "",
+   "reponse": "La contamination c'est quand moi je te parle avec mes défauts et que toi tu me réponds avec un formalisme de plus en plus beau et indétectable qui épouse mes défaut mais qui me fait croire que j'ai raison. On a déjà évoqué cela et seul l'altérité peut aider à vraiment avancer. Sauf que cette altérité à des hypothèses à vérifier : indépendance des altérités, et non contamination entre elle. En fait, l'idéal serait que je ne discute quasiment jamais avec toi. Et que tu ne fasse rien in line. Toi et moi on fait simplement de l'orchestration. Limite, toi quand tu déplace, dispatch les fichiers aux autres etc, t'es même pas sensé les lire. Tu dois faire confiance. En fait, notre système doit être S.O.L.I.D. Personne n'a besoin de savoir ce que font les autres. Tous doivent faire confiance toi y compris. C'est le réel qui montrera la fuite, et moi l'humain qui pilotera et améliorera en fonction de mesure définie en avance pour pouvoir capter les fuites à la sortie. Bref, c'est très lunaire pour l'instant ce que je dis même pour moi. Mais j'ai un profond sentiment que je suis sur la bonne voie. En vrai, y'a rien de plus simple pour savoir si je suis dans l'erreur ou pas : il faut que notre système soit un isomorphisme de ce qui a prouvé son efficacité : l'industrie (par exemple la supply chain Amazon), la construction de bulding de plus de 100 mètres, la construction de software mondialisé, La construction de la pyramide en somme."
+  },
+  {
+   "n": 14,
+   "question": "« Savoir où on en est », et à quoi reconnaître la réussite ?",
+   "options": "forme : A état consulté · B rapport à chaque rituel · C alertes ; réussite : A réutilisable pour tous mes projets · B un premier projet d'envergure mené au bout · C toutes les conditions en place",
+   "reponse": "« Savoir où on en est » A. et B. Bref, un dashboard de product manager en somme. \"à quoi reconnaître la réussite\" A et B."
+  }
+ ],
+ "reference_lettres": {
+  "A1": [
+   "B"
+  ],
+  "A3": [
+   "B",
+   "C"
+  ],
+  "A4": [
+   "B"
+  ],
+  "B1": [
+   "B"
+  ],
+  "B4": [
+   "A",
+   "C"
+  ],
+  "A6": [
+   "A"
+  ],
+  "B5": [
+   "A"
+  ],
+  "B6": [
+   "D"
+  ],
+  "B11": [
+   "A",
+   "B"
+  ],
+  "B12": [
+   "A",
+   "B"
+  ]
+ }
+}
