@@ -145,3 +145,8 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Juges à 12/12 pendant que la reconstruction à l'aveugle trouvait 8 écarts sur 23 : une grille qui couvre 16 phrases sur 57 rend les juges aveugles au reste. Mesurer le sens par reconstruction (lettres comparées par script) et par couverture, pas par les juges.
 - Coût réel : 34 lancements, 6,62 $ (0,05 à 0,50 $ par agent), loin des 45 000 tokens fixes de O.
 - Ratés : tours successifs copiés dans `donnees-tourN/` au lieu d'un commit par tour (vu par l'utilisateur) ; format de reconstruction à une seule lettre, alors que des réponses en valaient deux (3 faux silences) ; l'orchestrateur a lu les sorties pour diagnostiquer ; clôture à 80 % pour 70 % prévus.
+
+### Séance AB (2026-12-07) : couches, schéma du système, pilote
+- Un schéma qui range au même rang une brique (lancement, ticket) et un motif transversal (apprentissage) fusionne deux axes ; la troisième brique réelle était le pilotage Scrum. Tester l'orthogonalité avant de dessiner des boucles.
+- Les règles d'un système ne seront jamais complètes ; la liste de ses relais, si. Un registre d'écarts « écrit avant » se construit sur les relais (ce que le pilote saute, fuite attendue), pas sur les règles.
+- Compactage automatique à 234 872 tokens sans que l'utilisateur le voie : le chiffre se retrouve dans le `.jsonl` de la session (`compact_boundary`, `preTokens`).
