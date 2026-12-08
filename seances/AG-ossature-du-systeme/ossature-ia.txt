@@ -1,0 +1,31 @@
+Ossature proposée par l'IA orchestratrice dans la conversation (34 étapes, texte libre) :
+① INTENTION
+1 Horizon brut : mots de l'utilisateur, daté, figé. Contrôle : diff 100 % ses mots (script). #but_pose
+2 Interview : une question à la fois. Propriété : l'IA donne raison à l'humain.
+② PROTOCOLE IA → « une phrase claire »
+3 Éclater 4 Préciser 5 Nommer 6 Définir (#idiolecte, #matrice_des_sens)
+7 Attaquer 8 Trancher (citation autre que la phrase ; #residu_ambiguite)
+9 Exécuter → horizon v2
+10 Juger : 2 juges aveugles + couverture (#audit_aveugle)
+③ CHAÎNE DE DOCS
+11 MRD (métrique obligatoire) 12 BRD 13 PRD 14 SRD ; ruptures R1→R4 ; #arret_refutable
+15 Jointure PRD↔SRD : traçabilité (#jointure)
+16 EPICs : union = horizon (règle des 100 %)
+17 Sprint : durée + budget $
+18 Tickets + DoR
+④ TICKET DU JOUR
+19 Micro but (gabarit) 20 Porte 5 oui 21 DoD oui/non (#grille_oui_non)
+22 Linéage ticket→epic→horizon (script ; #provenance_des_choix)
+23 GO : dossier + branche vérifiés (propriété : regarder avant d'agir)
+⑤ CLAUDE CODE
+24 Équipe tirée du pool : producteur, juge, script (#projection_du_pool)
+25 controles.md : forme/sens + cascade
+26 Contrats Meyer : pré/post/invariants, périmètre d'écriture (#decoupe_par_perimetre)
+27 Déclaration de contamination
+28 Lancement isolé : claude -p, worktree
+29 Squelette : scripts CI + hooks (#squelette_et_chair)
+30 Chair : 2 juges à l'aveugle, 2 modèles
+31 Taux de fuite par tirage au sort (#taux_de_fuite)
+⑥ CLÔTURE
+32 DoD relue + preuve 33 Findings → mécanisme (#heuristique_vers_mecanisme)
+34 Kernel + ledger → retour du réel → nouvel horizon

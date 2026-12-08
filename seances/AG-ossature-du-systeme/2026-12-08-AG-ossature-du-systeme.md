@@ -23,3 +23,17 @@ DoD :
 - 2 juges (Opus, Sonnet) à l'aveugle : notion ↔ étapes de l'ossature v2 ; compté par script.
 - Erreur en cascade : une notion oubliée par la fusion → absente du SaaS. Parade : couverture des 24 notions par 2 juges.
 - Coût estimé : 8 agents, ~5 $ (3 à 8 $).
+
+## Résultat (en attente du oui de l'utilisateur)
+
+Livrable : `2026-12-08-AG-ossature-v2.md` (lisible) et `ossature-v2.json` (pour le SaaS). Ossature de l'IA : `ossature-ia.txt`, vue seulement par la fusion ; ordre anonyme : `fusion-ordre.json`.
+
+| Étape | Agents | Coût | Contrôle |
+|---|---|---|---|
+| Scrum Guide par agent web | 1 | 0,03 $ | échec (résumé seulement) → texte officiel téléchargé par script (scrumguides.org, CC BY-SA 4.0) |
+| 4 producteurs vierges | 4 | 2,11 $ | 30 à 39 étapes chacun ; champs complets ; étape agent ⇒ fuite + contrôle (script) |
+| Fusion (5 ossatures anonymes) | 1 | 1,75 $ | 48 étapes, 19 transverses ; 42 étapes présentes dans au moins 4 ossatures sur 5 |
+| 2 juges (couverture des notions) | 2 | 0,53 $ | 23/24 couvertes par les 2 ; N24 (« au moins 15 étapes ») vérifiée par script : 48 |
+| **Total** | **8** | **4,42 $** | estimé ~5 $ |
+
+Étapes absentes de l'ossature de l'IA et présentes chez les producteurs : socle du dépôt (1), protocole IA et verrous (9, 10), audit de la chaîne (17), rôles Scrum et Product Goal (19), priorisation (25), affinage (26), Sprint Planning « pourquoi, quoi » (29), Daily (31), production sous contrat (38), commit et trailer de linéage (39), fusion (44), clôture (45), Sprint Review (46).
