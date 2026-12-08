@@ -23,3 +23,29 @@ DoD :
 - L3, fichier final : assemblé par script ; 27 pièces présentes (script) ; 2 juges neufs à l'aveugle sur 30 ajouts tirés au sort, verdicts comptés par script.
 - Erreur en cascade : un lot mal lu → « rien trouvé » à tort → pièce vide dans la version publiée. Parade : 2 modèles par lot, couverture, arrêt au premier lot manquant.
 - Coût estimé : ~21 agents, ~15 $ (12 à 25 $). Accord de l'utilisateur : « n'importe quel prix ».
+
+## Résultat (validé par l'utilisateur : « oui »)
+
+Livrable : `2026-12-08-AF-systeme-v2.md` (version 2 du système, publiable). Détail pièce par pièce, avec chemins privés : `prive/2026-12-08-AF-version-renforcee.md` (local).
+
+Précision de l'utilisateur en cours de séance : le but est de ["compléter ma vision de mon système en la renforçant. Ou bien que tu mette en évidance où je me suis trompé"] ; les notions absentes ["c'est jsute que je l'ai oublié de le mentionner"]. Ajout demandé : `PROMPT ENGINEERING/3 - SOURCES` (22 propriétés des IA).
+
+| Étape | Agents | Coût | Contrôle |
+|---|---|---|---|
+| L1 : 188 « ? » de AE, 3e modèle (Fable) | 2 | 1,32 $ | 188/188 rendus · 88 oui, 100 non |
+| L2 : vault, 8 lots × Opus + Sonnet | 16 | 11,02 $ | 140/140 notes · 1 citation absente sur 1 248 · 427 accords, 356 désaccords |
+| L2b : désaccords tranchés par Fable | 4 | 3,38 $ | 356/356 rendus |
+| Juges (30 ajouts tirés au sort) | 2 | 0,27 $ | 27 oui, 2 non, 1 désaccord |
+| L4 : verdict par pièce, Opus + Sonnet | 2 | 1,78 $ | 16/16 citations d'erreurs retrouvées |
+| L5 : 41 tags rangés (3 modèles) | 3 | 1,84 $ | accord bloc Opus/Sonnet 34/41 ; 3 sans majorité |
+| L6 : 22 propriétés des IA (3 modèles) | 3 | 0,57 $ | 22/22 rendus ; 1 sans majorité |
+| Test Fable | 1 | 0,07 $ | |
+| **Total** | **33** | **20,25 $** | estimé 15 $ (12 à 25 $) |
+
+Verdicts (27 pièces) : renforce 17 · mixte ou désaccord 5 · contredit 1 · trou 4. Erreurs relevées par les 2 modèles : « sans fuites », « les mesures qui vont déterminer des heuristiques », « un set d'axiomes, mécanisable via hook », « data visualisation, des dashboard/whiteboard ». Trous : « Jira », « plusieurs PO », « réunion simulée », « les métrics dans references ».
+
+DoD :
+1. oui : 140/140 notes rendues par les 2 modèles (script).
+2. oui : 27/27 pièces ont des ajouts ou « rien trouvé » ; citations vérifiées par script (1 écartée).
+3. oui : 188/188 « ? » tranchés par Fable.
+4. oui : « oui » de l'utilisateur.
