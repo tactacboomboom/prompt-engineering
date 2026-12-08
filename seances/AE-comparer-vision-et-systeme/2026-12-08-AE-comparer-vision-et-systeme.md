@@ -44,3 +44,14 @@ Validées par l'utilisateur (« validé »), figées par commit avant toute réc
 | Humain + IA | « L'humain et ses défauts » · « L'IA et ses défauts » · « mon attention » · « un set d'axiomes, mécanisable via hook » · « ce qui nécessite désambiguisation » |
 
 En séance AF, chaque pièce passe par les trois questions A ; ce qui n'entre dans aucune pièce est compté en question 3.
+
+## Récupération (fait)
+
+1. Script `recherche_mots_cles.py` (lecture seule, 0 $) : mots-clés des 27 pièces + 41 tags de concepts du vault (35 tags de thème écartés) ; 481 fichiers lus, 5 211 lignes. 31 tags sur 41 introuvables mot pour mot dans le construit.
+2. Atelier de tri : 12 agents `claude -p` isolés (Opus + Sonnet par bloc, à l'aveugle), 1 264 paires pièce ↔ fichier jugées sur extraits. Coût réel 5,06 $ (dont 0,06 $ perdu : entrée tronquée par l'encodage, vu par le contrôle). Forme : 0 échec. Accord des 2 modèles : 1 095 / 1 264.
+3. Résultat : 378 fichiers retenus (les deux modèles : oui), 188 « ? » (désaccord ou doute). 378 citations sur 378 retrouvées par script dans le fichier réel.
+4. Pièces sans aucun travail retenu : « Jira », « plusieurs PO », « réunion simulée », « on donne le go du ticket du jour », « ce qui nécessite désambiguisation ».
+
+Le fichier daté (bloc par bloc, chemins et citations) reste local, non publié : il cite le dépôt privé des rôles.
+
+Erreur corrigée en route : la page Attributs du site (côté « tête ») n'était pas exclue ; elle donnait seule leur « oui » à 5 pièces. Retirée du résultat.

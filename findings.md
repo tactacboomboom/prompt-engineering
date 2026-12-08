@@ -155,3 +155,11 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Un sommaire découpé par tour de parole cache les sujets : 5 blocs pour 34 sujets. Couper par sujet, avec la transition : c'est ce qui dimensionne les producteurs.
 - Une décomposition faite par une seule instance oublie : 10 oublis trouvés par 5 producteurs et 2 juges dans une liste de 14 surprises présentée comme complète. Dire « une passe » tant qu'aucune vérification n'a eu lieu.
 - Coût d'atelier sous-estimé de moitié (3 $ annoncés, 6,62 $ réels) : un juge qui lit 5 listes et toute la conversation coûte environ 1,8 $ en Opus. Estimer chaque agent à partir de la taille de son entrée.
+
+### Séance AE (2026-12-08) : récupération des travaux en 6 blocs
+- Chercher la vision de l'utilisateur dans « le construit » : exclure toutes les copies de sa source, pas seulement la séance d'origine. La page publiée de ses mots (`site/attributs/`) donnait seule leur « oui » à 5 pièces sur 27 ; vu au contrôle du seul résultat de « Jira ».
+- Juger des extraits (lignes trouvées par mots-clés) plutôt que des fichiers entiers : 1 264 paires pour 5,06 $ avec 2 modèles ; Opus coûte environ 2,5 fois Sonnet ; accord 87 %.
+- `python -I` ignore `PYTHONIOENCODING` : sous Windows, l'entrée des agents a été tronquée à 2 paires sur 66 sans erreur bloquante. Utiliser `python -I -X utf8`, et contrôler le nombre d'ids rendus contre le nombre envoyé (c'est ce contrôle qui l'a vu).
+- Un compte annoncé de tête était faux (51 tags de concepts au lieu de 41) : le compte attendu écrit dans le script l'a arrêté. Mettre le chiffre annoncé à l'utilisateur dans un garde-fou du script.
+- Chaque marche validée (périmètre, tags, atelier) a éloigné du tour pilote sans que l'IA le dise ; c'est l'utilisateur qui l'a vu. À chaque nouvelle marche, redire la distance au but de fond.
+- Un micro but recopié mot pour mot peut contenir un chemin ou un dépôt privés : le garder en local (`.git/info/exclude`) plutôt que le modifier ; choix de l'utilisateur.
