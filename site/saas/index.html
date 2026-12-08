@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SaaS v1 — le système étape par étape</title>
+<style>
+  :root { --fond: #faf8f4; --texte: #222; --doux: #6b6b6b; --trait: #e6e1d8; --toi: #b4532a; --ok: #2f7a3a; --fuite: #a33; --script: #2a6fb4; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte); font-family: system-ui, sans-serif; font-size: 0.98rem; line-height: 1.5; display: grid; grid-template-columns: 17rem 1fr; min-height: 100vh; }
+  aside { border-right: 1px solid var(--trait); padding: 1rem 0.6rem; overflow-y: auto; max-height: 100vh; position: sticky; top: 0; font-size: 0.82rem; }
+  aside h3 { font-size: 0.78rem; text-transform: uppercase; color: var(--doux); margin: 0.9rem 0.3rem 0.2rem; }
+  aside a { display: block; padding: 0.12rem 0.4rem; border-radius: 4px; color: var(--texte); text-decoration: none; }
+  aside a.fait { color: var(--ok); }
+  aside a.ici { background: #efe6d6; font-weight: 600; }
+  main { padding: 2rem 2.5rem 4rem; max-width: 52rem; }
+  .barre { height: 6px; background: var(--trait); border-radius: 3px; margin-bottom: 1.2rem; }
+  .barre div { height: 100%; background: var(--ok); border-radius: 3px; transition: width .2s; }
+  .phase { color: var(--doux); font-size: 0.85rem; text-transform: uppercase; letter-spacing: .04em; }
+  h1 { font-family: Georgia, serif; font-size: 1.8rem; margin: 0.2rem 0 0.4rem; }
+  .acteur { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 1rem; font-size: 0.82rem; font-weight: 600; color: #fff; }
+  .humain { background: var(--toi); } .script { background: var(--script); } .agent { background: #7a4fb4; }
+  .but { font-family: Georgia, serif; font-size: 1.1rem; margin: 0.8rem 0 1rem; }
+  .ecran { background: #fff; border: 1px solid var(--trait); border-radius: 8px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+  .ecran h2 { font-size: 0.85rem; text-transform: uppercase; color: var(--doux); margin: 0 0 0.4rem; }
+  textarea { width: 100%; min-height: 6rem; font: inherit; padding: 0.5rem; border: 1px solid var(--trait); border-radius: 6px; margin-top: 0.6rem; }
+  dl { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.35rem 0.8rem; margin: 0 0 1.2rem; font-size: 0.9rem; }
+  dt { color: var(--doux); font-weight: 600; }
+  dd { margin: 0; }
+  dd.fuite { color: var(--fuite); }
+  .porte { background: #f3efe6; border-radius: 8px; padding: 0.9rem 1.1rem; margin: 1rem 0; }
+  .porte label { display: flex; gap: 0.6rem; align-items: flex-start; cursor: pointer; }
+  .porte input { margin-top: 0.3rem; transform: scale(1.3); }
+  .boutons { display: flex; gap: 0.8rem; margin-top: 1rem; }
+  button { font: inherit; padding: 0.6rem 1.4rem; border-radius: 6px; border: 1px solid var(--trait); background: #fff; cursor: pointer; }
+  button.suivant { background: var(--ok); color: #fff; border: none; font-weight: 600; }
+  button:disabled { opacity: 0.35; cursor: not-allowed; }
+  .transv { font-size: 0.82rem; color: var(--doux); margin-top: 1.5rem; }
+  .transv span { display: inline-block; background: #efebe3; border-radius: 1rem; padding: 0.05rem 0.55rem; margin: 0.15rem 0.2rem 0 0; }
+  @media (max-width: 760px) { body { grid-template-columns: 1fr; } aside { position: static; max-height: 14rem; } main { padding: 1.2rem; } }
+</style>
+</head>
+<body>
+<aside id="plan"></aside>
+<main>
+  <div class="barre"><div id="prog"></div></div>
+  <div class="phase" id="phase"></div>
+  <h1 id="nom"></h1>
+  <span class="acteur" id="acteur"></span> <span id="compte" style="color:var(--doux);font-size:.85rem"></span>
+  <p class="but" id="but"></p>
+  <div class="ecran"><h2>Ce que tu fais sur cet écran</h2><div id="ecran"></div>
+    <textarea id="note" placeholder="Ta sortie ou tes notes pour cette étape (gardées dans ce navigateur)"></textarea></div>
+  <dl>
+    <dt>Entrée</dt><dd id="entree"></dd>
+    <dt>Sortie</dt><dd id="sortie"></dd>
+    <dt>Fuite</dt><dd class="fuite" id="fuite"></dd>
+    <dt>Contrôle</dt><dd id="controle"></dd>
+    <dt>Repo</dt><dd id="repo"></dd>
+    <dt>Linéage</dt><dd id="lineage"></dd>
+    <dt>Scrum</dt><dd id="scrum"></dd>
+  </dl>
+  <div class="porte"><label><input type="checkbox" id="ok"><span><strong>Condition pour passer à la suite :</strong> <span id="bouton"></span></span></label></div>
+  <div class="boutons"><button id="prec">← Précédent</button><button class="suivant" id="suiv">Suivant →</button><button id="raz" style="margin-left:auto">Recommencer</button></div>
+  <div class="transv" id="transv"></div>
+</main>
+<script>
+// v1 : maquette sans IA. Les étapes viennent de ossature.json (séance AG). L'état est gardé dans ce navigateur.
+var E = [], T = [], CLE = "saas-v1";
+var etat = JSON.parse(localStorage.getItem(CLE) || '{"i":0,"faits":{},"notes":{}}');
+function $(id) { return document.getElementById(id); }
+function sauver() { localStorage.setItem(CLE, JSON.stringify(etat)); }
+function afficher() {
+  var x = E[etat.i], n = String(x.n);
+  $("prog").style.width = (100 * Object.keys(etat.faits).length / E.length) + "%";
+  $("phase").textContent = x.phase;
+  $("nom").textContent = x.n + ". " + x.nom;
+  var a = $("acteur"); a.className = "acteur " + x.acteur;
+  a.textContent = { humain: "👤 toi", script: "⚙️ script (déterministe)", agent: "🤖 agent (fuite possible)" }[x.acteur] || x.acteur;
+  $("compte").textContent = "étape " + (etat.i + 1) + " sur " + E.length;
+  $("but").textContent = x.but || "";
+  ["ecran", "entree", "sortie", "fuite", "repo", "lineage", "scrum", "bouton"].forEach(function (k) { $(k).textContent = x[k] || "—"; });
+  $("controle").textContent = "(" + x.controle.type + ") " + x.controle.quoi + " — comparé à : " + x.controle.compare_a;
+  $("note").value = etat.notes[n] || "";
+  $("ok").checked = !!etat.faits[n];
+  $("suiv").disabled = !etat.faits[n] || etat.i === E.length - 1;
+  $("prec").disabled = etat.i === 0;
+  $("transv").innerHTML = "Transverses actifs ici : " + T.filter(function (t) { return t.etapes.indexOf(x.n) >= 0; })
+    .map(function (t) { return "<span title=\"" + t.role.replace(/"/g, "&quot;") + "\">" + t.nom + "</span>"; }).join("");
+  var plan = "", ph = null;
+  E.forEach(function (y, k) {
+    if (y.phase !== ph) { ph = y.phase; plan += "<h3>" + ph + "</h3>"; }
+    var c = (k === etat.i ? "ici " : "") + (etat.faits[String(y.n)] ? "fait" : "");
+    plan += "<a href=\"#\" class=\"" + c + "\" data-k=\"" + k + "\">" + (etat.faits[String(y.n)] ? "✓ " : "") + y.n + ". " + y.nom + "</a>";
+  });
+  $("plan").innerHTML = plan;
+  var ici = document.querySelector("aside a.ici"); if (ici) ici.scrollIntoView({ block: "nearest" });
+}
+$("ok").onchange = function () { var n = String(E[etat.i].n); if (this.checked) etat.faits[n] = new Date().toISOString(); else delete etat.faits[n]; sauver(); afficher(); };
+$("note").oninput = function () { etat.notes[String(E[etat.i].n)] = this.value; sauver(); };
+$("suiv").onclick = function () { etat.i++; sauver(); afficher(); window.scrollTo(0, 0); };
+$("prec").onclick = function () { etat.i--; sauver(); afficher(); window.scrollTo(0, 0); };
+$("raz").onclick = function () { if (confirm("Tout effacer et revenir à l'étape 1 ?")) { etat = { i: 0, faits: {}, notes: {} }; sauver(); afficher(); } };
+$("plan").onclick = function (ev) { var k = ev.target.getAttribute("data-k"); if (k !== null) { ev.preventDefault(); etat.i = +k; sauver(); afficher(); } };
+fetch("ossature.json").then(function (r) { return r.json(); }).then(function (d) { E = d.etapes; T = d.transverses; if (etat.i >= E.length) etat.i = 0; afficher(); });
+</script>
+</body>
+</html>
