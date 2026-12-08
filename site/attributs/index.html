@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attributs du système</title>
+<style>
+  :root { --fond: #faf8f4; --texte: #222; --doux: #6b6b6b; --toi: #b4532a; --ia: #2a6fb4; --trait: #e6e1d8; --ouvert: #8a6d00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fond); color: var(--texte);
+    font-family: Georgia, "Times New Roman", serif; font-size: 1.05rem; line-height: 1.6; }
+  main { max-width: 52rem; margin: 0 auto; padding: 3rem 1.25rem 4rem; }
+  h1 { font-size: 2.1rem; margin: 0 0 0.3rem; }
+  .legende { color: var(--doux); margin: 0 0 2rem; font-size: 0.98rem; }
+  section { border-top: 1px solid var(--trait); padding: 1.2rem 0 0.4rem; }
+  h2 { font-size: 1.3rem; margin: 0 0 0.5rem; }
+  h2 .n { font-family: system-ui, sans-serif; color: var(--doux); margin-right: 0.4rem; }
+  ul { margin: 0.3rem 0 0.8rem; padding-left: 1.3rem; }
+  q { color: var(--toi); quotes: "« " " »"; }
+  .ouvert { font-family: system-ui, sans-serif; font-size: 0.78rem; font-weight: 600; color: #fff;
+    background: var(--ouvert); padding: 0.05rem 0.45rem; border-radius: 1rem; }
+  .table-wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.6rem 0 1rem; }
+  th, td { border: 1px solid var(--trait); padding: 0.45rem 0.6rem; vertical-align: top; text-align: left; }
+  th { background: #efebe3; font-family: system-ui, sans-serif; font-size: 0.85rem; }
+  td.vide { color: var(--ouvert); text-align: center; font-weight: 600; }
+  pre { background: #efebe3; padding: 0.8rem 1rem; border-radius: 6px; font-size: 0.86rem; overflow-x: auto; line-height: 1.45; }
+</style>
+</head>
+<body>
+<main>
+<h1>Attributs du système</h1>
+<p class="legende">Séance AD, 8 décembre 2026. Tout ce qui est <span style="color:var(--toi)">en couleur</span> reprend mes mots exacts.
+Le rangement dans les 7 rubriques est une proposition de l'IA, à corriger.
+<span class="ouvert">?</span> veut dire que la réponse viendra d'un vrai tour sur un projet pilote :
+<q>J'ai besoin de faire un premier tour sur un projet pilote pour te dire.</q></p>
+
+<section>
+<h2><span class="n">1</span>Attributs essentiels</h2>
+<p>Ce que le système doit être, dans son ensemble :</p>
+<ul>
+<li>Un duo : <q>le duo humain + IA</q>, pour <q>remplacer +50 rôles IT</q>.</li>
+<li>Un tronc : <q>un seul tronc de ces 3 étapes, sans fuites</q>, ou au moins <q>les identifier et les contrôler</q>.</li>
+<li>Un lignage : le ticket du jour <q>doit respecter le découpage du jour, puis du sprint. Et doit servir un epic lui même rattaché à un horizon.</q></li>
+<li>Une économie de l'attention : <q>mon attention</q> n'est <q>pas infinie</q>, elle intervient <q>uniquement sur les éléments de plus haute valeur ajoutée</q>.</li>
+<li>Pas de contamination : <q>sans contamination (il faudra inventer une stratégie pour cela)</q>.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">2</span>Axes : ce qui sert à ranger une pièce</h2>
+<ul>
+<li><strong>L'étape</strong> : intention, tickets ou travail quotidien.</li>
+<li><strong>La portée</strong> : <q>partout</q> ou <q>spécifiques à chacun</q>. <q>Il faut en faire la séparation.</q></li>
+<li><strong>La manière</strong> : <q>tout intervient partout. Même les rôles. C'est juste que ça intervient de différentes manières.</q></li>
+<li><strong>Le tour</strong> : <q>au tour 1</q>, puis <q>aux tours suivants</q>. <q>L'étape 1 disons qu'il faille la versionner.</q></li>
+<li><strong>La présence d'un rôle</strong> : on le joue ou on l'invoque. <q>c'est à nous de jouer ces rôles, on ne les invoquent même pas</q>.</li>
+<li><strong>La mécanisation</strong> : <q>ce qui est mécanisable</q> ou <q>ce qui nécessite désambiguisation</q>.</li>
+<li><strong>La volatilité</strong> : <q>certains des doc ont une volatilité lente</q>.</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">3</span>Vues</h2>
+<p><strong>Vue A : le tableau à 2 dimensions</strong> (une pièce × une étape = une case : <q>chaque étage fait une chose différente</q>).</p>
+<div class="table-wrap">
+<table>
+<tr><th>Pièce</th><th>Étape 1 : intention</th><th>Étape 2 : tickets</th><th>Étape 3 : quotidien</th></tr>
+<tr><td>Rôles scrum (PO, scrum master, dev)</td>
+  <td><q>au tour 1 ils m'aident à découper l'horizon en EPIC. A remplir les métrics</q> ; tours suivants <span class="ouvert">?</span></td>
+  <td><q>c'est à nous de jouer ces rôles</q> (<q>Enfin je crois</q>) <span class="ouvert">?</span></td>
+  <td><q>les rôles scrums n'apparaissent pas</q> ; seul le dev, décliné en producteurs</td></tr>
+<tr><td>Scripts CI</td><td class="vide">?</td><td class="vide">?</td><td class="vide">?</td></tr>
+<tr><td>Traducteur (protocole IA)</td><td><q>tenter de la désambiguiser</q> (l'intention brute)</td><td class="vide">?</td><td><q>contrats désambiguisé</q></td></tr>
+<tr><td>L'humain et ses défauts</td><td class="vide">?</td><td class="vide">?</td><td class="vide">?</td></tr>
+<tr><td>L'IA et ses défauts</td><td class="vide">?</td><td class="vide">?</td><td class="vide">?</td></tr>
+</table>
+</div>
+<p><strong>Vue B : la chaîne de documents</strong> (étape 1).</p>
+<pre>MRD → BRD → PRD → SRD → Code
+chaque document : <q style="color:inherit">une dimension qu'on projete sur le docu suivant
+en concernant un ker et en transférant une image</q>   (chaîne <q style="color:inherit">supposée nilpotente</q>)</pre>
+<p><strong>Vue C : la hiérarchie de pilotage</strong> (futur).</p>
+<pre>PM orchestrateur (moi + l'instance 1 de Claude Code)
+        ▲  base commune de tous les PO
+PO par service : PO gouvernance · PO data eng · …
+        ▼
+producteurs du ticket du jour : data eng · frontend dev · expert CI · …</pre>
+<p><strong>Vue D : le pilotage de l'étape 2</strong> : <q>data visualisation, des dashboard/whiteboard/ compte rendu de réunion simulée</q>.</p>
+</section>
+
+<section>
+<h2><span class="n">4</span>Couches transverses : présentes à toutes les étapes</h2>
+<ul>
+<li>Les scripts CI, dans leur partie commune : <q>les scripts CI sont partout</q>.</li>
+<li>Le traducteur : <q>le traducteur (protocole IA) intervient également partout</q>.</li>
+<li><q>L'humain et ses défauts</q>.</li>
+<li><q>L'IA et ses défauts</q>.</li>
+<li>Les rôles : <q>Même les rôles.</q> Mais à l'étape 3, <q>les rôles scrums n'apparaissent pas</q> <span class="ouvert">?</span></li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">5</span>Couches spécifiques : propres à une étape</h2>
+<ul>
+<li><strong>Étape 1</strong> : versionner l'intention ; <q>persister l'horison originelle désambiguisée</q> ; <q>un interview/brainstorming pour imposer différentes vues à cet horizon</q> ; remplir la chaîne MRD → Code (<q>peut-être qu'il faudra seulement remplir MRD et BRD et leurs métrics</q>).</li>
+<li><strong>Étape 2</strong> : <q>du pilotage façon scrum comme en entreprise</q> ; <q>je connecte mon travail à Jira</q> ; dashboards et réunions simulées.</li>
+<li><strong>Étape 3</strong> : les producteurs choisis selon la DoD, leurs contrats, <q>orchestrer des sessions claude code en fonction du rôle</q>.</li>
+<li>Toutes les étapes : les scripts CI <q>spécifiques à chacun</q> <span class="ouvert">?</span></li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">6</span>Jointures : ce qui passe d'une étape à l'autre</h2>
+<ul>
+<li><strong>Entre deux documents de la chaîne</strong> : <q>les métrics</q> du dossier <code>references</code>.</li>
+<li><strong>Étape 1 → étape 2</strong> : <q>la jointure entre l'étape 1 et 2 c'est justement les doc PRD et SRD</q> (je le pense) <span class="ouvert">?</span>
+  Condition : <q>Une fois toutes les interviews (questions réponses) adaptées à chaque documents terminées.</q></li>
+<li><strong>Étape 2 → étape 3</strong> :
+  <ul>
+  <li><q>on donne le go du ticket du jour</q>, avant de rédiger les contrats ;</li>
+  <li><q>des contrats désambiguisé (protocole IA). Qui respecte la méthode de M. Meyer en POO</q> ;</li>
+  <li>le PDR, <q>le pilotages et gouvernance des tickets</q>, et le SRD, <q>la stack tech, et autre qui lui incombe</q>.</li>
+  </ul></li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">7</span>Métiers ou fonctions</h2>
+<ul>
+<li><strong>Le client</strong> : <q>Le client c'est moi</q>.</li>
+<li><strong>Les rôles scrum</strong> : PO, scrum master, dev (<q>dans les rôles scrum il n'y a pas le client il y a le dev</q>).</li>
+<li><strong>Le PM orchestrateur</strong> : <q>moi + l'instance 1 de claude code</q>, pour <q>piloter et manager</q>.</li>
+<li><strong>Les PO par service</strong> : <q>le PO gouvernance, le PO data eng</q>.</li>
+<li><strong>Les producteurs</strong> : <q>un ensemble de producteurs que l'on choisi pour faire un ticket du jour</q>, pris parmi les +50 rôles (data eng, frontend dev, expert CI…).</li>
+<li><strong>Le lead technique</strong> : <q>comme si j'étais le "lead technique" de chaque rôle</q>.</li>
+<li><strong>Le DSI</strong>, à terme : <q>agir comme un "DSI" qui ne traitent qu'avec les lead tech de chaque services</q>.</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
