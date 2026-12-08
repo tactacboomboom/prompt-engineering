@@ -1,0 +1,5935 @@
+{
+ "retenus": [
+  {
+   "id": "B1",
+   "bloc": 1,
+   "lignes": "3",
+   "module": "L",
+   "citation": "Je veux étudier ça",
+   "element": "L'utilisateur partage une capture (tableau de disciplines) et veut étudier le sujet.",
+   "lot": "B"
+  },
+  {
+   "id": "B10",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "On l'utilise peu en pratique.",
+   "element": "Suh est peu utilisé en pratique.",
+   "lot": "B"
+  },
+  {
+   "id": "B11",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "C'est séduisant parce que ça ressemble à ta propre idée",
+   "element": "Suh séduit parce qu'il ressemble à l'idée de l'utilisateur, mais n'est pas le bon point d'entrée.",
+   "lot": "B"
+  },
+  {
+   "id": "B2",
+   "bloc": 1,
+   "lignes": "7",
+   "module": "L",
+   "citation": "Il n'y a pas de nom unique pour cette discipline.",
+   "element": "Pas de nom unique : le plus juste est architecture logicielle, plus précisément la modularité.",
+   "lot": "B"
+  },
+  {
+   "id": "B3",
+   "bloc": 1,
+   "lignes": "7",
+   "module": "L",
+   "citation": "La partie « mesure » a son propre nom",
+   "element": "La partie mesure s'appelle les métriques d'architecture.",
+   "lot": "B"
+  },
+  {
+   "id": "B4",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "montre que les systèmes complexes qui durent sont des hiérarchies de sous-systèmes peu liés entre eux",
+   "element": "Racine oubliée par le tableau : Herbert Simon, The Architecture of Complexity (1962).",
+   "lot": "B"
+  },
+  {
+   "id": "B5",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "découpe un problème de conception en groupes d'exigences peu liés",
+   "element": "Autre racine : Christopher Alexander, Notes on the Synthesis of Form (1964).",
+   "lot": "B"
+  },
+  {
+   "id": "B6",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "Alexander est un architecte de bâtiments, et Parnas est arrivé après lui.",
+   "element": "Alexander vient de l'architecture de bâtiments et précède Parnas.",
+   "lot": "B"
+  },
+  {
+   "id": "B7",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "Ensuite, je ne te conseille pas de commencer par Suh.",
+   "element": "Désaccord de l'IA avec le tableau : ne pas commencer par Suh.",
+   "lot": "B"
+  },
+  {
+   "id": "B8",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "Son livre est dense et pensé pour l'ingénierie mécanique.",
+   "element": "Le livre de Suh est dense et conçu pour l'ingénierie mécanique.",
+   "lot": "B"
+  },
+  {
+   "id": "B9",
+   "bloc": 1,
+   "lignes": "9",
+   "module": "L",
+   "citation": "garder chaque exigence indépendante des autres, est difficile à tenir en logiciel",
+   "element": "Le principe d'indépendance des exigences de Suh tient mal en logiciel, où les exigences sont liées.",
+   "lot": "B"
+  },
+  {
+   "id": "B12",
+   "bloc": 2,
+   "lignes": "11",
+   "module": "L",
+   "citation": "Je te propose ce parcours en quatre étapes.",
+   "element": "L'IA propose un parcours de lecture en quatre étapes.",
+   "lot": "B"
+  },
+  {
+   "id": "B13",
+   "bloc": 2,
+   "lignes": "13",
+   "module": "L",
+   "citation": "Trois articles courts que tu peux trouver en ligne : Simon, Parnas",
+   "element": "Étape 1, les fondations : trois articles courts en ligne.",
+   "lot": "B"
+  },
+  {
+   "id": "B14",
+   "bloc": 2,
+   "lignes": "13",
+   "module": "L",
+   "citation": "et le texte original de Conway",
+   "element": "Le troisième article est le texte original de Conway, How Do Committees Invent?",
+   "lot": "B"
+  },
+  {
+   "id": "B15",
+   "bloc": 2,
+   "lignes": "13",
+   "module": "L",
+   "citation": "Tout tient en une semaine de soirées.",
+   "element": "Les fondations se lisent en une semaine de soirées.",
+   "lot": "B"
+  },
+  {
+   "id": "B16",
+   "bloc": 2,
+   "lignes": "15",
+   "module": "L",
+   "citation": "Il oppose les modules « profonds » aux modules « superficiels »",
+   "element": "Étape 2 : A Philosophy of Software Design d'Ousterhout rend Parnas applicable (modules profonds vs superficiels).",
+   "lot": "B"
+  },
+  {
+   "id": "B17",
+   "bloc": 2,
+   "lignes": "19",
+   "module": "L",
+   "citation": "Elles donnent un chiffre à chaque paquet de code",
+   "element": "Étape 3, la mesure : métriques de Robert Martin (Agile Software Development, 2002), instabilité et abstraction.",
+   "lot": "B"
+  },
+  {
+   "id": "B18",
+   "bloc": 2,
+   "lignes": "19",
+   "module": "L",
+   "citation": "un principe selon lequel on dépend de ce qui est stable",
+   "element": "Principe de Martin : on dépend de ce qui est stable.",
+   "lot": "B"
+  },
+  {
+   "id": "B19",
+   "bloc": 2,
+   "lignes": "20",
+   "module": "L",
+   "citation": "Il mesure le couplage à partir de l'historique git",
+   "element": "Your Code as a Crime Scene de Tornhill : le couplage mesuré par l'historique git.",
+   "lot": "B"
+  },
+  {
+   "id": "B20",
+   "bloc": 2,
+   "lignes": "20",
+   "module": "L",
+   "citation": "les fichiers qui changent toujours ensemble sont liés, même si le code ne le dit pas",
+   "element": "Couplage caché : des fichiers qui changent ensemble sont liés même sans dépendance visible dans le code.",
+   "lot": "B"
+  },
+  {
+   "id": "B21",
+   "bloc": 2,
+   "lignes": "22",
+   "module": "L",
+   "citation": "lis surtout les chapitres sur les opérations qu'on peut faire avec des modules",
+   "element": "Étape 4, économie et grande échelle : Baldwin et Clark (un pavé, lire les chapitres sur les opérations sur modules), puis Team Topologies.",
+   "lot": "B"
+  },
+  {
+   "id": "B22",
+   "bloc": 2,
+   "lignes": "22",
+   "module": "L",
+   "citation": "Garde Evans et Suh pour approfondir.",
+   "element": "Evans et Suh sont gardés pour l'approfondissement.",
+   "lot": "B"
+  },
+  {
+   "id": "B23",
+   "bloc": 2,
+   "lignes": "24",
+   "module": "L",
+   "citation": "Pour passer à la pratique, applique tout ça à ton propre repo.",
+   "element": "Mise en pratique : appliquer les lectures à son propre dépôt.",
+   "lot": "B"
+  },
+  {
+   "id": "B24",
+   "bloc": 2,
+   "lignes": "24",
+   "module": "L",
+   "citation": "Lance l'outil gratuit de Tornhill, code-maat",
+   "element": "Lancer code-maat sur le git log pour voir quels fichiers changent ensemble.",
+   "lot": "B"
+  },
+  {
+   "id": "B25",
+   "bloc": 2,
+   "lignes": "24",
+   "module": "L",
+   "citation": "Dessine aussi à la main la matrice de dépendances (DSM) de tes modules.",
+   "element": "Dessiner à la main la matrice de dépendances (DSM) des modules.",
+   "lot": "B"
+  },
+  {
+   "id": "B26",
+   "bloc": 2,
+   "lignes": "24",
+   "module": "L",
+   "citation": "C'est en plus un très bon exercice git.",
+   "element": "Cette pratique est aussi un bon exercice git.",
+   "lot": "B"
+  },
+  {
+   "id": "B27",
+   "bloc": 2,
+   "lignes": "26",
+   "module": "M",
+   "citation": "Je peux en faire un document de parcours",
+   "element": "Proposition de l'IA : document de parcours ou fiches au format de la fiche sport.",
+   "lot": "B"
+  },
+  {
+   "id": "A1",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "Je travaille sur un gros projet que j'appelle de l'intention à l'exécution",
+   "element": "L'utilisateur nomme son projet « de l'intention à l'exécution ».",
+   "lot": "A"
+  },
+  {
+   "id": "A2",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "et qui comporte 3 grosses briques",
+   "element": "Le projet se compose de trois grosses briques.",
+   "lot": "A"
+  },
+  {
+   "id": "A3",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "Le découpage de l'intention à travers une chaîne de documents nilpotente",
+   "element": "Première brique : l'intention est découpée par une chaîne de documents qualifiée de nilpotente.",
+   "lot": "A"
+  },
+  {
+   "id": "A4",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "J",
+   "citation": "où l'arrivée est le ticket du jour que l'on doit ship pour pouvoir se confronter au réel",
+   "element": "Le bout de la chaîne est le ticket du jour, livré pour se confronter au réel.",
+   "lot": "A"
+  },
+  {
+   "id": "A5",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "Celui-ci est linéagé sur des sprints, des épiques qui correspondent au découpage de mon intention originelle",
+   "element": "Le ticket est rattaché (linéage) à des sprints et à des épiques qui découpent l'intention de départ.",
+   "lot": "A"
+  },
+  {
+   "id": "A6",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "que j'appelle l'attracteur global, ou l'horizon",
+   "element": "L'intention de départ s'appelle « l'attracteur global » ou « l'horizon ».",
+   "lot": "A"
+  },
+  {
+   "id": "D65",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "l'arrivée est le ticket du jour que l'on doit ship pour pouvoir se confronter au réel.",
+   "element": "Le ticket du jour est l'unité de travail livrée chaque jour pour se confronter au réel.",
+   "lot": "D"
+  },
+  {
+   "id": "D66",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "I",
+   "citation": "Celui-ci est linéagé sur des sprints, des épiques qui correspondent au découpage de mon intention originelle",
+   "element": "Le ticket est rattaché à des sprints et des épiques issus du découpage de l'intention.",
+   "lot": "D"
+  },
+  {
+   "id": "E2",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "J",
+   "citation": "où l'arrivée est le ticket du jour que l'on doit ship pour pouvoir se confronter au réel",
+   "element": "La chaîne d'intention aboutit au ticket du jour, point où l'intention touche le travail réel.",
+   "lot": "E"
+  },
+  {
+   "id": "E3",
+   "bloc": 3,
+   "lignes": "30",
+   "module": "J",
+   "citation": "Celui-ci est linéagé sur des sprints, des épiques qui correspondent au découpage de mon intention originelle",
+   "element": "Le ticket est linéagé sur sprints et épiques : l'intention et le pilotage se rejoignent dans ce linéage.",
+   "lot": "E"
+  },
+  {
+   "id": "A10",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "chacune de ces briques est une sous-branche de la branche principale",
+   "element": "Chaque brique est vue comme une sous-branche de la branche principale.",
+   "lot": "A"
+  },
+  {
+   "id": "A11",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "il y a des branches annexes également, de sorte à ce que découlent uniquement les attributs essentiels de chaque brique",
+   "element": "Chaque brique se divise en branches annexes qui ne portent que ses attributs essentiels.",
+   "lot": "A"
+  },
+  {
+   "id": "A12",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "lorsque l'on est dans une branche de niveau 2, eh bien, on s'aperçoit que là aussi, il y a des attributs essentiels",
+   "element": "Une branche de niveau 2 a elle aussi ses attributs essentiels.",
+   "lot": "A"
+  },
+  {
+   "id": "A13",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "Et ce, de manière infinie, jusqu'à avoir déterminé les attributs essentiels du tout",
+   "element": "Le découpage se répète sans fin jusqu'à avoir trouvé tous les attributs essentiels.",
+   "lot": "A"
+  },
+  {
+   "id": "A15",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "j'aimerais que, en faisant la somme de tout cela, eh bien, ça fasse le tout, sans fuite",
+   "element": "Souhait : que la somme des parties redonne le tout, sans fuite.",
+   "lot": "A"
+  },
+  {
+   "id": "A16",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "J",
+   "citation": "une mécanique de travail dans l'univers logiciel où l'objectif c'est de minimiser les refactors de notre code global",
+   "element": "Question : peut-on concevoir une façon de travailler qui réduit au minimum les refactors du code ?",
+   "lot": "A"
+  },
+  {
+   "id": "A17",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "J",
+   "citation": "je saurais que, à chaque fois que je travaille sur quelque chose, le découplage est maximal",
+   "element": "Si tous les attributs sont trouvés, chaque travail serait découplé au maximum des autres.",
+   "lot": "A"
+  },
+  {
+   "id": "A18",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "P",
+   "citation": "si je fais mal quelque chose, eh bien, ça n'a pas d'importance sur ses voisins",
+   "element": "Une erreur dans une partie n'affecterait pas les parties voisines.",
+   "lot": "A"
+  },
+  {
+   "id": "A19",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "P",
+   "citation": "si ça fonctionne en prod, dans cette sous-branche, je peux merger sur sa branche du dessus",
+   "element": "Proposition de merges en cascade : une sous-branche qui marche en prod est mergée dans la branche du dessus.",
+   "lot": "A"
+  },
+  {
+   "id": "A20",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "P",
+   "citation": "une fois que tu as tout merge sur la branche principale, en main, et bien, normalement, c'est censé fonctionner",
+   "element": "Une fois que tout est remonté jusqu'à main, le tout devrait fonctionner.",
+   "lot": "A"
+  },
+  {
+   "id": "A21",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "M",
+   "citation": "Sauf que, moi, ma question, c'était, mais c'est un bordel sans nom",
+   "element": "L'utilisateur reconnaît lui-même que ce schéma est un « bordel sans nom ».",
+   "lot": "A"
+  },
+  {
+   "id": "A22",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "L",
+   "citation": "Comment ils font, les professionnels qui travaillent chez Google, ou même chez d'autres entreprises, des GAFAM",
+   "element": "Question : comment font les professionnels de Google et des GAFAM ?",
+   "lot": "A"
+  },
+  {
+   "id": "A23",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "L",
+   "citation": "pour gérer des millions de lignes de code avec de milliers de projets, de repositories",
+   "element": "Ordre de grandeur cité : des millions de lignes de code, des milliers de projets et de dépôts.",
+   "lot": "A"
+  },
+  {
+   "id": "A24",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "qui doivent être associés en fait à l'horizon globale de Google",
+   "element": "Ces dépôts doivent être rattachés à l'horizon global de l'entreprise.",
+   "lot": "A"
+  },
+  {
+   "id": "A25",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "P",
+   "citation": "Comment ils font pour ne pas se marcher dessus?",
+   "element": "Question : comment éviter que les gens se marchent dessus ?",
+   "lot": "A"
+  },
+  {
+   "id": "A26",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "Comment ils font pour faire avancer les tickets de chaque dev, de sa sous-branche ou de sa sous-sous-sous-branche",
+   "element": "Question : comment faire avancer les tickets de chaque développeur dans sa sous-branche ?",
+   "lot": "A"
+  },
+  {
+   "id": "A28",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "M",
+   "citation": "Enfin bref, j'aimerais avoir ton point de vue là-dessus.",
+   "element": "L'utilisateur demande l'avis de l'IA.",
+   "lot": "A"
+  },
+  {
+   "id": "A7",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "La deuxième brique, c'est le pilotage des tickets où j'essaye de recréer la méthode de management qu'on appelle Scrum",
+   "element": "Deuxième brique : le pilotage des tickets, qui cherche à recréer Scrum.",
+   "lot": "A"
+  },
+  {
+   "id": "A8",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "P",
+   "citation": "la troisième brique, c'est mon modèle de travail quotidien entre moi et Claude Code à travers un terminal",
+   "element": "Troisième brique : la façon de travailler au quotidien entre l'utilisateur et Claude Code dans un terminal.",
+   "lot": "A"
+  },
+  {
+   "id": "A9",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "I",
+   "citation": "Selon la théorie de la mesure et les partitions, ces trois briques forment le tout du projet",
+   "element": "D'après la théorie de la mesure, les trois briques forment une partition du projet entier.",
+   "lot": "A"
+  },
+  {
+   "id": "D67",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "La deuxième brique, c'est le pilotage des tickets où j'essaye de recréer la méthode de management qu'on appelle Scrum.",
+   "element": "La deuxième brique du projet est le pilotage des tickets, une recréation de Scrum.",
+   "lot": "D"
+  },
+  {
+   "id": "D68",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "Comment ils font pour faire avancer les tickets de chaque dev, de sa sous-branche ou de sa sous-sous-sous-branche",
+   "element": "Question de l'utilisateur : comment les GAFAM font avancer les tickets de chaque développeur.",
+   "lot": "D"
+  },
+  {
+   "id": "D69",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "l'objectif c'est de minimiser les refactors de notre code global",
+   "element": "Objectif initial de l'utilisateur : minimiser les refactors du code global.",
+   "lot": "D"
+  },
+  {
+   "id": "B28",
+   "bloc": 5,
+   "lignes": "36",
+   "module": "J",
+   "citation": "Ton idée est juste pour découper l'intention, mais elle devient dangereuse si tu l'appliques aux branches git.",
+   "element": "L'arbre convient au découpage de l'intention mais est dangereux appliqué aux branches git.",
+   "lot": "B"
+  },
+  {
+   "id": "B29",
+   "bloc": 5,
+   "lignes": "36",
+   "module": "P",
+   "citation": "Les grandes entreprises font justement le contraire de ce que tu décris.",
+   "element": "Contradiction : les grandes entreprises font l'inverse des branches imbriquées.",
+   "lot": "B"
+  },
+  {
+   "id": "B30",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "Chez Google, il n'y a pas de branches imbriquées qu'on merge d'étage en étage.",
+   "element": "Google ne fusionne pas des branches imbriquées étage par étage.",
+   "lot": "B"
+  },
+  {
+   "id": "B31",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "Il y a un seul dépôt (le _monorepo_), avec des milliards de lignes de code.",
+   "element": "Google a un seul dépôt, le monorepo, de milliards de lignes.",
+   "lot": "B"
+  },
+  {
+   "id": "B32",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "Tout le monde intègre directement sur le tronc commun, plusieurs fois par jour, par petits changements.",
+   "element": "Intégration directe sur le tronc commun, plusieurs fois par jour, par petits changements.",
+   "lot": "B"
+  },
+  {
+   "id": "B33",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "On appelle ça le _trunk-based development_.",
+   "element": "Ce mode s'appelle le trunk-based development.",
+   "lot": "B"
+  },
+  {
+   "id": "B34",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "le risque s'accumule dans une branche tant qu'elle n'est pas mergée",
+   "element": "La cascade est évitée car le risque s'accumule dans une branche non fusionnée.",
+   "lot": "B"
+  },
+  {
+   "id": "B35",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "J",
+   "citation": "Les bugs ne naissent presque jamais à l'intérieur d'un module",
+   "element": "Les bugs naissent aux jointures entre modules, pas à l'intérieur.",
+   "lot": "B"
+  },
+  {
+   "id": "B36",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "J",
+   "citation": "Or ton schéma ne vérifie ces jointures qu'à la toute fin, en remontant.",
+   "element": "Le schéma de l'utilisateur ne vérifie les jointures qu'à la fin de la remontée.",
+   "lot": "B"
+  },
+  {
+   "id": "B37",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "P",
+   "citation": "C'est l'intégration « big bang », le scénario que toute l'industrie a appris à fuir.",
+   "element": "Ce schéma est l'intégration big bang que l'industrie fuit.",
+   "lot": "B"
+  },
+  {
+   "id": "B38",
+   "bloc": 5,
+   "lignes": "40",
+   "module": "P",
+   "citation": "Pas en ayant tout découpé à l'avance.",
+   "element": "Ne pas se marcher dessus ne vient pas d'un découpage préalable complet.",
+   "lot": "B"
+  },
+  {
+   "id": "B39",
+   "bloc": 5,
+   "lignes": "40",
+   "module": "P",
+   "citation": "Ils ont rendu le changement peu coûteux et contrôlé",
+   "element": "Ils ont rendu le changement peu coûteux et contrôlé.",
+   "lot": "B"
+  },
+  {
+   "id": "B40",
+   "bloc": 5,
+   "lignes": "42",
+   "module": "P",
+   "citation": "L'outil de build (Bazel) refuse qu'un module en utilise un autre sans le déclarer",
+   "element": "Mécanisme 1 : dépendances déclarées, imposées par Bazel.",
+   "lot": "B"
+  },
+  {
+   "id": "B41",
+   "bloc": 5,
+   "lignes": "42",
+   "module": "P",
+   "citation": "un module peut choisir qui a le droit de dépendre de lui",
+   "element": "Un module contrôle qui peut dépendre de lui (visibilité).",
+   "lot": "B"
+  },
+  {
+   "id": "B42",
+   "bloc": 5,
+   "lignes": "43",
+   "module": "P",
+   "citation": "Les fichiers OWNERS désignent qui doit valider chaque changement.",
+   "element": "Mécanisme 2 : propriétaires via les fichiers OWNERS.",
+   "lot": "B"
+  },
+  {
+   "id": "B43",
+   "bloc": 5,
+   "lignes": "44",
+   "module": "P",
+   "citation": "Rien n'entre sur le tronc sans passer la batterie de tests.",
+   "element": "Mécanisme 3 : tests obligatoires avant chaque intégration sur le tronc.",
+   "lot": "B"
+  },
+  {
+   "id": "B44",
+   "bloc": 5,
+   "lignes": "45",
+   "module": "P",
+   "citation": "Du code pas fini est déjà en production mais éteint",
+   "element": "Mécanisme 4 : feature flags, code inachevé en production éteint, activé pour quelques utilisateurs.",
+   "lot": "B"
+  },
+  {
+   "id": "B45",
+   "bloc": 5,
+   "lignes": "45",
+   "module": "P",
+   "citation": "C'est exactement ton « ça marche en prod dans sa sous-branche », mais sans aucune branche.",
+   "element": "Le feature flag réalise le « marche en prod dans sa sous-branche » de l'utilisateur sans branche.",
+   "lot": "B"
+  },
+  {
+   "id": "B46",
+   "bloc": 5,
+   "lignes": "46",
+   "module": "P",
+   "citation": "Un refactor qui touche des milliers de fichiers est découpé et appliqué automatiquement.",
+   "element": "Mécanisme 5 : outils de changement à grande échelle qui découpent et appliquent les refactors.",
+   "lot": "B"
+  },
+  {
+   "id": "B47",
+   "bloc": 5,
+   "lignes": "48",
+   "module": "P",
+   "citation": "Leur objectif n'est donc pas de minimiser les refactors, mais de les rendre bon marché.",
+   "element": "Renversement : rendre les refactors bon marché plutôt que les minimiser.",
+   "lot": "B"
+  },
+  {
+   "id": "B48",
+   "bloc": 5,
+   "lignes": "48",
+   "module": "P",
+   "citation": "C'est le renversement central, et c'est là que je te contredis.",
+   "element": "L'IA présente ce renversement comme sa contradiction centrale à l'objectif de l'utilisateur.",
+   "lot": "B"
+  },
+  {
+   "id": "D70",
+   "bloc": 5,
+   "lignes": "48",
+   "module": "S",
+   "citation": "Leur objectif n'est donc pas de minimiser les refactors, mais de les rendre bon marché.",
+   "element": "Renversement : l'industrie ne minimise pas les refactors, elle les rend bon marché.",
+   "lot": "D"
+  },
+  {
+   "id": "E7",
+   "bloc": 5,
+   "lignes": "38",
+   "module": "J",
+   "citation": "Or ton schéma ne vérifie ces jointures qu'à la toute fin, en remontant.",
+   "element": "Le schéma de branches imbriquées ne vérifie les jointures qu'à la fin : intégration big bang.",
+   "lot": "E"
+  },
+  {
+   "id": "E8",
+   "bloc": 5,
+   "lignes": "45",
+   "module": "J",
+   "citation": "Du code pas fini est déjà en production mais éteint, activé seulement pour quelques utilisateurs.",
+   "element": "Le feature flag remplace la sous-branche qui marche en prod : premier lien entre code non fini et mise en service.",
+   "lot": "E"
+  },
+  {
+   "id": "A29",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "L'idée de partition complète « sans fuite » bute sur trois obstacles",
+   "element": "Objection de l'IA : la partition complète « sans fuite » se heurte à trois obstacles.",
+   "lot": "A"
+  },
+  {
+   "id": "A30",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "Le premier : on ne peut pas lister à l'avance tous les attributs essentiels.",
+   "element": "Obstacle 1 : impossible de lister tous les attributs essentiels à l'avance.",
+   "lot": "A"
+  },
+  {
+   "id": "A31",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "L",
+   "citation": "Le critère de Parnas porte sur les décisions qui risquent de changer",
+   "element": "Référence : le critère de Parnas porte sur les décisions susceptibles de changer.",
+   "lot": "A"
+  },
+  {
+   "id": "A32",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "ce qui va changer, tu ne le sais pas avant de te confronter au réel",
+   "element": "On ne sait ce qui va changer qu'après s'être confronté au réel.",
+   "lot": "A"
+  },
+  {
+   "id": "A33",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "Ta propre chaîne le reconnaît, puisque le ticket du jour existe justement pour ça",
+   "element": "La chaîne de l'utilisateur l'admet déjà : le ticket du jour existe justement pour se confronter au réel.",
+   "lot": "A"
+  },
+  {
+   "id": "A34",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "Le deuxième : certaines propriétés ne se découpent pas.",
+   "element": "Obstacle 2 : certaines propriétés ne se découpent pas.",
+   "lot": "A"
+  },
+  {
+   "id": "A35",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "La performance, la sécurité, la cohérence des données traversent toutes les branches.",
+   "element": "Exemples : performance, sécurité et cohérence des données traversent toutes les branches.",
+   "lot": "A"
+  },
+  {
+   "id": "A36",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "I",
+   "citation": "La somme des parties ne donne pas le tout, parce que le tout a des propriétés qui n'apparaissent qu'à l'assemblage",
+   "element": "La somme des parties ne fait pas le tout : certaines propriétés n'apparaissent qu'à l'assemblage.",
+   "lot": "A"
+  },
+  {
+   "id": "A37",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "L",
+   "citation": "Le troisième : la loi de Hyrum, formulée chez Google.",
+   "element": "Obstacle 3 : la loi de Hyrum, formulée chez Google.",
+   "lot": "A"
+  },
+  {
+   "id": "A38",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "Dès qu'une interface a assez d'utilisateurs, tout comportement observable finit par être utilisé par quelqu'un, même ce qui n'est pas dans le contrat",
+   "element": "Énoncé de la loi : quand une interface a assez d'utilisateurs, tout comportement observable finit par être utilisé, même hors contrat.",
+   "lot": "A"
+  },
+  {
+   "id": "A39",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "Il y a donc toujours une fuite. On ne la supprime pas, on la surveille.",
+   "element": "Il y a donc toujours une fuite : on ne la supprime pas, on la surveille.",
+   "lot": "A"
+  },
+  {
+   "id": "E10",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "La somme des parties ne donne pas le tout, parce que le tout a des propriétés qui n'apparaissent qu'à l'assemblage.",
+   "element": "Certaines propriétés n'apparaissent qu'à l'assemblage des parties.",
+   "lot": "E"
+  },
+  {
+   "id": "E11",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "Il y a donc toujours une fuite.",
+   "element": "Loi de Hyrum : toute jointure fuit ; on ne supprime pas la fuite, on la surveille.",
+   "lot": "E"
+  },
+  {
+   "id": "E9",
+   "bloc": 6,
+   "lignes": "50",
+   "module": "J",
+   "citation": "Ta propre chaîne le reconnaît, puisque le ticket du jour existe justement pour ça.",
+   "element": "Le ticket du jour sert à découvrir par le réel ce que la partition de l'intention ne peut prévoir.",
+   "lot": "E"
+  },
+  {
+   "id": "A40",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "I",
+   "citation": "Ce que je garderais de ta vision : l'arbre, mais à la bonne place.",
+   "element": "L'IA garde l'idée de l'arbre, mais à la bonne place.",
+   "lot": "A"
+  },
+  {
+   "id": "A41",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "I",
+   "citation": "Pour l'intention et le périmètre (horizon, épiques, sprints, tickets), la règle des 100 % fonctionne très bien",
+   "element": "Pour l'intention et le périmètre (horizon, épiques, sprints, tickets), la règle des 100 % fonctionne.",
+   "lot": "A"
+  },
+  {
+   "id": "A42",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "I",
+   "citation": "le périmètre se découpe en parts qui s'additionnent",
+   "element": "Le périmètre se découpe en parts dont la somme fait le tout.",
+   "lot": "A"
+  },
+  {
+   "id": "A43",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "J",
+   "citation": "Pour le code, l'arbre devient la structure des dossiers et des modules, avec des dépendances déclarées et sans cycle",
+   "element": "Dans le code, l'arbre devient la structure des dossiers et des modules, avec des dépendances déclarées et sans cycle.",
+   "lot": "A"
+  },
+  {
+   "id": "A44",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "P",
+   "citation": "Pour git, garde quelque chose de plat : un tronc et des branches qui vivent un jour",
+   "element": "Dans git, rester à plat : un tronc et des branches qui vivent un jour.",
+   "lot": "A"
+  },
+  {
+   "id": "A45",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "J",
+   "citation": "Ça colle parfaitement à ton ticket du jour, qui devient une branche courte, testée et mergée le jour même",
+   "element": "Ticket du jour = branche d'un jour, testée et mergée le jour même.",
+   "lot": "A"
+  },
+  {
+   "id": "A46",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "L",
+   "citation": "Les problèmes de Google viennent surtout de la coordination de milliers d'humains, c'est la loi de Conway",
+   "element": "Les problèmes de Google viennent de la coordination de milliers d'humains (loi de Conway).",
+   "lot": "A"
+  },
+  {
+   "id": "A47",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "P",
+   "citation": "Ton problème à toi, c'est un humain et plusieurs agents Claude Code en parallèle sur des worktrees",
+   "element": "Le cas de l'utilisateur est différent : un humain et plusieurs agents Claude Code en parallèle sur des worktrees.",
+   "lot": "A"
+  },
+  {
+   "id": "A48",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "P",
+   "citation": "des frontières de modules nettes servent vraiment : elles évitent que deux agents modifient le même fichier en même temps",
+   "element": "Dans ce cas, des frontières de modules nettes évitent que deux agents modifient le même fichier en même temps.",
+   "lot": "A"
+  },
+  {
+   "id": "A49",
+   "bloc": 7,
+   "lignes": "56",
+   "module": "J",
+   "citation": "je peux appliquer ce découpage à tes trois briques et identifier où se trouvent leurs vraies jointures",
+   "element": "L'IA propose d'appliquer ce découpage aux trois briques et de trouver leurs vraies jointures.",
+   "lot": "A"
+  },
+  {
+   "id": "D71",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "I",
+   "citation": "la règle des 100 % fonctionne très bien : le périmètre se découpe en parts qui s'additionnent.",
+   "element": "Règle des 100 % : le périmètre (horizon, épiques, sprints, tickets) se découpe en parts qui s'additionnent.",
+   "lot": "D"
+  },
+  {
+   "id": "D72",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "S",
+   "citation": "Ça colle parfaitement à ton ticket du jour, qui devient une branche courte, testée et mergée le jour même.",
+   "element": "Unité de temps : le ticket du jour devient une branche d'un jour, mergée le jour même.",
+   "lot": "D"
+  },
+  {
+   "id": "E12",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "J",
+   "citation": "l'arbre, mais à la bonne place",
+   "element": "L'IA garde l'arbre de l'utilisateur mais le replace selon le domaine (intention, code, git).",
+   "lot": "E"
+  },
+  {
+   "id": "E13",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "I",
+   "citation": "le périmètre se découpe en parts qui s'additionnent",
+   "element": "Pour l'intention (horizon, épiques, sprints, tickets), la règle des 100 % fonctionne : les parts s'additionnent.",
+   "lot": "E"
+  },
+  {
+   "id": "E14",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "J",
+   "citation": "Pour le code, l'arbre devient la structure des dossiers et des modules, avec des dépendances déclarées et sans cycle.",
+   "element": "L'arbre de l'intention se traduit dans le code en dossiers et modules aux dépendances déclarées, sans cycle.",
+   "lot": "E"
+  },
+  {
+   "id": "E15",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "P",
+   "citation": "un tronc et des branches qui vivent un jour",
+   "element": "Pour git, structure plate : un tronc et des branches d'un jour.",
+   "lot": "E"
+  },
+  {
+   "id": "E16",
+   "bloc": 7,
+   "lignes": "52",
+   "module": "J",
+   "citation": "Ça colle parfaitement à ton ticket du jour, qui devient une branche courte, testée et mergée le jour même.",
+   "element": "Ticket du jour = branche d'un jour : jointure directe entre l'intention découpée et le travail git.",
+   "lot": "E"
+  },
+  {
+   "id": "E17",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "L",
+   "citation": "Les problèmes de Google viennent surtout de la coordination de milliers d'humains, c'est la loi de Conway.",
+   "element": "Référence à la loi de Conway : les problèmes de Google sont surtout de coordination humaine.",
+   "lot": "E"
+  },
+  {
+   "id": "E18",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "P",
+   "citation": "Ton problème à toi, c'est un humain et plusieurs agents Claude Code en parallèle sur des worktrees.",
+   "element": "Le cas de l'utilisateur est différent : un humain et plusieurs agents en parallèle sur des worktrees.",
+   "lot": "E"
+  },
+  {
+   "id": "E19",
+   "bloc": 7,
+   "lignes": "54",
+   "module": "J",
+   "citation": "elles évitent que deux agents modifient le même fichier en même temps.",
+   "element": "Des frontières de modules nettes évitent que deux agents touchent le même fichier.",
+   "lot": "E"
+  },
+  {
+   "id": "E20",
+   "bloc": 7,
+   "lignes": "56",
+   "module": "J",
+   "citation": "je peux appliquer ce découpage à tes trois briques et identifier où se trouvent leurs vraies jointures.",
+   "element": "Proposition de l'IA : identifier les vraies jointures entre les trois briques.",
+   "lot": "E"
+  },
+  {
+   "id": "B49",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "J",
+   "citation": "Le mot jointure est le très bon terme que j'ai retenu",
+   "element": "L'utilisateur retient le mot jointure, qui fait écho à ses idées.",
+   "lot": "B"
+  },
+  {
+   "id": "B50",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "M",
+   "citation": "Et là, je vais pouvoir le formaliser, le nommer.",
+   "element": "L'utilisateur veut formaliser et nommer la notion de jointure.",
+   "lot": "B"
+  },
+  {
+   "id": "B51",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Et si tu travailles aujourd'hui, tu copies l'arbre en entier.",
+   "element": "Compréhension de l'utilisateur : un worktree copie l'arbre principal en entier.",
+   "lot": "B"
+  },
+  {
+   "id": "B52",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Il faut que quelqu'un aille vérifier.",
+   "element": "Avant fusion, quelqu'un doit vérifier si le travail du jour est fusionnable.",
+   "lot": "B"
+  },
+  {
+   "id": "B53",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Le juge final, la pull request.",
+   "element": "L'utilisateur voit la pull request comme le juge final qui fait avancer l'arbre.",
+   "lot": "B"
+  },
+  {
+   "id": "B54",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "j'ouvre 3 instances Claude Code qui sont en réalité 3 instances orchestratrices",
+   "element": "Proposition : 3 instances Claude Code orchestratrices de tickets de modules différents.",
+   "lot": "B"
+  },
+  {
+   "id": "B55",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "J",
+   "citation": "tant que je n'ai pas défini les frontières de ces modules et repéré les jointures",
+   "element": "Sans frontières de modules ni jointures repérées, impossible de choisir entre origin main et plusieurs branches.",
+   "lot": "B"
+  },
+  {
+   "id": "B56",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "faire le choix de travailler sur origin main ou sur plein de branches",
+   "element": "Hésitation entre travailler sur main ou sur de nombreuses branches.",
+   "lot": "B"
+  },
+  {
+   "id": "B57",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "C'est, ils ont rendu pas cher l'erreur.",
+   "element": "L'utilisateur reformule : l'industrie a rendu l'erreur peu chère.",
+   "lot": "B"
+  },
+  {
+   "id": "B58",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Plus tu shippes vite, plus tu te confrontes au réel",
+   "element": "Philosophie shipper vite : plus de retour du réel, plus d'itérations.",
+   "lot": "B"
+  },
+  {
+   "id": "B59",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "l'apprentissage est plus efficace que ne pas démarrer et réfléchir à partir avec un équipement solide",
+   "element": "L'apprentissage par l'action vaut mieux que la préparation d'un équipement solide avant de partir.",
+   "lot": "B"
+  },
+  {
+   "id": "B60",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "c'est un jeu vidéo, qu'en fait, si tu meurs, il se passe rien",
+   "element": "Métaphore du jeu vidéo : mourir ne coûte rien.",
+   "lot": "B"
+  },
+  {
+   "id": "B61",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "tu finis par construire ton avatar avec ta panoplie Opti pour battre tous les joueurs",
+   "element": "On part sans panoplie et on construit progressivement l'équipement optimal.",
+   "lot": "B"
+  },
+  {
+   "id": "B62",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "M",
+   "citation": "Je digresse, hein, c'est une métaphore.",
+   "element": "L'utilisateur signale sa digression.",
+   "lot": "B"
+  },
+  {
+   "id": "B63",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "idem pour l'instance 2 qui a copié-collé la branche principale du jour mais qui travaille sur son module B",
+   "element": "Scénario : chaque instance part de la branche principale du jour et travaille sur son propre module.",
+   "lot": "B"
+  },
+  {
+   "id": "B64",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "comment je fais pour que le travail des uns ou des autres n'écrase pas celui de quelqu'un d'autre",
+   "element": "Question : comment éviter qu'une instance écrase le travail d'une autre.",
+   "lot": "B"
+  },
+  {
+   "id": "B65",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Si les 3 à la fin émergent, est-ce que ça implique des problèmes?",
+   "element": "Question : la fusion finale des trois branches pose-t-elle problème ?",
+   "lot": "B"
+  },
+  {
+   "id": "B66",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "M",
+   "citation": "En fait, cet univers il est fascinant.",
+   "element": "L'utilisateur exprime sa fascination pour le domaine.",
+   "lot": "B"
+  },
+  {
+   "id": "D73",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "P",
+   "citation": "Plus tu shippes vite, plus tu te confrontes au réel, plus tu as le retour et plus tu peux recommencer.",
+   "element": "Philosophie retenue par l'utilisateur : livrer vite pour accélérer les retours et les itérations.",
+   "lot": "D"
+  },
+  {
+   "id": "D74",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "S",
+   "citation": "j'ouvre 3 instances Claude Code qui sont en réalité 3 instances orchestratrices de un ou plusieurs tickets de différents modules.",
+   "element": "L'utilisateur envisage 3 instances orchestratrices traitant chacune un ou plusieurs tickets.",
+   "lot": "D"
+  },
+  {
+   "id": "E21",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "J",
+   "citation": "Le mot jointure est le très bon terme que j'ai retenu",
+   "element": "L'utilisateur adopte le mot jointure pour formaliser ce qu'il avait en tête.",
+   "lot": "E"
+  },
+  {
+   "id": "E22",
+   "bloc": 8,
+   "lignes": "60",
+   "module": "J",
+   "citation": "tant que je n'ai pas défini les frontières de ces modules et repéré les jointures de ceux-ci",
+   "element": "Sans frontières ni jointures repérées, l'utilisateur ne peut choisir entre travail sur main ou sur branches.",
+   "lot": "E"
+  },
+  {
+   "id": "B67",
+   "bloc": 9,
+   "lignes": "64",
+   "module": "P",
+   "citation": "Git ne remplace jamais en silence le travail d'une instance par celui d'une autre.",
+   "element": "Git n'écrase jamais silencieusement le travail d'une instance.",
+   "lot": "B"
+  },
+  {
+   "id": "B68",
+   "bloc": 9,
+   "lignes": "64",
+   "module": "J",
+   "citation": "Le vrai danger est ailleurs, et c'est encore la jointure.",
+   "element": "Le vrai danger reste la jointure.",
+   "lot": "B"
+  },
+  {
+   "id": "B69",
+   "bloc": 9,
+   "lignes": "66",
+   "module": "P",
+   "citation": "Un worktree n'est pas une copie complète du dépôt.",
+   "element": "Correction de l'IA : un worktree n'est pas une copie complète du dépôt.",
+   "lot": "B"
+  },
+  {
+   "id": "B70",
+   "bloc": 9,
+   "lignes": "66",
+   "module": "P",
+   "citation": "C'est un second dossier de travail qui partage le même historique git, sur sa propre branche.",
+   "element": "Un worktree est un second dossier de travail partageant l'historique, sur sa propre branche.",
+   "lot": "B"
+  },
+  {
+   "id": "B71",
+   "bloc": 9,
+   "lignes": "66",
+   "module": "P",
+   "citation": "Git interdit d'ailleurs d'ouvrir la même branche dans deux worktrees.",
+   "element": "Git interdit la même branche dans deux worktrees.",
+   "lot": "B"
+  },
+  {
+   "id": "B72",
+   "bloc": 9,
+   "lignes": "66",
+   "module": "P",
+   "citation": "tes trois instances ont chacune leur dossier et leur branche, et elles partagent tout le reste",
+   "element": "C'est léger : chaque instance a son dossier et sa branche, le reste est partagé.",
+   "lot": "B"
+  },
+  {
+   "id": "B73",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "P",
+   "citation": "Si les deux branches ont modifié des lignes différentes, git les combine tout seul.",
+   "element": "Lignes différentes : git combine automatiquement.",
+   "lot": "B"
+  },
+  {
+   "id": "B74",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "P",
+   "citation": "Si elles ont modifié les mêmes lignes, git s'arrête et signale un conflit à résoudre.",
+   "element": "Mêmes lignes : git s'arrête et signale un conflit textuel.",
+   "lot": "B"
+  },
+  {
+   "id": "B75",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "J",
+   "citation": "Le vrai piège, c'est le conflit sémantique, invisible pour git.",
+   "element": "Le vrai piège est le conflit sémantique, invisible pour git.",
+   "lot": "B"
+  },
+  {
+   "id": "B76",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "J",
+   "citation": "Imagine que l'instance 1 renomme une fonction du module A",
+   "element": "Exemple : renommage d'une fonction dans A pendant qu'on appelle l'ancien nom dans B, fusion sans conflit mais code cassé.",
+   "lot": "B"
+  },
+  {
+   "id": "B77",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "J",
+   "citation": "C'est exactement une jointure : un contrat entre deux modules que chacun a modifié de son côté.",
+   "element": "Définition : une jointure est un contrat entre deux modules modifié de chaque côté.",
+   "lot": "B"
+  },
+  {
+   "id": "B78",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "J",
+   "citation": "Il y a aussi des jointures physiques : les fichiers que tout le monde touche sans le vouloir.",
+   "element": "Jointures physiques : fichiers touchés par tous sans le vouloir.",
+   "lot": "B"
+  },
+  {
+   "id": "B79",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "J",
+   "citation": "Par exemple le fichier des dépendances et son lockfile, la configuration, les types partagés",
+   "element": "Exemples : dépendances et lockfile, configuration, types partagés, registre des routes, CLAUDE.md.",
+   "lot": "B"
+  },
+  {
+   "id": "B80",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "J",
+   "citation": "Tu peux même les mesurer, ce qui rejoint ta théorie des partitions.",
+   "element": "Les jointures physiques se mesurent, en lien avec la théorie des partitions de l'utilisateur.",
+   "lot": "B"
+  },
+  {
+   "id": "B81",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "P",
+   "citation": "La commande `git diff --name-only main...branche` liste les fichiers modifiés par une branche.",
+   "element": "Outil de mesure : git diff --name-only main...branche.",
+   "lot": "B"
+  },
+  {
+   "id": "B82",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "J",
+   "citation": "Si les listes de tes trois branches n'ont aucun fichier en commun, ta partition est disjointe au sens textuel.",
+   "element": "Aucun fichier commun entre branches = partition disjointe au sens textuel.",
+   "lot": "B"
+  },
+  {
+   "id": "B83",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "P",
+   "citation": "Il ne reste alors que le risque sémantique, et ce sont les tests qui le rattrapent.",
+   "element": "Le risque sémantique restant est rattrapé par les tests.",
+   "lot": "B"
+  },
+  {
+   "id": "E23",
+   "bloc": 9,
+   "lignes": "68",
+   "module": "J",
+   "citation": "un contrat entre deux modules que chacun a modifié de son côté.",
+   "element": "Le conflit sémantique est une jointure : un contrat entre modules modifié de chaque côté.",
+   "lot": "E"
+  },
+  {
+   "id": "E24",
+   "bloc": 9,
+   "lignes": "70",
+   "module": "J",
+   "citation": "les fichiers que tout le monde touche sans le vouloir.",
+   "element": "Jointures physiques : fichiers partagés (dépendances, configuration, types, routes, CLAUDE.md).",
+   "lot": "E"
+  },
+  {
+   "id": "B84",
+   "bloc": 10,
+   "lignes": "72",
+   "module": "P",
+   "citation": "Le protocole que je te propose :",
+   "element": "L'IA propose un protocole en quatre points pour le travail parallèle.",
+   "lot": "B"
+  },
+  {
+   "id": "B85",
+   "bloc": 10,
+   "lignes": "74",
+   "module": "J",
+   "citation": "Tout changement de contrat entre modules devient un ticket à part.",
+   "element": "Point 1 : tout changement de contrat entre modules est un ticket séparé.",
+   "lot": "B"
+  },
+  {
+   "id": "B86",
+   "bloc": 10,
+   "lignes": "74",
+   "module": "J",
+   "citation": "Tu le fais en premier, en une seule instance, et tu le merges avant de lancer le travail en parallèle.",
+   "element": "La jointure est traitée d'abord, seule, et fusionnée avant le parallèle.",
+   "lot": "B"
+  },
+  {
+   "id": "B87",
+   "bloc": 10,
+   "lignes": "75",
+   "module": "P",
+   "citation": "Tu l'interdis dans les instructions",
+   "element": "Point 2 : chaque instance reste dans son module, interdiction dans les instructions.",
+   "lot": "B"
+  },
+  {
+   "id": "B88",
+   "bloc": 10,
+   "lignes": "75",
+   "module": "P",
+   "citation": "un contrôle automatique qui refuse une branche touchant des fichiers hors de son dossier",
+   "element": "Contrôle automatique refusant une branche qui sort de son dossier.",
+   "lot": "B"
+  },
+  {
+   "id": "B89",
+   "bloc": 10,
+   "lignes": "76",
+   "module": "P",
+   "citation": "Les fichiers partagés ont un seul propriétaire.",
+   "element": "Point 3 : un seul propriétaire par fichier partagé, idée des fichiers OWNERS.",
+   "lot": "B"
+  },
+  {
+   "id": "B90",
+   "bloc": 10,
+   "lignes": "77",
+   "module": "P",
+   "citation": "On merge un par un, jamais les trois ensemble.",
+   "element": "Point 4 : fusion une branche à la fois.",
+   "lot": "B"
+  },
+  {
+   "id": "B91",
+   "bloc": 10,
+   "lignes": "77",
+   "module": "P",
+   "citation": "La deuxième se rebase sur ce nouveau main, relance les tests, puis entre.",
+   "element": "Chaque branche suivante se rebase sur le nouveau main et relance les tests.",
+   "lot": "B"
+  },
+  {
+   "id": "B92",
+   "bloc": 10,
+   "lignes": "77",
+   "module": "P",
+   "citation": "C'est ce que font les _merge queues_ de GitHub.",
+   "element": "C'est le fonctionnement des merge queues de GitHub.",
+   "lot": "B"
+  },
+  {
+   "id": "B93",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "M",
+   "citation": "Deux points où je te contredis.",
+   "element": "L'IA annonce deux contradictions.",
+   "lot": "B"
+  },
+  {
+   "id": "B94",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "P",
+   "citation": "Pour un développeur seul, la pull request relue par toi-même est un juge fragile.",
+   "element": "Contradiction 1 : la PR auto-relue par un développeur seul est un juge fragile.",
+   "lot": "B"
+  },
+  {
+   "id": "B95",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "P",
+   "citation": "Le vrai juge, ce sont les tests automatiques.",
+   "element": "Le vrai juge est l'ensemble des tests automatiques.",
+   "lot": "B"
+  },
+  {
+   "id": "B96",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "P",
+   "citation": "c'est ta capacité de relecture qui deviendra le goulot d'étranglement, pas git",
+   "element": "Contradiction 2 : trois orchestrateurs produisent plus que ce qu'on peut relire ; la relecture devient le goulot.",
+   "lot": "B"
+  },
+  {
+   "id": "D75",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "S",
+   "citation": "trois orchestrateurs vont produire plus de code que tu ne peux en relire",
+   "element": "Trois orchestrateurs produiront plus de code que l'utilisateur ne peut en relire.",
+   "lot": "D"
+  },
+  {
+   "id": "D76",
+   "bloc": 10,
+   "lignes": "79",
+   "module": "S",
+   "citation": "c'est ta capacité de relecture qui deviendra le goulot d'étranglement, pas git.",
+   "element": "Le goulot d'étranglement sera la capacité de relecture humaine.",
+   "lot": "D"
+  },
+  {
+   "id": "E25",
+   "bloc": 10,
+   "lignes": "74",
+   "module": "J",
+   "citation": "Tout changement de contrat entre modules devient un ticket à part.",
+   "element": "La jointure se traite d'abord, seule, comme un ticket à part.",
+   "lot": "E"
+  },
+  {
+   "id": "B100",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "Ce n'est pas de la conception figée à l'avance, c'est un filet de sécurité.",
+   "element": "Cet équipement est un filet de sécurité, pas une conception figée.",
+   "lot": "B"
+  },
+  {
+   "id": "B101",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "Sans ce filet, mourir coûte cher, et shipper vite devient dangereux.",
+   "element": "Sans filet, shipper vite devient dangereux.",
+   "lot": "B"
+  },
+  {
+   "id": "B97",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "Ta métaphore du jeu vidéo est juste, à une nuance près",
+   "element": "La métaphore du jeu vidéo est juste avec une nuance.",
+   "lot": "B"
+  },
+  {
+   "id": "B98",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "l'industrie ne part pas à la guerre sans équipement",
+   "element": "Nuance : l'industrie ne part pas sans équipement.",
+   "lot": "B"
+  },
+  {
+   "id": "B99",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "celui qui rend la mort gratuite : les tests, l'intégration continue, les feature flags",
+   "element": "L'équipement qui rend la mort gratuite : tests, intégration continue, feature flags.",
+   "lot": "B"
+  },
+  {
+   "id": "E26",
+   "bloc": 11,
+   "lignes": "81",
+   "module": "P",
+   "citation": "Elle a investi énormément dans un équipement précis, celui qui rend la mort gratuite",
+   "element": "L'équipement qui rend l'erreur gratuite inclut les feature flags, avec tests et intégration continue.",
+   "lot": "E"
+  },
+  {
+   "id": "C1",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "l'industrie a investi énormément dans un équipement précis, celui qui rend la mort gratuite",
+   "element": "L'utilisateur retient l'idée d'un équipement (tests, intégration continue, feature flags) qui rend l'échec gratuit.",
+   "lot": "C"
+  },
+  {
+   "id": "C10",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "Il distribue tout et oublie l'homme, qui reste nu et sans défense.",
+   "element": "Épiméthée distribue les qualités aux animaux et oublie l'homme, qui reste nu.",
+   "lot": "C"
+  },
+  {
+   "id": "C11",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "L'homme n'a donc pas choisi le feu parce qu'il restait.",
+   "element": "Contradiction de l'IA : l'homme n'a pas choisi le feu, il ne restait rien du tout.",
+   "lot": "C"
+  },
+  {
+   "id": "C12",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "Son frère Prométhée vole alors le feu et le savoir technique aux dieux pour le lui donner.",
+   "element": "Prométhée vole le feu et le savoir technique aux dieux pour les donner à l'homme.",
+   "lot": "C"
+  },
+  {
+   "id": "C13",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "Même avec le feu, les hommes s'entretuent dès qu'ils se rassemblent",
+   "element": "Suite souvent oubliée : même avec le feu, les hommes s'entretuent faute de savoir vivre ensemble.",
+   "lot": "C"
+  },
+  {
+   "id": "C14",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "Zeus leur envoie alors deux dons de plus : le respect d'autrui et le sens de la justice.",
+   "element": "Zeus envoie deux dons supplémentaires : le respect d'autrui et le sens de la justice.",
+   "lot": "C"
+  },
+  {
+   "id": "C15",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "il exige qu'ils soient donnés à tous, pas seulement à quelques spécialistes",
+   "element": "Zeus exige que ces dons soient donnés à tous, pas à quelques spécialistes.",
+   "lot": "C"
+  },
+  {
+   "id": "C16",
+   "bloc": 12,
+   "lignes": "93",
+   "module": "P",
+   "citation": "Autrement dit, la technique seule ne suffit pas. Il faut aussi l'art de se coordonner.",
+   "element": "Morale : la technique seule ne suffit pas, il faut aussi l'art de se coordonner.",
+   "lot": "C"
+  },
+  {
+   "id": "C17",
+   "bloc": 12,
+   "lignes": "93",
+   "module": "P",
+   "citation": "C'est exactement ce dont on parlait avec Google : leur équipement n'est pas seulement les tests.",
+   "element": "L'IA relie le mythe à Google : leur équipement ne se limite pas aux tests.",
+   "lot": "C"
+  },
+  {
+   "id": "C18",
+   "bloc": 12,
+   "lignes": "93",
+   "module": "P",
+   "citation": "les propriétaires de code, les relectures et les contrats entre modules, que chacun doit respecter",
+   "element": "L'équipement inclut des règles de coexistence : propriétaires de code, relectures, contrats entre modules respectés par tous.",
+   "lot": "C"
+  },
+  {
+   "id": "C2",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "L",
+   "citation": "tous les créatures vivantes sur Terre se sont rassemblées et ont dû choisir un équipement de base",
+   "element": "L'utilisateur évoque un mythe grec où les créatures choisissent un équipement de base (griffes, dents, poils).",
+   "lot": "C"
+  },
+  {
+   "id": "C3",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "L",
+   "citation": "Et il a choisi le feu, parce que c'est ce qui restait.",
+   "element": "Dans la version de l'utilisateur, l'homme arrive en dernier et choisit le feu parce que c'est ce qui reste.",
+   "lot": "C"
+  },
+  {
+   "id": "C4",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "L",
+   "citation": "de ça découle, du coup, la civilisation",
+   "element": "Selon l'utilisateur, la civilisation découle de ce choix du feu.",
+   "lot": "C"
+  },
+  {
+   "id": "C5",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "l'équivalent feu du mythe, c'est le fait de pouvoir passer à l'action rapidement et d'échouer le plus souvent possible",
+   "element": "Pour l'utilisateur, l'équivalent du feu dans la création de projets, c'est agir vite et échouer souvent sans perdre motivation ni obstination.",
+   "lot": "C"
+  },
+  {
+   "id": "C6",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "par le fait de trouver ce que t'aimes",
+   "element": "L'utilisateur pense que cette capacité passe par le fait de trouver ce qu'on aime.",
+   "lot": "C"
+  },
+  {
+   "id": "C7",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "l'amour te garantit qu'elle peut remplacer la motivation par de la discipline et de la consistance",
+   "element": "L'utilisateur avance que l'amour de ce qu'on fait remplace la motivation par la discipline et la constance.",
+   "lot": "C"
+  },
+  {
+   "id": "C8",
+   "bloc": 12,
+   "lignes": "89",
+   "module": "L",
+   "citation": "Le mythe dont tu parles est réel, mais il ne se termine pas comme tu le racontes",
+   "element": "L'IA corrige : le mythe est réel mais sa fin n'est pas celle que raconte l'utilisateur, et la vraie fin renforce son propos.",
+   "lot": "C"
+  },
+  {
+   "id": "C9",
+   "bloc": 12,
+   "lignes": "91",
+   "module": "L",
+   "citation": "C'est Platon qui le raconte, dans le dialogue _Protagoras_.",
+   "element": "La source du mythe est le dialogue Protagoras de Platon.",
+   "lot": "C"
+  },
+  {
+   "id": "D77",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "le fait de pouvoir passer à l'action rapidement et d'échouer le plus souvent possible sans impacter sur ta motivation et ton obstination.",
+   "element": "Le « feu » de l'utilisateur : agir vite et échouer souvent sans perdre motivation ni obstination.",
+   "lot": "D"
+  },
+  {
+   "id": "D78",
+   "bloc": 12,
+   "lignes": "85",
+   "module": "P",
+   "citation": "l'amour te garantit qu'elle peut remplacer la motivation par de la discipline et de la consistance.",
+   "element": "Thèse de l'utilisateur, contredite au bloc 13 : l'amour remplace la motivation par la discipline.",
+   "lot": "D"
+  },
+  {
+   "id": "E27",
+   "bloc": 12,
+   "lignes": "93",
+   "module": "P",
+   "citation": "Il faut aussi l'art de se coordonner.",
+   "element": "La technique seule ne suffit pas : il faut des règles de coexistence entre les parties.",
+   "lot": "E"
+  },
+  {
+   "id": "D1",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "P",
+   "citation": "Sur l'amour qui garantirait la discipline, je ne suis pas d'accord.",
+   "element": "L'IA contredit l'idée de l'utilisateur selon laquelle l'amour de ce qu'on fait garantirait la discipline.",
+   "lot": "D"
+  },
+  {
+   "id": "D10",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "J",
+   "citation": "un module qui casse n'abîme pas ses voisins",
+   "element": "Parallèle avec le code : un module qui casse n'abîme pas ses voisins.",
+   "lot": "D"
+  },
+  {
+   "id": "D11",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "P",
+   "citation": "Et la discipline ne naît pas vraiment de l'amour.",
+   "element": "La discipline ne naît pas vraiment de l'amour.",
+   "lot": "D"
+  },
+  {
+   "id": "D12",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "S",
+   "citation": "Elle naît de systèmes qui rendent le prochain pas évident et léger.",
+   "element": "La discipline naît de systèmes qui rendent le prochain pas évident et léger.",
+   "lot": "D"
+  },
+  {
+   "id": "D13",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "P",
+   "citation": "L'amour aide à rester dans le jeu sur la durée, mais c'est la structure qui fait le travail au quotidien.",
+   "element": "L'amour aide à tenir sur la durée, mais c'est la structure qui fait le travail au quotidien.",
+   "lot": "D"
+  },
+  {
+   "id": "D14",
+   "bloc": 13,
+   "lignes": "99",
+   "module": "L",
+   "citation": "le plus juste est peut-être celui de Popper : conjectures et réfutations.",
+   "element": "Nom proposé pour le « feu » de l'utilisateur : conjectures et réfutations, d'après Popper.",
+   "lot": "D"
+  },
+  {
+   "id": "D15",
+   "bloc": 13,
+   "lignes": "99",
+   "module": "P",
+   "citation": "On avance en proposant des choses et en les laissant échouer contre le réel, le plus tôt possible.",
+   "element": "On avance en proposant et en laissant échouer contre le réel le plus tôt possible.",
+   "lot": "D"
+  },
+  {
+   "id": "D2",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "L",
+   "citation": "Le psychologue Robert Vallerand distingue deux formes de passion.",
+   "element": "Référence à Robert Vallerand, qui distingue deux formes de passion.",
+   "lot": "D"
+  },
+  {
+   "id": "D3",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "L",
+   "citation": "La passion harmonieuse laisse la personne libre face à son activité.",
+   "element": "La passion harmonieuse laisse la personne libre face à son activité.",
+   "lot": "D"
+  },
+  {
+   "id": "D4",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "L",
+   "citation": "La passion obsessive fusionne l'identité avec l'activité, et là chaque échec devient une blessure personnelle.",
+   "element": "La passion obsessive confond l'identité avec l'activité : chaque échec devient une blessure personnelle.",
+   "lot": "D"
+  },
+  {
+   "id": "D5",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "P",
+   "citation": "Aimer ce qu'on fait peut donc rendre l'échec plus coûteux, pas moins.",
+   "element": "Aimer ce qu'on fait peut rendre l'échec plus coûteux, et non moins coûteux.",
+   "lot": "D"
+  },
+  {
+   "id": "D6",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "L",
+   "citation": "Cal Newport défend aussi une thèse qui inverse ton ordre",
+   "element": "Référence à Cal Newport, dont la thèse inverse l'ordre proposé par l'utilisateur.",
+   "lot": "D"
+  },
+  {
+   "id": "D7",
+   "bloc": 13,
+   "lignes": "95",
+   "module": "L",
+   "citation": "la passion vient souvent après la maîtrise, pas avant.",
+   "element": "Selon Newport, la passion vient souvent après la maîtrise, pas avant.",
+   "lot": "D"
+  },
+  {
+   "id": "D8",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "J",
+   "citation": "Ce qui rend l'échec psychologiquement gratuit, c'est la même architecture que pour le code : des échecs petits et contenus.",
+   "element": "L'échec devient psychologiquement gratuit grâce à la même architecture que pour le code : des échecs petits et contenus.",
+   "lot": "D"
+  },
+  {
+   "id": "D9",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "S",
+   "citation": "Ton ticket du jour qui rate ne fait pas tomber l'horizon",
+   "element": "Un ticket du jour raté ne fait pas tomber l'horizon.",
+   "lot": "D"
+  },
+  {
+   "id": "E28",
+   "bloc": 13,
+   "lignes": "97",
+   "module": "J",
+   "citation": "Ton ticket du jour qui rate ne fait pas tomber l'horizon",
+   "element": "L'échec contenu du ticket du jour ne touche pas l'horizon, comme un module cassé n'abîme pas ses voisins.",
+   "lot": "E"
+  },
+  {
+   "id": "C19",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "M",
+   "citation": "Merci pour ces 2 dons ajoutés au mythe raconté par Platon.",
+   "element": "L'utilisateur reprend les deux dons ajoutés au mythe comme point de départ de sa question.",
+   "lot": "C"
+  },
+  {
+   "id": "C20",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "des instances Claude Code qui font office d'orchestrateur et qui dispatchent le travail à d'autres instances Claude Code au contexte neuf",
+   "element": "Configuration de l'utilisateur : seul avec des instances Claude Code orchestratrices qui répartissent le travail à des instances au contexte neuf.",
+   "lot": "C"
+  },
+  {
+   "id": "C21",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "qu'on peut supposer même dockeriser, c'est-à-dire éphémères, qui vont mourir",
+   "element": "Les agents peuvent être dockerisés, éphémères, et naissent sans historique ni contexte initial.",
+   "lot": "C"
+  },
+  {
+   "id": "C22",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "Il y a simplement un contrat désambiguisé avec un dossier d'entrée, en l'occurrence le contrat, et un dossier de sortie",
+   "element": "Chaque agent reçoit seulement un contrat désambiguïsé dans un dossier d'entrée et écrit dans un dossier de sortie.",
+   "lot": "C"
+  },
+  {
+   "id": "C23",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "pour l'agent qui est soit un producteur, soit un juge",
+   "element": "Chaque agent a l'un de deux rôles : producteur ou juge.",
+   "lot": "C"
+  },
+  {
+   "id": "C24",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "Le tout sous la forme de la règle informatique que l'on appelle solide.",
+   "element": "L'utilisateur rattache cette organisation aux principes SOLID.",
+   "lot": "C"
+  },
+  {
+   "id": "C25",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "qu'est-ce qu'une personne comme moi, dans mon contexte, pourrait mettre en place qui semble invariant",
+   "element": "Question de l'utilisateur : quels mécanismes invariants, communs aux GAFAM, mettre en place dans sa configuration ?",
+   "lot": "C"
+  },
+  {
+   "id": "C26",
+   "bloc": 14,
+   "lignes": "103",
+   "module": "P",
+   "citation": "je vais mentionner 2 nouveaux dons en informatique, avec les règles de propriété, etc.",
+   "element": "Au-delà de « shipper vite et rendre l'erreur peu coûteuse », l'utilisateur veut l'équivalent informatique des deux dons, comme les règles de propriété.",
+   "lot": "C"
+  },
+  {
+   "id": "C27",
+   "bloc": 15,
+   "lignes": "107",
+   "module": "P",
+   "citation": "tes agents éphémères avec un dossier d'entrée et un dossier de sortie, c'est exactement ce que Google appelle l'exécution _hermétique_",
+   "element": "Les agents éphémères avec dossier d'entrée et de sortie correspondent à ce que Google appelle l'exécution hermétique.",
+   "lot": "C"
+  },
+  {
+   "id": "C28",
+   "bloc": 15,
+   "lignes": "107",
+   "module": "P",
+   "citation": "Il te manque surtout les deux dons de Zeus, transposés en mécanismes.",
+   "element": "Il manque surtout les deux dons de Zeus transposés en mécanismes.",
+   "lot": "C"
+  },
+  {
+   "id": "C29",
+   "bloc": 15,
+   "lignes": "109",
+   "module": "P",
+   "citation": "Chaque agent sait ce qu'il a le droit de toucher, et une machine le vérifie.",
+   "element": "Le respect d'autrui devient la propriété : chaque agent sait ce qu'il peut toucher, et une machine le vérifie.",
+   "lot": "C"
+  },
+  {
+   "id": "C30",
+   "bloc": 15,
+   "lignes": "109",
+   "module": "P",
+   "citation": "la même règle pour tous, appliquée par un juge qui n'a pas participé au travail",
+   "element": "La justice devient le juge impartial : même règle pour tous, appliquée par un juge qui n'a pas participé au travail.",
+   "lot": "C"
+  },
+  {
+   "id": "C31",
+   "bloc": 15,
+   "lignes": "109",
+   "module": "P",
+   "citation": "voici ce qui est commun à toutes ces entreprises et qui s'applique à ton cas",
+   "element": "L'IA annonce une liste de pratiques communes à ces entreprises et applicables au cas de l'utilisateur.",
+   "lot": "C"
+  },
+  {
+   "id": "C32",
+   "bloc": 15,
+   "lignes": "111",
+   "module": "P",
+   "citation": "chaque contrat liste les dossiers que l'agent peut modifier et les modules qu'il peut utiliser",
+   "element": "Le contrat déclare son périmètre d'écriture : les dossiers modifiables et les modules utilisables.",
+   "lot": "C"
+  },
+  {
+   "id": "C33",
+   "bloc": 15,
+   "lignes": "111",
+   "module": "P",
+   "citation": "Un script vérifie la sortie, et tout fichier modifié hors de ce périmètre fait rejeter le travail sans discussion.",
+   "element": "Un script vérifie la sortie et rejette sans discussion tout travail qui modifie un fichier hors périmètre.",
+   "lot": "C"
+  },
+  {
+   "id": "C34",
+   "bloc": 15,
+   "lignes": "111",
+   "module": "P",
+   "citation": "C'est l'équivalent des fichiers OWNERS et des règles de visibilité de Bazel.",
+   "element": "Ce périmètre est l'équivalent des fichiers OWNERS et des règles de visibilité de Bazel.",
+   "lot": "C"
+  },
+  {
+   "id": "C35",
+   "bloc": 15,
+   "lignes": "111",
+   "module": "P",
+   "citation": "Pour être vraiment hermétique, le contrat doit aussi être la seule entrée de l'agent",
+   "element": "Pour être vraiment hermétique, le contrat doit être la seule entrée de l'agent.",
+   "lot": "C"
+  },
+  {
+   "id": "C36",
+   "bloc": 15,
+   "lignes": "111",
+   "module": "P",
+   "citation": "pas de lecture implicite de l'état de main ou d'un CLAUDE.md qui a pu changer entre-temps",
+   "element": "Pas de lecture implicite de l'état de main ou d'un CLAUDE.md qui a pu changer entre-temps.",
+   "lot": "C"
+  },
+  {
+   "id": "C37",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "Le juge écrit ses critères avant que le producteur ne travaille.",
+   "element": "Le juge écrit ses critères avant que le producteur commence.",
+   "lot": "C"
+  },
+  {
+   "id": "C38",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "Les tests d'acceptation sont tirés du contrat avant que le producteur commence",
+   "element": "Les tests d'acceptation sont tirés du contrat avant le travail du producteur.",
+   "lot": "C"
+  },
+  {
+   "id": "C39",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "et il n'y a pas accès en écriture",
+   "element": "Le producteur n'a pas accès en écriture aux tests d'acceptation.",
+   "lot": "C"
+  },
+  {
+   "id": "C40",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "Le juge reçoit le contrat et le résultat, jamais le raisonnement du producteur",
+   "element": "Le juge est aveugle : il reçoit le contrat et le résultat, jamais le raisonnement du producteur, pour ne pas en être contaminé.",
+   "lot": "C"
+  },
+  {
+   "id": "C41",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "un juge qui est lui-même un modèle de langage reste faillible",
+   "element": "Contradiction de l'IA : un juge qui est un modèle de langage reste faillible.",
+   "lot": "C"
+  },
+  {
+   "id": "C42",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "L'ordre que suit l'industrie, c'est d'abord les contrôles automatiques et fiables (compilation, tests, périmètre d'écriture)",
+   "element": "L'industrie passe d'abord les contrôles automatiques fiables : compilation, tests, périmètre d'écriture.",
+   "lot": "C"
+  },
+  {
+   "id": "C43",
+   "bloc": 16,
+   "lignes": "113",
+   "module": "P",
+   "citation": "et seulement ensuite une relecture, humaine ou par IA",
+   "element": "La relecture, humaine ou par IA, ne vient qu'ensuite.",
+   "lot": "C"
+  },
+  {
+   "id": "B102",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Un contrat produit une seule petite pull request.",
+   "element": "Un contrat = une seule petite pull request.",
+   "lot": "B"
+  },
+  {
+   "id": "B103",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Les pull requests entrent dans main une à la fois",
+   "element": "Les PR entrent dans main une à la fois.",
+   "lot": "B"
+  },
+  {
+   "id": "B104",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "chacune se rebase sur le dernier main et relance les tests avant d'entrer",
+   "element": "Chaque PR se rebase sur le dernier main et relance les tests.",
+   "lot": "B"
+  },
+  {
+   "id": "B105",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "J",
+   "citation": "Tout changement de jointure reste un contrat à part, traité en premier.",
+   "element": "Un changement de jointure est un contrat séparé traité en premier.",
+   "lot": "B"
+  },
+  {
+   "id": "B106",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Ce qui n'est pas fini peut entrer quand même, mais éteint par un feature flag.",
+   "element": "L'inachevé entre éteint derrière un feature flag.",
+   "lot": "B"
+  },
+  {
+   "id": "B107",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "Chaque erreur répétée devient un contrôle, pas une règle.",
+   "element": "Une erreur répétée devient un contrôle, pas une règle.",
+   "lot": "B"
+  },
+  {
+   "id": "B108",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "C'est le point où ton système actuel décroche le plus.",
+   "element": "C'est le point faible principal du système actuel de l'utilisateur.",
+   "lot": "B"
+  },
+  {
+   "id": "B109",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "Tu rédiges des heuristiques à partir de tes Findings, et tu reconnais toi-même les appliquer rarement.",
+   "element": "Les heuristiques tirées des Findings sont rarement appliquées.",
+   "lot": "B"
+  },
+  {
+   "id": "B110",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "Les post-mortems sans recherche de coupable de Google aboutissent à des actions concrètes",
+   "element": "Référence : post-mortems sans coupable de Google, débouchant sur des actions concrètes.",
+   "lot": "B"
+  },
+  {
+   "id": "B111",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "un test, une vérification automatique, une barrière qui rend l'erreur impossible à refaire",
+   "element": "Actions concrètes : test, vérification automatique, barrière rendant l'erreur impossible.",
+   "lot": "B"
+  },
+  {
+   "id": "B112",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "Une heuristique qu'il faut se rappeler coûte de la discipline.",
+   "element": "Une heuristique à mémoriser coûte de la discipline.",
+   "lot": "B"
+  },
+  {
+   "id": "B113",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "Un contrôle automatique n'en coûte aucune.",
+   "element": "Un contrôle automatique ne coûte aucune discipline.",
+   "lot": "B"
+  },
+  {
+   "id": "B114",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "dès qu'un problème apparaît deux fois, transforme-le en vérification dans ton pipeline",
+   "element": "Règle des deux occurrences : transformer le problème en vérification dans le pipeline.",
+   "lot": "B"
+  },
+  {
+   "id": "B115",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "P",
+   "citation": "ou en champ obligatoire de ton modèle de contrat, plutôt qu'en phrase à mémoriser",
+   "element": "Alternative : champ obligatoire du modèle de contrat plutôt que phrase à mémoriser.",
+   "lot": "B"
+  },
+  {
+   "id": "D16",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Un contrat produit une seule petite pull request.",
+   "element": "Un contrat produit une seule petite pull request.",
+   "lot": "D"
+  },
+  {
+   "id": "D17",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Les pull requests entrent dans main une à la fois",
+   "element": "Les pull requests entrent dans main une à la fois.",
+   "lot": "D"
+  },
+  {
+   "id": "D18",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "chacune se rebase sur le dernier main et relance les tests avant d'entrer.",
+   "element": "Chaque PR se rebase sur le dernier main et relance les tests avant d'entrer.",
+   "lot": "D"
+  },
+  {
+   "id": "D20",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Ce qui n'est pas fini peut entrer quand même, mais éteint par un feature flag.",
+   "element": "Le travail inachevé peut entrer dans main, éteint par un feature flag.",
+   "lot": "D"
+  },
+  {
+   "id": "D21",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "Chaque erreur répétée devient un contrôle, pas une règle.",
+   "element": "Principe : chaque erreur répétée devient un contrôle, pas une règle.",
+   "lot": "D"
+  },
+  {
+   "id": "D22",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "C'est le point où ton système actuel décroche le plus.",
+   "element": "L'IA juge que c'est là que le système actuel de l'utilisateur décroche le plus.",
+   "lot": "D"
+  },
+  {
+   "id": "D23",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "Tu rédiges des heuristiques à partir de tes Findings, et tu reconnais toi-même les appliquer rarement.",
+   "element": "Constat : l'utilisateur rédige des heuristiques à partir de ses Findings mais les applique rarement.",
+   "lot": "D"
+  },
+  {
+   "id": "D24",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "L",
+   "citation": "Les post-mortems sans recherche de coupable de Google aboutissent à des actions concrètes",
+   "element": "Référence aux post-mortems sans recherche de coupable de Google, qui aboutissent à des actions concrètes.",
+   "lot": "D"
+  },
+  {
+   "id": "D25",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "un test, une vérification automatique, une barrière qui rend l'erreur impossible à refaire.",
+   "element": "Exemples d'actions : un test, une vérification automatique, une barrière qui empêche de refaire l'erreur.",
+   "lot": "D"
+  },
+  {
+   "id": "D26",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "Une heuristique qu'il faut se rappeler coûte de la discipline.",
+   "element": "Une heuristique qu'il faut se rappeler coûte de la discipline.",
+   "lot": "D"
+  },
+  {
+   "id": "D28",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "dès qu'un problème apparaît deux fois, transforme-le en vérification dans ton pipeline",
+   "element": "Seuil chiffré : dès qu'un problème apparaît deux fois, il devient une vérification dans le pipeline.",
+   "lot": "D"
+  },
+  {
+   "id": "D29",
+   "bloc": 17,
+   "lignes": "117",
+   "module": "S",
+   "citation": "ou en champ obligatoire de ton modèle de contrat, plutôt qu'en phrase à mémoriser.",
+   "element": "Autre option : en faire un champ obligatoire du modèle de contrat plutôt qu'une phrase à mémoriser.",
+   "lot": "D"
+  },
+  {
+   "id": "E29",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "J",
+   "citation": "Tout changement de jointure reste un contrat à part, traité en premier.",
+   "element": "Tout changement de jointure est un contrat séparé traité en premier.",
+   "lot": "E"
+  },
+  {
+   "id": "E30",
+   "bloc": 17,
+   "lignes": "115",
+   "module": "P",
+   "citation": "Ce qui n'est pas fini peut entrer quand même, mais éteint par un feature flag.",
+   "element": "Le travail inachevé entre dans main éteint par un flag.",
+   "lot": "E"
+  },
+  {
+   "id": "D30",
+   "bloc": 18,
+   "lignes": "119",
+   "module": "S",
+   "citation": "Séparer la fusion de la décision",
+   "element": "Proposition : séparer la fusion du code et la décision.",
+   "lot": "D"
+  },
+  {
+   "id": "D31",
+   "bloc": 18,
+   "lignes": "119",
+   "module": "S",
+   "citation": "ton fan in mélange trois métiers : la fusion du code, le tri du backlog et la rédaction du prochain contrat.",
+   "element": "Le fan in de l'utilisateur mélange trois métiers : fusion du code, tri du backlog et rédaction du prochain contrat.",
+   "lot": "D"
+  },
+  {
+   "id": "D32",
+   "bloc": 18,
+   "lignes": "119",
+   "module": "S",
+   "citation": "Dans une grande entreprise, la fusion est mécanique et automatisée, et la décision est humaine.",
+   "element": "Dans une grande entreprise, la fusion est mécanique et automatisée, la décision est humaine.",
+   "lot": "D"
+  },
+  {
+   "id": "D33",
+   "bloc": 18,
+   "lignes": "119",
+   "module": "S",
+   "citation": "Si le merge devient une file automatique, ton fan in ne garde que ce qui demande vraiment ton jugement.",
+   "element": "Avec une file de merge automatique, le fan in ne garde que ce qui demande le jugement de l'utilisateur.",
+   "lot": "D"
+  },
+  {
+   "id": "C44",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "SOLID est le mauvais outil pour décrire ça.",
+   "element": "Contradiction de l'IA : SOLID est le mauvais outil pour décrire ce système d'agents.",
+   "lot": "C"
+  },
+  {
+   "id": "C45",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "Ce sont des principes faits pour concevoir des classes à l'intérieur d'un programme.",
+   "element": "SOLID sert à concevoir des classes à l'intérieur d'un programme.",
+   "lot": "C"
+  },
+  {
+   "id": "C47",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "Ton dossier d'entrée définit ce qui doit être vrai avant le travail, les préconditions.",
+   "element": "Le dossier d'entrée définit les préconditions, ce qui doit être vrai avant le travail.",
+   "lot": "C"
+  },
+  {
+   "id": "C48",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "Ton juge vérifie ce qui doit être vrai après, les postconditions.",
+   "element": "Le juge vérifie les postconditions, ce qui doit être vrai après.",
+   "lot": "C"
+  },
+  {
+   "id": "C49",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "les invariants sont ce qui doit rester vrai quoi qu'il arrive, comme le périmètre d'écriture",
+   "element": "Les invariants doivent rester vrais quoi qu'il arrive, par exemple le périmètre d'écriture.",
+   "lot": "C"
+  },
+  {
+   "id": "C50",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "Ce vocabulaire collera bien mieux à ce que tu construis.",
+   "element": "Ce vocabulaire convient mieux que SOLID à ce que l'utilisateur construit.",
+   "lot": "C"
+  },
+  {
+   "id": "C51",
+   "bloc": 20,
+   "lignes": "125",
+   "module": "M",
+   "citation": "Est-ce que tu peux reformuler ce que tu as dit précédemment d'une autre manière",
+   "element": "L'utilisateur demande une reformulation sous un autre angle pour mieux retenir.",
+   "lot": "C"
+  },
+  {
+   "id": "C52",
+   "bloc": 20,
+   "lignes": "129",
+   "module": "M",
+   "citation": "Je reprends tout avec une seule image : un chantier de maçonnerie.",
+   "element": "L'IA reprend tout avec une seule image : un chantier de maçonnerie.",
+   "lot": "C"
+  },
+  {
+   "id": "C53",
+   "bloc": 20,
+   "lignes": "131",
+   "module": "P",
+   "citation": "Ils n'ont jamais vu la maison, n'ont aucun souvenir de la veille et repartent le soir pour toujours.",
+   "element": "Les agents éphémères sont des ouvriers intérimaires sans souvenir, qui repartent le soir pour toujours.",
+   "lot": "C"
+  },
+  {
+   "id": "C54",
+   "bloc": 20,
+   "lignes": "131",
+   "module": "P",
+   "citation": "Ton orchestrateur est le chef de chantier.",
+   "element": "L'orchestrateur est le chef de chantier.",
+   "lot": "C"
+  },
+  {
+   "id": "C55",
+   "bloc": 20,
+   "lignes": "131",
+   "module": "P",
+   "citation": "La seule chose que reçoit chaque ouvrier, c'est un bon de travail : ton contrat.",
+   "element": "Le contrat est le bon de travail, la seule chose que reçoit l'ouvrier.",
+   "lot": "C"
+  },
+  {
+   "id": "C56",
+   "bloc": 20,
+   "lignes": "133",
+   "module": "P",
+   "citation": "Sur un bon chantier, la zone de chaque ouvrier est délimitée par de la rubalise.",
+   "element": "Premier principe : chacun dans sa zone balisée ; l'électricien ne touche pas à la plomberie.",
+   "lot": "C"
+  },
+  {
+   "id": "C57",
+   "bloc": 20,
+   "lignes": "133",
+   "module": "P",
+   "citation": "si quelqu'un a percé un mur hors de sa zone, son travail est refusé, quelle que soit sa qualité",
+   "element": "Un travail hors zone est refusé quelle que soit sa qualité.",
+   "lot": "C"
+  },
+  {
+   "id": "C58",
+   "bloc": 20,
+   "lignes": "133",
+   "module": "P",
+   "citation": "Le bon de travail précise donc où l'ouvrier a le droit de poser les mains",
+   "element": "Le bon de travail dit où l'ouvrier peut agir, pas seulement ce qu'il doit faire.",
+   "lot": "C"
+  },
+  {
+   "id": "C59",
+   "bloc": 20,
+   "lignes": "133",
+   "module": "P",
+   "citation": "S'il commence à deviner à partir de ce qu'il voit traîner sur le chantier, il construira quelque chose de faux.",
+   "element": "L'ouvrier ne travaille qu'avec son bon : deviner à partir de ce qui traîne mène à une construction fausse.",
+   "lot": "C"
+  },
+  {
+   "id": "C60",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "Le bureau de contrôle ne découvre pas ses critères en regardant le mur fini.",
+   "element": "Deuxième principe : l'inspecteur fixe ses normes avant la première pierre.",
+   "lot": "C"
+  },
+  {
+   "id": "C61",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "Les normes existent avant, et le maçon ne peut pas les réécrire.",
+   "element": "Le maçon ne peut pas réécrire les normes.",
+   "lot": "C"
+  },
+  {
+   "id": "C62",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "L'inspecteur juge le mur, pas les explications du maçon.",
+   "element": "L'inspecteur juge le résultat, pas les explications du producteur.",
+   "lot": "C"
+  },
+  {
+   "id": "C63",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "il commence toujours par ses instruments, le niveau à bulle et le fil à plomb, avant de donner son avis d'expert",
+   "element": "L'inspecteur commence par ses instruments (niveau, fil à plomb) avant de donner son avis d'expert.",
+   "lot": "C"
+  },
+  {
+   "id": "C64",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "Les instruments, ce sont tes tests automatiques.",
+   "element": "Les instruments sont les tests automatiques.",
+   "lot": "C"
+  },
+  {
+   "id": "C65",
+   "bloc": 20,
+   "lignes": "135",
+   "module": "P",
+   "citation": "L'avis d'expert, c'est la relecture par une IA ou par toi, qui vient en dernier",
+   "element": "L'avis d'expert est la relecture par une IA ou par l'utilisateur, en dernier car le plus faillible.",
+   "lot": "C"
+  },
+  {
+   "id": "C66",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "on commence par monter les angles, puis on tend un cordeau entre eux et on remplit les murs rang par rang",
+   "element": "Troisième principe : on monte les angles d'abord, puis on remplit rang par rang.",
+   "lot": "C"
+  },
+  {
+   "id": "C67",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "On n'élève jamais trois murs séparément en espérant qu'ils se raccordent à la fin.",
+   "element": "On ne construit jamais trois murs séparément en espérant qu'ils se raccordent à la fin.",
+   "lot": "C"
+  },
+  {
+   "id": "C68",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "Les angles, ce sont tes jointures : elles se traitent en premier, seules.",
+   "element": "Les angles sont les jointures, traitées en premier et seules.",
+   "lot": "C"
+  },
+  {
+   "id": "C69",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "on pose un rang à la fois et on vérifie l'aplomb avant le suivant",
+   "element": "Un rang à la fois avec vérification de l'aplomb correspond à une petite pull request intégrée à la fois.",
+   "lot": "C"
+  },
+  {
+   "id": "C70",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "Une pièce finie mais pas encore prête peut exister avec sa porte condamnée",
+   "element": "Une pièce derrière une porte condamnée est l'image du feature flag.",
+   "lot": "C"
+  },
+  {
+   "id": "C71",
+   "bloc": 20,
+   "lignes": "139",
+   "module": "P",
+   "citation": "le panneau, ce sont tes heuristiques que tu écris puis oublies",
+   "element": "Quatrième principe : on répare la marche au lieu d'afficher un panneau ; le panneau, ce sont les heuristiques écrites puis oubliées.",
+   "lot": "C"
+  },
+  {
+   "id": "C72",
+   "bloc": 20,
+   "lignes": "139",
+   "module": "P",
+   "citation": "On répare la marche ou on pose une rambarde.",
+   "element": "La bonne réponse à une erreur répétée est un dispositif physique, pas un avertissement.",
+   "lot": "C"
+  },
+  {
+   "id": "C73",
+   "bloc": 20,
+   "lignes": "139",
+   "module": "L",
+   "citation": "Toyota a un nom pour ça : le _poka-yoke_, le détrompeur.",
+   "element": "Référence : le poka-yoke (détrompeur) de Toyota.",
+   "lot": "C"
+  },
+  {
+   "id": "C74",
+   "bloc": 20,
+   "lignes": "139",
+   "module": "P",
+   "citation": "C'est un dispositif qui rend l'erreur physiquement impossible, comme une prise qui ne rentre que dans un sens.",
+   "element": "Le détrompeur rend l'erreur physiquement impossible, comme une prise à sens unique.",
+   "lot": "C"
+  },
+  {
+   "id": "C75",
+   "bloc": 20,
+   "lignes": "141",
+   "module": "J",
+   "citation": "tu prépares le mortier, tu choisis les plans du lendemain et tu fais le tri des tâches en même temps",
+   "element": "Cinquième principe : au fan in, l'utilisateur mélange fusion du code, plans du lendemain et tri des tâches.",
+   "lot": "C"
+  },
+  {
+   "id": "C76",
+   "bloc": 20,
+   "lignes": "141",
+   "module": "P",
+   "citation": "on le confie à la bétonnière, donc à une file de fusion automatique",
+   "element": "La fusion est un geste mécanique à confier à une file de fusion automatique.",
+   "lot": "C"
+  },
+  {
+   "id": "C77",
+   "bloc": 20,
+   "lignes": "141",
+   "module": "J",
+   "citation": "Ton attention doit aller aux plans, à ce qui demande vraiment ton jugement.",
+   "element": "L'attention de l'utilisateur doit aller aux plans, à ce qui demande son jugement.",
+   "lot": "C"
+  },
+  {
+   "id": "C78",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "SOLID est l'art de tailler une pierre, pas le contrat entre corps de métier.",
+   "element": "SOLID, c'est l'art de tailler une pierre, pas le contrat entre corps de métier.",
+   "lot": "C"
+  },
+  {
+   "id": "C79",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "Pour faire travailler des corps de métier entre eux, on utilise un cahier des charges.",
+   "element": "Entre corps de métier, on utilise un cahier des charges qui dit trois choses.",
+   "lot": "C"
+  },
+  {
+   "id": "C80",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "ce qui doit être vrai à l'arrivée de l'ouvrier, par exemple une dalle sèche et de niveau",
+   "element": "Précondition illustrée : une dalle sèche et de niveau à l'arrivée de l'ouvrier.",
+   "lot": "C"
+  },
+  {
+   "id": "C81",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "Ce qui doit être vrai à son départ, par exemple un mur d'aplomb.",
+   "element": "Postcondition illustrée : un mur d'aplomb au départ de l'ouvrier.",
+   "lot": "C"
+  },
+  {
+   "id": "C82",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "ce qui doit rester vrai quoi qu'il arrive, par exemple : on ne touche pas aux poutres porteuses",
+   "element": "Invariant illustré : on ne touche pas aux poutres porteuses.",
+   "lot": "C"
+  },
+  {
+   "id": "C83",
+   "bloc": 20,
+   "lignes": "143",
+   "module": "P",
+   "citation": "C'est la conception par contrat de Bertrand Meyer : les préconditions, les postconditions et les invariants.",
+   "element": "Ce cahier des charges est la conception par contrat de Meyer : préconditions, postconditions, invariants.",
+   "lot": "C"
+  },
+  {
+   "id": "D79",
+   "bloc": 20,
+   "lignes": "139",
+   "module": "S",
+   "citation": "Toyota a un nom pour ça : le _poka-yoke_, le détrompeur.",
+   "element": "Référence au poka-yoke de Toyota : un dispositif qui rend l'erreur impossible.",
+   "lot": "D"
+  },
+  {
+   "id": "D80",
+   "bloc": 20,
+   "lignes": "141",
+   "module": "S",
+   "citation": "tu prépares le mortier, tu choisis les plans du lendemain et tu fais le tri des tâches en même temps.",
+   "element": "Image du chantier : au fan in, l'utilisateur fait en même temps la fusion, les plans du lendemain et le tri des tâches.",
+   "lot": "D"
+  },
+  {
+   "id": "D81",
+   "bloc": 20,
+   "lignes": "141",
+   "module": "S",
+   "citation": "Ton attention doit aller aux plans, à ce qui demande vraiment ton jugement.",
+   "element": "Le temps d'attention humain doit aller aux plans, à ce qui demande du jugement.",
+   "lot": "D"
+  },
+  {
+   "id": "E33",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "P",
+   "citation": "Une pièce finie mais pas encore prête peut exister avec sa porte condamnée",
+   "element": "Première image du feature flag : la pièce à la porte condamnée.",
+   "lot": "E"
+  },
+  {
+   "id": "C84",
+   "bloc": 21,
+   "lignes": "147",
+   "module": "P",
+   "citation": "J'ai retenu les termes suivants. Le bureau des contrats.",
+   "element": "L'utilisateur dit avoir retenu le « bureau des contrats » et la conception par contrat de Meyer.",
+   "lot": "C"
+  },
+  {
+   "id": "C85",
+   "bloc": 21,
+   "lignes": "147",
+   "module": "M",
+   "citation": "le concept de feature flag que j'ai trouvé que tu n'as pas vraiment expliqué",
+   "element": "L'utilisateur reproche à l'IA d'avoir noyé le feature flag dans le troisième principe.",
+   "lot": "C"
+  },
+  {
+   "id": "C86",
+   "bloc": 21,
+   "lignes": "151",
+   "module": "P",
+   "citation": "j'avais dit « bureau de contrôle », pas « bureau des contrats »",
+   "element": "L'IA corrige : elle avait dit « bureau de contrôle », pas « bureau des contrats ».",
+   "lot": "C"
+  },
+  {
+   "id": "C87",
+   "bloc": 21,
+   "lignes": "151",
+   "module": "P",
+   "citation": "Le bureau de contrôle, c'est le juge, celui qui inspecte.",
+   "element": "Le bureau de contrôle est le juge, celui qui inspecte.",
+   "lot": "C"
+  },
+  {
+   "id": "C88",
+   "bloc": 21,
+   "lignes": "151",
+   "module": "P",
+   "citation": "Le contrat, c'est le bon de travail que reçoit l'ouvrier.",
+   "element": "Le contrat est le bon de travail reçu par l'ouvrier.",
+   "lot": "C"
+  },
+  {
+   "id": "C89",
+   "bloc": 21,
+   "lignes": "151",
+   "module": "P",
+   "citation": "Si tu fusionnes les deux noms, tu fusionnes aussi les deux rôles",
+   "element": "Fusionner les deux noms revient à fusionner les deux rôles.",
+   "lot": "C"
+  },
+  {
+   "id": "C90",
+   "bloc": 21,
+   "lignes": "151",
+   "module": "P",
+   "citation": "celui qui écrit la commande n'est pas celui qui vérifie le travail",
+   "element": "Tout l'intérêt est de séparer celui qui écrit la commande de celui qui vérifie le travail.",
+   "lot": "C"
+  },
+  {
+   "id": "B116",
+   "bloc": 22,
+   "lignes": "153",
+   "module": "M",
+   "citation": "Tu as raison, j'ai noyé le feature flag.",
+   "element": "L'IA reconnaît avoir noyé le feature flag et l'explique seul.",
+   "lot": "B"
+  },
+  {
+   "id": "B117",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "Un feature flag est un interrupteur placé dans le code autour d'une nouvelle fonctionnalité.",
+   "element": "Définition : interrupteur dans le code autour d'une nouvelle fonctionnalité.",
+   "lot": "B"
+  },
+  {
+   "id": "B118",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "Le code est écrit, intégré dans main et même envoyé en production, mais il reste éteint.",
+   "element": "Le code est intégré et en production mais éteint.",
+   "lot": "B"
+  },
+  {
+   "id": "B119",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "L'interrupteur se règle dans un fichier de configuration, sans toucher au code.",
+   "element": "L'interrupteur se règle par configuration, sans modifier le code.",
+   "lot": "B"
+  },
+  {
+   "id": "B120",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "On allume quand on est prêt, et on éteint immédiatement si ça casse.",
+   "element": "On allume quand prêt, on éteint immédiatement en cas de casse.",
+   "lot": "B"
+  },
+  {
+   "id": "B121",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "ça sépare deux gestes qu'on croit être un seul",
+   "element": "Le flag sépare deux gestes confondus.",
+   "lot": "B"
+  },
+  {
+   "id": "B122",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "c'est mettre le code en production.",
+   "element": "Déployer = mettre le code en production.",
+   "lot": "B"
+  },
+  {
+   "id": "B123",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "c'est le rendre actif",
+   "element": "Publier = rendre le code actif.",
+   "lot": "B"
+  },
+  {
+   "id": "B124",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "Sans flag, les deux arrivent en même temps, donc tu ne peux intégrer un travail que lorsqu'il est fini.",
+   "element": "Sans flag, déployer et publier coïncident : on n'intègre que du travail fini.",
+   "lot": "B"
+  },
+  {
+   "id": "B125",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "C'est ce qui pousse à garder des branches ouvertes pendant des semaines",
+   "element": "D'où les branches longues et les fusions douloureuses.",
+   "lot": "B"
+  },
+  {
+   "id": "B126",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "Avec un flag, tu intègres chaque jour un morceau inachevé, éteint, et main reste toujours sain.",
+   "element": "Avec flag, intégration quotidienne de l'inachevé, main reste sain.",
+   "lot": "B"
+  },
+  {
+   "id": "B127",
+   "bloc": 22,
+   "lignes": "159",
+   "module": "P",
+   "citation": "Sur le chantier, c'est la pièce construite derrière une porte condamnée.",
+   "element": "Image du chantier : pièce construite derrière une porte condamnée, raccordée mais fermée.",
+   "lot": "B"
+  },
+  {
+   "id": "B128",
+   "bloc": 22,
+   "lignes": "159",
+   "module": "P",
+   "citation": "Si le plafond craque, on la referme en une seconde, sans démolir le mur.",
+   "element": "En cas de problème on referme la porte sans démolir.",
+   "lot": "B"
+  },
+  {
+   "id": "B129",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "P",
+   "citation": "Le plus courant sert à intégrer du travail pas fini.",
+   "element": "Usage 1 : intégrer du travail inachevé.",
+   "lot": "B"
+  },
+  {
+   "id": "B130",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "P",
+   "citation": "Un autre sert à tester une fonctionnalité sur une partie des utilisateurs seulement.",
+   "element": "Usage 2 : tester sur une partie des utilisateurs.",
+   "lot": "B"
+  },
+  {
+   "id": "B131",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "P",
+   "citation": "Un troisième est l'arrêt d'urgence",
+   "element": "Usage 3 : arrêt d'urgence d'une fonctionnalité en production.",
+   "lot": "B"
+  },
+  {
+   "id": "B132",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "L",
+   "citation": "Martin Fowler a publié sur son site un article de référence sur ce sujet",
+   "element": "Référence : Feature Toggles, de Pete Hodgson, sur le site de Martin Fowler.",
+   "lot": "B"
+  },
+  {
+   "id": "B133",
+   "bloc": 22,
+   "lignes": "163",
+   "module": "P",
+   "citation": "Chez toi, c'est ce qui rend le travail sur le tronc possible.",
+   "element": "Pour l'utilisateur, le flag rend possible le travail sur le tronc.",
+   "lot": "B"
+  },
+  {
+   "id": "B134",
+   "bloc": 22,
+   "lignes": "163",
+   "module": "J",
+   "citation": "Un agent peut livrer le soir une partie de la brique pilotage Scrum, encore incomplète",
+   "element": "Exemple : livrer une partie incomplète de la brique pilotage, fusionnée et éteinte, sans gêner les autres briques.",
+   "lot": "B"
+  },
+  {
+   "id": "B135",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "Le revers est réel : un flag oublié devient une dette, et parfois une bombe.",
+   "element": "Revers : un flag oublié devient une dette, voire une bombe.",
+   "lot": "B"
+  },
+  {
+   "id": "B136",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "En 2012, la société de trading Knight Capital a réutilisé un vieux flag pour une nouvelle fonctionnalité.",
+   "element": "Exemple Knight Capital (2012) : réutilisation d'un vieux flag.",
+   "lot": "B"
+  },
+  {
+   "id": "B137",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "Un serveur, resté sur l'ancien code, a réactivé une logique morte depuis des années.",
+   "element": "Un serveur resté sur l'ancien code a réactivé une logique morte.",
+   "lot": "B"
+  },
+  {
+   "id": "B138",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "Elle a perdu environ 440 millions de dollars en 45 minutes.",
+   "element": "Chiffre : environ 440 millions de dollars perdus en 45 minutes.",
+   "lot": "B"
+  },
+  {
+   "id": "B139",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "chaque flag a un propriétaire et une date de retrait",
+   "element": "Règle invariante : chaque flag a un propriétaire et une date de retrait.",
+   "lot": "B"
+  },
+  {
+   "id": "B140",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "on supprime le flag et l'ancien code dès que la fonctionnalité est entièrement allumée",
+   "element": "Supprimer flag et ancien code une fois la fonctionnalité entièrement allumée.",
+   "lot": "B"
+  },
+  {
+   "id": "B141",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "Tu peux en faire un invariant de ton contrat : tout flag créé déclare sa date de suppression.",
+   "element": "Proposition : invariant de contrat, tout flag créé déclare sa date de suppression.",
+   "lot": "B"
+  },
+  {
+   "id": "D82",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "S",
+   "citation": "C'est ce qui pousse à garder des branches ouvertes pendant des semaines",
+   "element": "Sans flag, les branches restent ouvertes des semaines.",
+   "lot": "D"
+  },
+  {
+   "id": "D83",
+   "bloc": 22,
+   "lignes": "163",
+   "module": "S",
+   "citation": "Un agent peut livrer le soir une partie de la brique pilotage Scrum, encore incomplète, fusionnée et éteinte",
+   "element": "Exemple : livrer le soir une partie incomplète de la brique pilotage Scrum, fusionnée et éteinte.",
+   "lot": "D"
+  },
+  {
+   "id": "D84",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "L",
+   "citation": "Elle a perdu environ 440 millions de dollars en 45 minutes.",
+   "element": "Chiffres Knight Capital (2012) : environ 440 millions de dollars perdus en 45 minutes à cause d'un flag réutilisé.",
+   "lot": "D"
+  },
+  {
+   "id": "D85",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "S",
+   "citation": "chaque flag a un propriétaire et une date de retrait",
+   "element": "Chaque flag a un propriétaire et une date de retrait.",
+   "lot": "D"
+  },
+  {
+   "id": "E35",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "Un feature flag est un interrupteur placé dans le code autour d'une nouvelle fonctionnalité.",
+   "element": "Définition : un interrupteur dans le code autour d'une fonctionnalité nouvelle.",
+   "lot": "E"
+  },
+  {
+   "id": "E36",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "L'interrupteur se règle dans un fichier de configuration, sans toucher au code.",
+   "element": "Le flag se règle par configuration, sans modifier le code.",
+   "lot": "E"
+  },
+  {
+   "id": "E37",
+   "bloc": 22,
+   "lignes": "155",
+   "module": "P",
+   "citation": "On allume quand on est prêt, et on éteint immédiatement si ça casse.",
+   "element": "On allume quand c'est prêt, on éteint immédiatement en cas de casse.",
+   "lot": "E"
+  },
+  {
+   "id": "E38",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "J",
+   "citation": "ça sépare deux gestes qu'on croit être un seul",
+   "element": "Le flag sépare déployer (mettre en production) et publier (rendre actif).",
+   "lot": "E"
+  },
+  {
+   "id": "E39",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "P",
+   "citation": "Sans flag, les deux arrivent en même temps, donc tu ne peux intégrer un travail que lorsqu'il est fini.",
+   "element": "Sans flag, on n'intègre que du fini, d'où des branches longues et des fusions douloureuses.",
+   "lot": "E"
+  },
+  {
+   "id": "E40",
+   "bloc": 22,
+   "lignes": "157",
+   "module": "J",
+   "citation": "Avec un flag, tu intègres chaque jour un morceau inachevé, éteint, et main reste toujours sain.",
+   "element": "Avec un flag, chaque jour un morceau inachevé est intégré, main reste sain.",
+   "lot": "E"
+  },
+  {
+   "id": "E41",
+   "bloc": 22,
+   "lignes": "159",
+   "module": "P",
+   "citation": "Sur le chantier, c'est la pièce construite derrière une porte condamnée.",
+   "element": "Image du chantier : pièce montée, raccordée et portant sa charge, mais fermée.",
+   "lot": "E"
+  },
+  {
+   "id": "E42",
+   "bloc": 22,
+   "lignes": "159",
+   "module": "P",
+   "citation": "Si le plafond craque, on la referme en une seconde, sans démolir le mur.",
+   "element": "Retour arrière instantané sans démolir.",
+   "lot": "E"
+  },
+  {
+   "id": "E43",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "P",
+   "citation": "Le plus courant sert à intégrer du travail pas fini.",
+   "element": "Premier usage : intégrer du travail non fini.",
+   "lot": "E"
+  },
+  {
+   "id": "E44",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "S",
+   "citation": "Un autre sert à tester une fonctionnalité sur une partie des utilisateurs seulement.",
+   "element": "Deuxième usage : tester sur une partie des utilisateurs.",
+   "lot": "E"
+  },
+  {
+   "id": "E45",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "P",
+   "citation": "Un troisième est l'arrêt d'urgence, pour couper une fonctionnalité qui pose problème en production.",
+   "element": "Troisième usage : arrêt d'urgence en production.",
+   "lot": "E"
+  },
+  {
+   "id": "E46",
+   "bloc": 22,
+   "lignes": "161",
+   "module": "L",
+   "citation": "Martin Fowler a publié sur son site un article de référence sur ce sujet",
+   "element": "Référence : l'article Feature Toggles de Pete Hodgson sur le site de Martin Fowler.",
+   "lot": "E"
+  },
+  {
+   "id": "E47",
+   "bloc": 22,
+   "lignes": "163",
+   "module": "J",
+   "citation": "Chez toi, c'est ce qui rend le travail sur le tronc possible.",
+   "element": "Le flag est ce qui rend possible le travail sur le tronc dans le cas de l'utilisateur.",
+   "lot": "E"
+  },
+  {
+   "id": "E48",
+   "bloc": 22,
+   "lignes": "163",
+   "module": "J",
+   "citation": "Un agent peut livrer le soir une partie de la brique pilotage Scrum, encore incomplète, fusionnée et éteinte, sans gêner les autres briques.",
+   "element": "Exemple : une partie incomplète de la brique pilotage livrée éteinte sans gêner les autres briques.",
+   "lot": "E"
+  },
+  {
+   "id": "E49",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "S",
+   "citation": "un flag oublié devient une dette, et parfois une bombe.",
+   "element": "Revers : un flag oublié devient une dette, voire une bombe.",
+   "lot": "E"
+  },
+  {
+   "id": "E50",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "L",
+   "citation": "En 2012, la société de trading Knight Capital a réutilisé un vieux flag pour une nouvelle fonctionnalité.",
+   "element": "Exemple Knight Capital 2012 : un vieux flag réutilisé a réactivé une logique morte.",
+   "lot": "E"
+  },
+  {
+   "id": "E53",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "P",
+   "citation": "on supprime le flag et l'ancien code dès que la fonctionnalité est entièrement allumée.",
+   "element": "Flag et ancien code sont supprimés dès l'allumage complet.",
+   "lot": "E"
+  },
+  {
+   "id": "E54",
+   "bloc": 22,
+   "lignes": "165",
+   "module": "J",
+   "citation": "tout flag créé déclare sa date de suppression.",
+   "element": "Proposition : faire de la date de suppression du flag un invariant du contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "C100",
+   "bloc": 23,
+   "lignes": "173",
+   "module": "P",
+   "citation": "Je te propose trois couches au lieu de deux.",
+   "element": "L'IA propose trois couches de contrôle au lieu de deux.",
+   "lot": "C"
+  },
+  {
+   "id": "C101",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "L",
+   "citation": "Les testeurs Michael Bolton et James Bach séparent le _checking_ du _testing_.",
+   "element": "Référence : Michael Bolton et James Bach distinguent checking et testing.",
+   "lot": "C"
+  },
+  {
+   "id": "C102",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "c'est la confirmation mécanique : une règle, une réponse oui ou non, aucune interprétation",
+   "element": "Le squelette est le checking : confirmation mécanique, oui ou non, sans interprétation.",
+   "lot": "C"
+  },
+  {
+   "id": "C103",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "est-ce qu'on construit bien la chose, conforme à ce qui est écrit ?",
+   "element": "Le squelette correspond à la vérification : construit-on bien la chose, conforme à ce qui est écrit ?",
+   "lot": "C"
+  },
+  {
+   "id": "C104",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "ils sont déterministes, binaires, peu coûteux, et surtout ils bloquent",
+   "element": "Les contrôles de squelette ont quatre propriétés : déterministes, binaires, peu coûteux, bloquants.",
+   "lot": "C"
+  },
+  {
+   "id": "C105",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "Un échec arrête tout, sans discussion.",
+   "element": "Un échec de squelette arrête tout, sans discussion.",
+   "lot": "C"
+  },
+  {
+   "id": "C106",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "le contrat est-il complet, avec son périmètre d'écriture et la date de retrait de ses flags",
+   "element": "Squelette du rédacteur : contrat complet, périmètre d'écriture et date de retrait des flags.",
+   "lot": "C"
+  },
+  {
+   "id": "C107",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "est-ce que ça compile, est-ce qu'il est resté dans sa zone, est-ce que les tests passent",
+   "element": "Squelette du producteur : compilation, respect de la zone, tests qui passent.",
+   "lot": "C"
+  },
+  {
+   "id": "C108",
+   "bloc": 23,
+   "lignes": "175",
+   "module": "P",
+   "citation": "son verdict cite-t-il bien les critères du contrat, au bon format",
+   "element": "Squelette du juge : le verdict cite les critères du contrat au bon format.",
+   "lot": "C"
+  },
+  {
+   "id": "C109",
+   "bloc": 23,
+   "lignes": "177",
+   "module": "P",
+   "citation": "l'exploration, le jugement, ce qu'on ne peut pas réduire à une règle",
+   "element": "La chair humaine est le testing : exploration et jugement, irréductibles à une règle.",
+   "lot": "C"
+  },
+  {
+   "id": "C110",
+   "bloc": 23,
+   "lignes": "177",
+   "module": "J",
+   "citation": "est-ce qu'on construit la bonne chose, conforme à l'intention et au réel ?",
+   "element": "La chair correspond à la validation : construit-on la bonne chose, conforme à l'intention et au réel ?",
+   "lot": "C"
+  },
+  {
+   "id": "C111",
+   "bloc": 23,
+   "lignes": "177",
+   "module": "L",
+   "citation": "C'est la distinction classique de Barry Boehm entre vérification et validation",
+   "element": "Référence : la distinction de Barry Boehm entre vérification et validation.",
+   "lot": "C"
+  },
+  {
+   "id": "C112",
+   "bloc": 23,
+   "lignes": "177",
+   "module": "J",
+   "citation": "Le squelette vérifie la conformité au contrat, la chair valide la conformité à l'horizon.",
+   "element": "Le squelette vérifie la conformité au contrat, la chair valide la conformité à l'horizon.",
+   "lot": "C"
+  },
+  {
+   "id": "C91",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "M",
+   "citation": "je m'aperçois que le nommage dans tout projet est décisif",
+   "element": "L'utilisateur constate que le nommage est décisif dans tout projet.",
+   "lot": "C"
+  },
+  {
+   "id": "C92",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "P",
+   "citation": "il y a 2 types de contrôle. Le contrôle, disons, sur le squelette et le contrôle, disons, dans la chair.",
+   "element": "L'utilisateur propose deux types de contrôle : sur le squelette et dans la chair.",
+   "lot": "C"
+  },
+  {
+   "id": "C93",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "P",
+   "citation": "Le squelette, ce sont les scripts automatiques.",
+   "element": "Le squelette désigne les scripts automatiques, mécanisables.",
+   "lot": "C"
+  },
+  {
+   "id": "C94",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "P",
+   "citation": "Pour celui qui crée le contrat, pour celui qui produit le contrat et pour celui qui juge le travail du producteur.",
+   "element": "Les contrôles de squelette et de chair existent pour le rédacteur du contrat, le producteur et le juge.",
+   "lot": "C"
+  },
+  {
+   "id": "C95",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "P",
+   "citation": "Les contrôles de chair sont des contrôles sur lesquels soit l'attention humaine est requise",
+   "element": "La chair comprend les contrôles qui demandent l'attention humaine.",
+   "lot": "C"
+  },
+  {
+   "id": "C96",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "S",
+   "citation": "des tests que l'on écrit en amont et que l'on mesure ensuite et qui enrichissent une base de données",
+   "element": "La chair comprend aussi, pour l'utilisateur, des tests écrits en amont et mesurés qui alimentent une base de données.",
+   "lot": "C"
+  },
+  {
+   "id": "C97",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "S",
+   "citation": "afin de faire des statistiques qui nous permet, eh bien, d'avoir un modèle prédictif",
+   "element": "Ces mesures doivent servir à des statistiques et à un modèle prédictif.",
+   "lot": "C"
+  },
+  {
+   "id": "C98",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "M",
+   "citation": "Si oui, comment est-ce que tu peux le ranger, le séparer, le nommer?",
+   "element": "L'utilisateur avoue un problème de nommage et demande à ranger, séparer et nommer ces contrôles.",
+   "lot": "C"
+  },
+  {
+   "id": "C99",
+   "bloc": 23,
+   "lignes": "173",
+   "module": "P",
+   "citation": "Mais ta « chair » mélange deux choses de nature différente",
+   "element": "Contradiction de l'IA : la chair de l'utilisateur mélange deux choses de nature différente.",
+   "lot": "C"
+  },
+  {
+   "id": "D86",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "S",
+   "citation": "des tests que l'on écrit en amont et que l'on mesure ensuite et qui enrichissent une base de données",
+   "element": "Proposition de l'utilisateur : des tests écrits en amont, mesurés, qui alimentent une base de données.",
+   "lot": "D"
+  },
+  {
+   "id": "D87",
+   "bloc": 23,
+   "lignes": "169",
+   "module": "S",
+   "citation": "afin de faire des statistiques qui nous permet, eh bien, d'avoir un modèle prédictif",
+   "element": "But visé par l'utilisateur : des statistiques menant à un modèle prédictif.",
+   "lot": "D"
+  },
+  {
+   "id": "E55",
+   "bloc": 23,
+   "lignes": "177",
+   "module": "J",
+   "citation": "Le squelette vérifie la conformité au contrat, la chair valide la conformité à l'horizon.",
+   "element": "Vérification face au contrat, validation face à l'horizon : deux contrôles qui relient travail et intention.",
+   "lot": "E"
+  },
+  {
+   "id": "D34",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "Tes tests mesurés qui alimentent une base de données forment une troisième couche, qui n'est ni squelette ni chair.",
+   "element": "Les tests mesurés qui alimentent une base de données forment une troisième couche, ni squelette ni chair.",
+   "lot": "D"
+  },
+  {
+   "id": "D35",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "Ils sont mécaniques, comme le squelette, mais ils ne répondent pas par oui ou non et ne bloquent rien.",
+   "element": "Ces mesures sont mécaniques mais ni binaires ni bloquantes.",
+   "lot": "D"
+  },
+  {
+   "id": "D36",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "Ils produisent des scores qui ne prennent sens que sur la durée.",
+   "element": "Elles produisent des scores qui ne prennent sens que sur la durée.",
+   "lot": "D"
+  },
+  {
+   "id": "D37",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "Dans le monde de l'IA, on appelle ça des **evals**, et en exploitation on parle de **télémétrie**.",
+   "element": "Noms existants : evals dans le monde de l'IA, télémétrie en exploitation.",
+   "lot": "D"
+  },
+  {
+   "id": "D38",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "Pour garder ta métaphore du corps, je les appellerais les **signes vitaux**",
+   "element": "Nom proposé pour cette troisième couche : les signes vitaux.",
+   "lot": "D"
+  },
+  {
+   "id": "D39",
+   "bloc": 24,
+   "lignes": "179",
+   "module": "S",
+   "citation": "le pouls et la tension ne disent pas si un patient est vivant, ils montrent une tendance.",
+   "element": "Image : le pouls et la tension montrent une tendance, ils ne disent pas si le patient est vivant.",
+   "lot": "D"
+  },
+  {
+   "id": "D40",
+   "bloc": 24,
+   "lignes": "181",
+   "module": "S",
+   "citation": "Le juge IA appartient à cette couche.",
+   "element": "Le juge IA appartient à la couche des signes vitaux.",
+   "lot": "D"
+  },
+  {
+   "id": "D41",
+   "bloc": 24,
+   "lignes": "181",
+   "module": "S",
+   "citation": "Il est automatique mais pas déterministe : deux passages sur le même travail peuvent donner deux verdicts différents.",
+   "element": "Le juge IA est automatique mais non déterministe : deux passages peuvent donner deux verdicts différents.",
+   "lot": "D"
+  },
+  {
+   "id": "D42",
+   "bloc": 24,
+   "lignes": "181",
+   "module": "S",
+   "citation": "Le premier signe vital à mesurer, c'est le juge lui-même.",
+   "element": "Le premier signe vital à mesurer est le juge lui-même.",
+   "lot": "D"
+  },
+  {
+   "id": "D43",
+   "bloc": 24,
+   "lignes": "181",
+   "module": "S",
+   "citation": "De temps en temps, rejuge à la main un travail qu'il a déjà jugé, et note quand vous êtes d'accord.",
+   "element": "Méthode : rejuger à la main de temps en temps un travail déjà jugé et noter les accords.",
+   "lot": "D"
+  },
+  {
+   "id": "D44",
+   "bloc": 24,
+   "lignes": "181",
+   "module": "S",
+   "citation": "Ce taux d'accord te dit jusqu'où tu peux lui faire confiance.",
+   "element": "Le taux d'accord indique jusqu'où on peut faire confiance au juge.",
+   "lot": "D"
+  },
+  {
+   "id": "D45",
+   "bloc": 24,
+   "lignes": "183",
+   "module": "S",
+   "citation": "Une contradiction pour finir : le modèle prédictif est une belle cible, mais elle est lointaine.",
+   "element": "Contradiction de l'IA : le modèle prédictif est une belle cible, mais lointaine.",
+   "lot": "D"
+  },
+  {
+   "id": "D46",
+   "bloc": 24,
+   "lignes": "183",
+   "module": "S",
+   "citation": "Il faut des centaines de contrats mesurés avant qu'une prédiction veuille dire quelque chose.",
+   "element": "Ordre de grandeur : il faut des centaines de contrats mesurés avant qu'une prédiction ait du sens.",
+   "lot": "D"
+  },
+  {
+   "id": "D47",
+   "bloc": 24,
+   "lignes": "183",
+   "module": "S",
+   "citation": "Commence par de simples statistiques descriptives : taux de rejet par type de contrat, nombre de reprises, contrats qui débordent.",
+   "element": "Commencer par des statistiques descriptives : taux de rejet par type de contrat, nombre de reprises, contrats qui débordent.",
+   "lot": "D"
+  },
+  {
+   "id": "D48",
+   "bloc": 24,
+   "lignes": "183",
+   "module": "S",
+   "citation": "Elles te serviront dès la deuxième semaine.",
+   "element": "Ces statistiques servent dès la deuxième semaine.",
+   "lot": "D"
+  },
+  {
+   "id": "D49",
+   "bloc": 24,
+   "lignes": "187",
+   "module": "S",
+   "citation": "Le squelette vérifie et bloque.",
+   "element": "Résumé : le squelette vérifie et bloque.",
+   "lot": "D"
+  },
+  {
+   "id": "D50",
+   "bloc": 24,
+   "lignes": "188",
+   "module": "S",
+   "citation": "Les signes vitaux mesurent et informent.",
+   "element": "Résumé : les signes vitaux mesurent et informent.",
+   "lot": "D"
+  },
+  {
+   "id": "D51",
+   "bloc": 24,
+   "lignes": "189",
+   "module": "S",
+   "citation": "La chair valide et décide.",
+   "element": "Résumé : la chair valide et décide.",
+   "lot": "D"
+  },
+  {
+   "id": "C113",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "notamment sur le concept de rédiger des contrats et le concept de ce qu'il faut juger",
+   "element": "L'utilisateur veut approfondir la rédaction des contrats et le jugement.",
+   "lot": "C"
+  },
+  {
+   "id": "C114",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "J",
+   "citation": "Puis, il y a mon orchestrateur, Claude Code, qui récupère cette intention et qui fait naître un agent créateur de contrat.",
+   "element": "Chaîne de l'utilisateur : son intention passe à l'orchestrateur, qui fait naître un agent créateur de contrats.",
+   "lot": "C"
+  },
+  {
+   "id": "C115",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "Ensuite, les producteurs vont lire le contrat et vont produire. Ensuite, les juges vont venir juger le résultat.",
+   "element": "Les contrats vont à un nombre donné de producteurs, puis des juges jugent le résultat.",
+   "lot": "C"
+  },
+  {
+   "id": "C116",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "comme tu l'as dit, l'intelligence artificielle n'est pas déterministe",
+   "element": "L'utilisateur part du fait que l'IA n'est pas déterministe.",
+   "lot": "C"
+  },
+  {
+   "id": "C117",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "sur celui qui rédige le contrat, lui aussi, il lui faut des scripts",
+   "element": "Le rédacteur du contrat a lui aussi besoin de scripts de squelette.",
+   "lot": "C"
+  },
+  {
+   "id": "C118",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "J",
+   "citation": "Ensuite, la chair qui permet de vérifier si le contrat il sert l'horizon.",
+   "element": "La chair du rédacteur vérifie si le contrat sert l'horizon.",
+   "lot": "C"
+  },
+  {
+   "id": "C119",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "comme on sait que avec l'expérience on a fait tant d'erreurs sur ça, on peut faire passer des tests mécaniques",
+   "element": "Les mesures accumulées permettraient d'écrire de nouveaux tests mécaniques à partir des erreurs répétées.",
+   "lot": "C"
+  },
+  {
+   "id": "C120",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "J",
+   "citation": "Est-ce que le travail qu'il a finalement produit, il est linéagé à l'horizon?",
+   "element": "La chair du producteur demande si son travail est linéagé à l'horizon.",
+   "lot": "C"
+  },
+  {
+   "id": "C121",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "S",
+   "citation": "est-ce que son travail, il a produit des erreurs qu'on a établies en amont",
+   "element": "Les signes vitaux du producteur comptent les erreurs définies en amont et les versent dans une base de données.",
+   "lot": "C"
+  },
+  {
+   "id": "C122",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "C'est comme si pour chaque brique, on répétait les trois.",
+   "element": "L'utilisateur voit les trois couches répétées pour chaque rôle de la chaîne.",
+   "lot": "C"
+  },
+  {
+   "id": "C123",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "P",
+   "citation": "Donc, celui qui produit le contrat, il a lui-même celui qui donc produit son contrat.",
+   "element": "Récursion : le rédacteur du contrat a lui-même son rédacteur, son producteur et son juge.",
+   "lot": "C"
+  },
+  {
+   "id": "C124",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "M",
+   "citation": "le brouillard est tellement dense que j'ai du mal à nommer les choses en fait",
+   "element": "L'utilisateur demande de la forme : il comprend confusément mais n'arrive pas à nommer.",
+   "lot": "C"
+  },
+  {
+   "id": "C125",
+   "bloc": 25,
+   "lignes": "197",
+   "module": "P",
+   "citation": "Tu n'as pas trois rôles : tu en as un seul, répété trois fois.",
+   "element": "L'IA simplifie : il n'y a pas trois rôles mais un seul, répété trois fois.",
+   "lot": "C"
+  },
+  {
+   "id": "C126",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "P",
+   "citation": "Chaque agent de ta chaîne reçoit un contrat, produit un artefact et se fait juger.",
+   "element": "Le motif unique : chaque agent reçoit un contrat, produit un artefact et se fait juger.",
+   "lot": "C"
+  },
+  {
+   "id": "C127",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "P",
+   "citation": "Seule la nature de l'artefact change.",
+   "element": "Seule la nature de l'artefact change d'un rôle à l'autre.",
+   "lot": "C"
+  },
+  {
+   "id": "C128",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "J",
+   "citation": "Le contracteur produit un contrat, et son propre contrat, c'est ton intention.",
+   "element": "Le contracteur produit un contrat, et son propre contrat est l'intention de l'utilisateur.",
+   "lot": "C"
+  },
+  {
+   "id": "C129",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "P",
+   "citation": "Le producteur produit un livrable, et son contrat, c'est celui qu'a écrit le contracteur.",
+   "element": "Le producteur produit un livrable à partir du contrat écrit par le contracteur.",
+   "lot": "C"
+  },
+  {
+   "id": "C130",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "P",
+   "citation": "Le juge produit un verdict, et son contrat, ce sont les critères d'acceptation.",
+   "element": "Le juge produit un verdict, et son contrat, ce sont les critères d'acceptation.",
+   "lot": "C"
+  },
+  {
+   "id": "C131",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "P",
+   "citation": "Tout le monde est un producteur sous contrat.",
+   "element": "Tout le monde est un producteur sous contrat.",
+   "lot": "C"
+  },
+  {
+   "id": "C132",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "J",
+   "citation": "C'est d'ailleurs exactement la logique de ta chaîne nilpotente",
+   "element": "C'est la logique de la chaîne nilpotente : chaque document est produit à partir du précédent et jugé par rapport à lui.",
+   "lot": "C"
+  },
+  {
+   "id": "D88",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "S",
+   "citation": "il va créer des contrats pour un nombre de producteurs donné.",
+   "element": "Le contracteur crée des contrats pour un nombre donné de producteurs.",
+   "lot": "D"
+  },
+  {
+   "id": "D89",
+   "bloc": 25,
+   "lignes": "193",
+   "module": "S",
+   "citation": "ou de écrire soi-même justement des scripts automatiques, comme on sait que avec l'expérience on a fait tant d'erreurs sur ça",
+   "element": "Idée de l'utilisateur : utiliser l'historique des erreurs pour écrire des scripts automatiques.",
+   "lot": "D"
+  },
+  {
+   "id": "E56",
+   "bloc": 25,
+   "lignes": "199",
+   "module": "J",
+   "citation": "chaque document est produit à partir de celui qui le précède et jugé par rapport à lui.",
+   "element": "Le motif unique producteur sous contrat rejoint la chaîne nilpotente de l'intention.",
+   "lot": "E"
+  },
+  {
+   "id": "C133",
+   "bloc": 26,
+   "lignes": "201",
+   "module": "P",
+   "citation": "Chaque artefact passe par les trois couches.",
+   "element": "Grille : chacun des trois artefacts passe par les trois couches de jugement.",
+   "lot": "C"
+  },
+  {
+   "id": "C134",
+   "bloc": 26,
+   "lignes": "205",
+   "module": "P",
+   "citation": "Le squelette vérifie qu'il est complet, que ses critères d'acceptation sont écrits",
+   "element": "Squelette du contrat : il est complet et ses critères d'acceptation sont écrits.",
+   "lot": "C"
+  },
+  {
+   "id": "C135",
+   "bloc": 26,
+   "lignes": "205",
+   "module": "J",
+   "citation": "qu'il porte l'identifiant de son épique parente",
+   "element": "Squelette du contrat : il porte l'identifiant de son épique parente.",
+   "lot": "C"
+  },
+  {
+   "id": "C136",
+   "bloc": 26,
+   "lignes": "205",
+   "module": "P",
+   "citation": "aucun autre contrat lancé en parallèle n'a le droit d'écrire dans les mêmes fichiers",
+   "element": "Squelette du contrat : aucun contrat parallèle n'a le droit d'écrire dans les mêmes fichiers.",
+   "lot": "C"
+  },
+  {
+   "id": "C137",
+   "bloc": 26,
+   "lignes": "206",
+   "module": "J",
+   "citation": "La chair, c'est toi qui te demandes si ce contrat sert vraiment l'horizon.",
+   "element": "Chair du contrat : l'utilisateur se demande si le contrat sert vraiment l'horizon.",
+   "lot": "C"
+  },
+  {
+   "id": "C138",
+   "bloc": 26,
+   "lignes": "207",
+   "module": "S",
+   "citation": "combien de contrats débordent, doivent être redécoupés, ou produisent des livrables rejetés",
+   "element": "Signes vitaux du contrat, mesurés en aval : contrats qui débordent, à redécouper, ou aux livrables rejetés.",
+   "lot": "C"
+  },
+  {
+   "id": "C139",
+   "bloc": 26,
+   "lignes": "211",
+   "module": "P",
+   "citation": "Le squelette, c'est la compilation, les tests et le respect du périmètre.",
+   "element": "Squelette du livrable : compilation, tests, respect du périmètre.",
+   "lot": "C"
+  },
+  {
+   "id": "C140",
+   "bloc": 26,
+   "lignes": "212",
+   "module": "J",
+   "citation": "La chair, c'est ton examen de temps en temps : est-ce que ça fait ce que l'intention voulait ?",
+   "element": "Chair du livrable : examen occasionnel par l'utilisateur de la conformité à l'intention.",
+   "lot": "C"
+  },
+  {
+   "id": "C141",
+   "bloc": 26,
+   "lignes": "213",
+   "module": "S",
+   "citation": "Les signes vitaux, ce sont le taux de rejet et le nombre de reprises.",
+   "element": "Signes vitaux du livrable : taux de rejet et nombre de reprises.",
+   "lot": "C"
+  },
+  {
+   "id": "C142",
+   "bloc": 26,
+   "lignes": "217",
+   "module": "P",
+   "citation": "Le squelette vérifie le format et que chaque décision cite un critère du contrat.",
+   "element": "Squelette du verdict : format correct et chaque décision cite un critère du contrat.",
+   "lot": "C"
+  },
+  {
+   "id": "C143",
+   "bloc": 26,
+   "lignes": "218",
+   "module": "P",
+   "citation": "La chair, c'est ta re-vérification occasionnelle d'un verdict déjà rendu.",
+   "element": "Chair du verdict : re-vérification occasionnelle d'un verdict déjà rendu.",
+   "lot": "C"
+  },
+  {
+   "id": "C144",
+   "bloc": 26,
+   "lignes": "219",
+   "module": "S",
+   "citation": "Les signes vitaux, c'est le taux d'accord entre le juge et toi.",
+   "element": "Signes vitaux du verdict : taux d'accord entre le juge et l'utilisateur.",
+   "lot": "C"
+  },
+  {
+   "id": "D90",
+   "bloc": 26,
+   "lignes": "207",
+   "module": "S",
+   "citation": "Les signes vitaux mesurent ce qui arrive en aval : combien de contrats débordent, doivent être redécoupés, ou produisent des livrables rejetés.",
+   "element": "Signes vitaux du contrat : contrats qui débordent, contrats redécoupés, livrables rejetés.",
+   "lot": "D"
+  },
+  {
+   "id": "D91",
+   "bloc": 26,
+   "lignes": "212",
+   "module": "S",
+   "citation": "La chair, c'est ton examen de temps en temps",
+   "element": "La chair du livrable est un examen humain occasionnel.",
+   "lot": "D"
+  },
+  {
+   "id": "D93",
+   "bloc": 26,
+   "lignes": "219",
+   "module": "S",
+   "citation": "Les signes vitaux, c'est le taux d'accord entre le juge et toi.",
+   "element": "Signe vital du verdict : le taux d'accord entre le juge et l'utilisateur.",
+   "lot": "D"
+  },
+  {
+   "id": "E57",
+   "bloc": 26,
+   "lignes": "205",
+   "module": "J",
+   "citation": "qu'il porte l'identifiant de son épique parente",
+   "element": "Le squelette du contrat vérifie l'identifiant de l'épique parente.",
+   "lot": "E"
+  },
+  {
+   "id": "E58",
+   "bloc": 26,
+   "lignes": "206",
+   "module": "J",
+   "citation": "La chair, c'est toi qui te demandes si ce contrat sert vraiment l'horizon.",
+   "element": "La chair du contrat : l'humain juge s'il sert l'horizon.",
+   "lot": "E"
+  },
+  {
+   "id": "E59",
+   "bloc": 26,
+   "lignes": "212",
+   "module": "J",
+   "citation": "est-ce que ça fait ce que l'intention voulait",
+   "element": "La chair du livrable : conformité à l'intention.",
+   "lot": "E"
+  },
+  {
+   "id": "A50",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "M",
+   "citation": "Deux découvertes que ta grille fait apparaître.",
+   "element": "La grille de l'utilisateur fait apparaître deux découvertes.",
+   "lot": "A"
+  },
+  {
+   "id": "A51",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "I",
+   "citation": "D'abord, le lien avec l'horizon se coupe en deux.",
+   "element": "Le lien avec l'horizon se coupe en deux.",
+   "lot": "A"
+  },
+  {
+   "id": "A52",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "I",
+   "citation": "Que le lien existe, c'est du squelette : le champ « épique parente » est rempli et pointe vers une épique réelle",
+   "element": "Vérifier que le lien existe relève du squelette : le champ « épique parente » est rempli et pointe vers une épique réelle.",
+   "lot": "A"
+  },
+  {
+   "id": "A53",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "I",
+   "citation": "Que ce lien soit juste, c'est de la chair.",
+   "element": "Juger si ce lien est juste relève de la chair (jugement humain).",
+   "lot": "A"
+  },
+  {
+   "id": "A54",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "Ensuite, la qualité d'un rôle se mesure chez le suivant.",
+   "element": "La qualité d'un rôle se mesure chez le rôle suivant.",
+   "lot": "A"
+  },
+  {
+   "id": "A55",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "P",
+   "citation": "Un mauvais contrat se révèle par les échecs du producteur.",
+   "element": "Exemple : un mauvais contrat se voit aux échecs du producteur.",
+   "lot": "A"
+  },
+  {
+   "id": "A56",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "pour chaque échec : à qui la faute, le contrat, le producteur ou le juge ?",
+   "element": "Question clé de la base de données : pour chaque échec, la faute revient-elle au contrat, au producteur ou au juge ?",
+   "lot": "A"
+  },
+  {
+   "id": "A57",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "Sans ce marquage, tes statistiques mélangeront tout.",
+   "element": "Sans ce marquage, les statistiques mélangent tout.",
+   "lot": "A"
+  },
+  {
+   "id": "D94",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "la qualité d'un rôle se mesure chez le suivant.",
+   "element": "La qualité d'un rôle se mesure chez le rôle suivant.",
+   "lot": "D"
+  },
+  {
+   "id": "D95",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "La question clé de ta base de données est donc, pour chaque échec : à qui la faute, le contrat, le producteur ou le juge",
+   "element": "Chaque échec doit être attribué : contrat, producteur ou juge.",
+   "lot": "D"
+  },
+  {
+   "id": "E60",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "M",
+   "citation": "Deux découvertes que ta grille fait apparaître",
+   "element": "L'IA annonce deux découvertes issues de la grille.",
+   "lot": "E"
+  },
+  {
+   "id": "E61",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "J",
+   "citation": "D'abord, le lien avec l'horizon se coupe en deux.",
+   "element": "Le lien avec l'horizon se coupe en deux : existence et justesse.",
+   "lot": "E"
+  },
+  {
+   "id": "E62",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "J",
+   "citation": "Que le lien existe, c'est du squelette",
+   "element": "L'existence du lien relève du squelette.",
+   "lot": "E"
+  },
+  {
+   "id": "E63",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "I",
+   "citation": "est rempli et pointe vers une épique réelle.",
+   "element": "Contrôle concret : le champ épique parente est rempli et pointe vers une épique réelle.",
+   "lot": "E"
+  },
+  {
+   "id": "E64",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "J",
+   "citation": "Que ce lien soit juste, c'est de la chair.",
+   "element": "La justesse du lien relève de la chair.",
+   "lot": "E"
+  },
+  {
+   "id": "E66",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "J",
+   "citation": "Un mauvais contrat se révèle par les échecs du producteur.",
+   "element": "Un mauvais contrat se révèle par les échecs du producteur.",
+   "lot": "E"
+  },
+  {
+   "id": "E68",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "Sans ce marquage, tes statistiques mélangeront tout.",
+   "element": "Sans attribution de la faute, les statistiques sont confuses.",
+   "lot": "E"
+  },
+  {
+   "id": "C146",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "P",
+   "citation": "Une erreur est d'abord repérée dans la chair, puis comptée dans les signes vitaux.",
+   "element": "Une erreur est d'abord repérée dans la chair, puis comptée dans les signes vitaux.",
+   "lot": "C"
+  },
+  {
+   "id": "C147",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "P",
+   "citation": "Quand elle revient souvent et qu'on peut l'exprimer comme une règle, elle devient de l'os",
+   "element": "Fréquente et exprimable en règle, l'erreur devient de l'os, un contrôle automatique.",
+   "lot": "C"
+  },
+  {
+   "id": "C148",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "P",
+   "citation": "Le système se durcit avec l'expérience.",
+   "element": "Le système se durcit avec l'expérience.",
+   "lot": "C"
+  },
+  {
+   "id": "C149",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "Si chaque juge a son propre juge, qui a lui-même son juge, tu tombes dans une régression infinie",
+   "element": "Contradiction de l'IA : un juge pour chaque juge mène à une régression infinie.",
+   "lot": "C"
+  },
+  {
+   "id": "C150",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "L",
+   "citation": "la vieille question latine de « qui gardera les gardiens »",
+   "element": "Référence à la question latine « qui gardera les gardiens ».",
+   "lot": "C"
+  },
+  {
+   "id": "C151",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "Il faut deux points d'arrêt.",
+   "element": "La récursion exige deux points d'arrêt.",
+   "lot": "C"
+  },
+  {
+   "id": "C152",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "un script déterministe se teste une fois et reste stable",
+   "element": "Premier arrêt : le squelette n'a pas besoin de juge, un script déterministe se teste une fois.",
+   "lot": "C"
+  },
+  {
+   "id": "C153",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "Et la chair s'arrête à toi.",
+   "element": "Second arrêt : la chair s'arrête à l'utilisateur.",
+   "lot": "C"
+  },
+  {
+   "id": "C154",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "Le juge du juge n'est pas un nouvel agent, ce sont des signes vitaux plus ton échantillonnage.",
+   "element": "Le juge du juge n'est pas un nouvel agent : ce sont les signes vitaux plus l'échantillonnage humain.",
+   "lot": "C"
+  },
+  {
+   "id": "C155",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "P",
+   "citation": "Un seul niveau de méta, jamais deux.",
+   "element": "Un seul niveau de méta, jamais deux.",
+   "lot": "C"
+  },
+  {
+   "id": "C156",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Sinon, la grille coûte plus cher que le travail qu'elle protège.",
+   "element": "Au-delà, la grille coûterait plus cher que le travail qu'elle protège.",
+   "lot": "C"
+  },
+  {
+   "id": "C157",
+   "bloc": 28,
+   "lignes": "227",
+   "module": "P",
+   "citation": "un seul motif, trois artefacts, trois couches, un mouvement (l'ossification) et deux points d'arrêt",
+   "element": "Résumé : un motif, trois artefacts, trois couches, un mouvement (l'ossification) et deux points d'arrêt.",
+   "lot": "C"
+  },
+  {
+   "id": "D54",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "S",
+   "citation": "Quand elle revient souvent et qu'on peut l'exprimer comme une règle, elle devient de l'os",
+   "element": "Quand elle revient souvent et peut s'exprimer comme une règle, elle devient un contrôle automatique (de l'os).",
+   "lot": "D"
+  },
+  {
+   "id": "D56",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Si chaque juge a son propre juge, qui a lui-même son juge, tu tombes dans une régression infinie",
+   "element": "Contradiction de l'IA : donner un juge à chaque juge mène à une régression infinie.",
+   "lot": "D"
+  },
+  {
+   "id": "D58",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Il faut deux points d'arrêt.",
+   "element": "Il faut deux points d'arrêt à la récursion.",
+   "lot": "D"
+  },
+  {
+   "id": "D59",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Le squelette n'a pas besoin de juge, parce qu'un script déterministe se teste une fois et reste stable.",
+   "element": "Premier point d'arrêt : le squelette n'a pas besoin de juge, un script déterministe se teste une fois.",
+   "lot": "D"
+  },
+  {
+   "id": "D60",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Et la chair s'arrête à toi.",
+   "element": "Second point d'arrêt : la chair s'arrête à l'utilisateur.",
+   "lot": "D"
+  },
+  {
+   "id": "D61",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Le juge du juge n'est pas un nouvel agent, ce sont des signes vitaux plus ton échantillonnage.",
+   "element": "Le juge du juge = signes vitaux + échantillonnage humain, pas un nouvel agent.",
+   "lot": "D"
+  },
+  {
+   "id": "D62",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Un seul niveau de méta, jamais deux.",
+   "element": "Règle : un seul niveau de méta, jamais deux.",
+   "lot": "D"
+  },
+  {
+   "id": "D63",
+   "bloc": 28,
+   "lignes": "225",
+   "module": "S",
+   "citation": "Sinon, la grille coûte plus cher que le travail qu'elle protège.",
+   "element": "Sinon la grille de contrôle coûte plus cher que le travail qu'elle protège.",
+   "lot": "D"
+  },
+  {
+   "id": "D64",
+   "bloc": 28,
+   "lignes": "227",
+   "module": "S",
+   "citation": "un seul motif, trois artefacts, trois couches, un mouvement (l'ossification) et deux points d'arrêt.",
+   "element": "Résumé chiffré : un motif, trois artefacts, trois couches, un mouvement, deux points d'arrêt.",
+   "lot": "D"
+  },
+  {
+   "id": "E69",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "S",
+   "citation": "Quand elle revient souvent et qu'on peut l'exprimer comme une règle, elle devient de l'os",
+   "element": "Ossification : une erreur passe de la chair aux signes vitaux puis au contrôle automatique.",
+   "lot": "E"
+  },
+  {
+   "id": "E70",
+   "bloc": 29,
+   "lignes": "229",
+   "module": "M",
+   "citation": "Veux-tu que je mette cette grille sur un Whiteboard",
+   "element": "L'IA propose de mettre la grille sur un Whiteboard.",
+   "lot": "E"
+  },
+  {
+   "id": "E71",
+   "bloc": 29,
+   "lignes": "233",
+   "module": "M",
+   "citation": "Oui, tu peux mettre ça sur un whiteboard.",
+   "element": "L'utilisateur accepte.",
+   "lot": "E"
+  },
+  {
+   "id": "E72",
+   "bloc": 29,
+   "lignes": "239",
+   "module": "M",
+   "citation": "J'ai mis la grille sur un Whiteboard",
+   "element": "La grille est publiée sur un Whiteboard (lien d'artefact).",
+   "lot": "E"
+  },
+  {
+   "id": "E73",
+   "bloc": 29,
+   "lignes": "241",
+   "module": "J",
+   "citation": "toi, le contracteur, les producteurs et les juges, avec le contrat que reçoit chacun.",
+   "element": "En haut du tableau : la chaîne de l'intention aux juges, avec le contrat de chacun.",
+   "lot": "E"
+  },
+  {
+   "id": "E74",
+   "bloc": 29,
+   "lignes": "241",
+   "module": "J",
+   "citation": "Au centre, un tableau croise les trois artefacts (contrat, livrable, verdict) avec les trois couches (squelette, signes vitaux, chair).",
+   "element": "Au centre : croisement trois artefacts × trois couches.",
+   "lot": "E"
+  },
+  {
+   "id": "E75",
+   "bloc": 29,
+   "lignes": "241",
+   "module": "J",
+   "citation": "En bas, l'ossification et les deux points d'arrêt de la récursion.",
+   "element": "En bas : l'ossification et les deux points d'arrêt.",
+   "lot": "E"
+  },
+  {
+   "id": "E76",
+   "bloc": 29,
+   "lignes": "243",
+   "module": "M",
+   "citation": "J'ai laissé de côté les références de la conversation, comme Meyer, Boehm, Bolton et Bach, pour que le tableau reste lisible.",
+   "element": "Les références d'auteurs sont omises du tableau pour la lisibilité.",
+   "lot": "E"
+  },
+  {
+   "id": "E100",
+   "bloc": 30,
+   "lignes": "265",
+   "module": "L",
+   "citation": "ce chapitre est le texte fondateur des préconditions, des postconditions et des invariants.",
+   "element": "Le chapitre de Meyer fonde préconditions, postconditions et invariants.",
+   "lot": "E"
+  },
+  {
+   "id": "E101",
+   "bloc": 30,
+   "lignes": "267",
+   "module": "M",
+   "citation": "mon premier conseil, commencer par Parnas pour comprendre le découpage, répondait à ta question de départ",
+   "element": "L'IA reconnaît que son premier conseil répondait à la question de départ, plus à celle d'arrivée.",
+   "lot": "E"
+  },
+  {
+   "id": "E102",
+   "bloc": 30,
+   "lignes": "269",
+   "module": "L",
+   "citation": "aucun livre ne traite exactement de ton cas, des agents éphémères qui produisent et se jugent entre eux.",
+   "element": "Contradiction : aucun livre ne traite des agents éphémères qui se jugent.",
+   "lot": "E"
+  },
+  {
+   "id": "E103",
+   "bloc": 30,
+   "lignes": "269",
+   "module": "L",
+   "citation": "Tous ces textes parlent d'équipes humaines.",
+   "element": "Les textes cités portent sur des équipes humaines.",
+   "lot": "E"
+  },
+  {
+   "id": "E104",
+   "bloc": 30,
+   "lignes": "269",
+   "module": "J",
+   "citation": "C'est à toi de faire la traduction, et c'est justement ce que fait ta grille.",
+   "element": "La grille de l'utilisateur fait la traduction des équipes humaines vers les agents.",
+   "lot": "E"
+  },
+  {
+   "id": "E77",
+   "bloc": 30,
+   "lignes": "247",
+   "module": "M",
+   "citation": "soit on a réduit les dimensions, soit on a digressé.",
+   "element": "L'utilisateur se demande si la conversation a réduit les dimensions ou digressé.",
+   "lot": "E"
+  },
+  {
+   "id": "E78",
+   "bloc": 30,
+   "lignes": "247",
+   "module": "M",
+   "citation": "j'ai l'impression qu'on arrive à parler d'une chose spécifique, le contrat.",
+   "element": "Impression que la conversation converge vers le contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "E79",
+   "bloc": 30,
+   "lignes": "247",
+   "module": "M",
+   "citation": "Est-ce que la conversation a pris une orientation plutôt vers un livre",
+   "element": "Question : la conversation s'est-elle orientée vers un livre ?",
+   "lot": "E"
+  },
+  {
+   "id": "E80",
+   "bloc": 30,
+   "lignes": "247",
+   "module": "L",
+   "citation": "quel livre je devrais lire en priorité qui correspond à l'orientation la plus marquée de cette conversation.",
+   "element": "Demande d'un parcours de la conversation et d'un livre prioritaire.",
+   "lot": "E"
+  },
+  {
+   "id": "E81",
+   "bloc": 30,
+   "lignes": "251",
+   "module": "M",
+   "citation": "La conversation ne s'est pas resserrée sur un livre du tableau.",
+   "element": "La conversation n'a pas convergé vers un livre du tableau.",
+   "lot": "E"
+  },
+  {
+   "id": "E82",
+   "bloc": 30,
+   "lignes": "251",
+   "module": "M",
+   "citation": "on est partis de comment découper un système, et on a fini sur comment juger un travail fait par d'autres",
+   "element": "Glissement du découpage d'un système au jugement du travail d'autrui.",
+   "lot": "E"
+  },
+  {
+   "id": "E83",
+   "bloc": 30,
+   "lignes": "251",
+   "module": "M",
+   "citation": "C'est moi qui l'ai introduite en citant Bertrand Meyer.",
+   "element": "Contradiction : la conception par contrat vient de l'IA, pas de la première image.",
+   "lot": "E"
+  },
+  {
+   "id": "E84",
+   "bloc": 30,
+   "lignes": "251",
+   "module": "L",
+   "citation": "Aucun livre de ton tableau n'en parlait.",
+   "element": "Aucun livre du tableau initial ne traitait du contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "E85",
+   "bloc": 30,
+   "lignes": "255",
+   "module": "L",
+   "citation": "J'y ai ajouté Simon et Alexander comme vraies racines",
+   "element": "Étape 1, découpage : Simon et Alexander ajoutés comme racines.",
+   "lot": "E"
+  },
+  {
+   "id": "E86",
+   "bloc": 30,
+   "lignes": "255",
+   "module": "L",
+   "citation": "je t'ai déconseillé de commencer par Suh",
+   "element": "Rappel du conseil de ne pas commencer par Suh.",
+   "lot": "E"
+  },
+  {
+   "id": "E88",
+   "bloc": 30,
+   "lignes": "257",
+   "module": "J",
+   "citation": "la loi de Hyrum (une interface finit toujours par fuir)",
+   "element": "Rappel de la loi de Hyrum.",
+   "lot": "E"
+  },
+  {
+   "id": "E89",
+   "bloc": 30,
+   "lignes": "257",
+   "module": "J",
+   "citation": "conflits invisibles pour git, fusion une par une, jointures traitées en premier.",
+   "element": "Rappel du cas des trois agents en worktrees.",
+   "lot": "E"
+  },
+  {
+   "id": "E90",
+   "bloc": 30,
+   "lignes": "259",
+   "module": "P",
+   "citation": "La technique ne suffit pas sans les règles pour vivre ensemble",
+   "element": "Étape 3, philosophie de l'erreur : technique et règles de coexistence.",
+   "lot": "E"
+  },
+  {
+   "id": "E91",
+   "bloc": 30,
+   "lignes": "259",
+   "module": "P",
+   "citation": "l'industrie rend l'erreur gratuite grâce à un équipement",
+   "element": "Rappel : tests, intégration continue, feature flags.",
+   "lot": "E"
+  },
+  {
+   "id": "E92",
+   "bloc": 30,
+   "lignes": "261",
+   "module": "M",
+   "citation": "C'est là que le centre de gravité s'est déplacé et n'est plus revenu.",
+   "element": "Étape 4, jugement : le centre de gravité s'y est fixé.",
+   "lot": "E"
+  },
+  {
+   "id": "E93",
+   "bloc": 30,
+   "lignes": "261",
+   "module": "J",
+   "citation": "puis de ta distinction entre squelette, signes vitaux et chair.",
+   "element": "Rappel des trois couches, rapprochées de Boehm et de Bolton et Bach.",
+   "lot": "E"
+  },
+  {
+   "id": "E94",
+   "bloc": 30,
+   "lignes": "261",
+   "module": "M",
+   "citation": "On a terminé sur la grille contrat, livrable, verdict, avec l'ossification.",
+   "element": "Point d'arrivée : la grille et l'ossification.",
+   "lot": "E"
+  },
+  {
+   "id": "E95",
+   "bloc": 30,
+   "lignes": "263",
+   "module": "M",
+   "citation": "L'orientation la plus marquée est donc la vérification d'un travail produit sous contrat.",
+   "element": "Orientation dominante : vérifier un travail produit sous contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "E96",
+   "bloc": 30,
+   "lignes": "263",
+   "module": "L",
+   "citation": "C'est le seul livre qui couvre à la fois les étapes 2, 3 et 4",
+   "element": "Livre prioritaire : Software Engineering at Google, seul à couvrir les étapes 2 à 4.",
+   "lot": "E"
+  },
+  {
+   "id": "E97",
+   "bloc": 30,
+   "lignes": "263",
+   "module": "L",
+   "citation": "Il est en plus disponible gratuitement en ligne.",
+   "element": "Le livre est gratuit en ligne.",
+   "lot": "E"
+  },
+  {
+   "id": "E98",
+   "bloc": 30,
+   "lignes": "263",
+   "module": "L",
+   "citation": "prends les chapitres sur les tests, la revue de code et l'intégration continue.",
+   "element": "Lecture ciblée : tests, revue de code, intégration continue.",
+   "lot": "E"
+  },
+  {
+   "id": "E99",
+   "bloc": 30,
+   "lignes": "265",
+   "module": "L",
+   "citation": "Le livre fait plus de mille pages et il est daté sur le reste",
+   "element": "Object-Oriented Software Construction : volumineux et daté, lire seulement le chapitre sur le contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "A58",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "I",
+   "citation": "Je suis le producteur de l'intention.",
+   "element": "L'utilisateur est le producteur de l'intention.",
+   "lot": "A"
+  },
+  {
+   "id": "A59",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "I",
+   "citation": "je fais passer cette intention dans un protocole IA qui permet de désambiguiser cette intention et de formaliser une DOD",
+   "element": "Un protocole IA désambiguïse l'intention et la formalise en DoD.",
+   "lot": "A"
+  },
+  {
+   "id": "A60",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "I",
+   "citation": "Cette DOD finalisée, avec son contrat selon les modalités de Monsieur Meyer",
+   "element": "La DoD finalisée est accompagnée d'un contrat au sens de Meyer.",
+   "lot": "A"
+  },
+  {
+   "id": "A61",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "je la fais passer dans 3 instances Claude indépendantes qui ont une grille de 52 rôles dans l'IT",
+   "element": "La DoD passe dans 3 instances Claude indépendantes munies d'une grille de 52 rôles de l'IT.",
+   "lot": "A"
+  },
+  {
+   "id": "A62",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Est-ce que cette DOD peut être faite par ce rôle, ce rôle, ce rôle ?",
+   "element": "Chaque instance répond à la question : quels rôles peuvent réaliser cette DoD ?",
+   "lot": "A"
+  },
+  {
+   "id": "A63",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "on regroupe les 3 raisonnements et on essaye de produire une équipe de producteurs",
+   "element": "On regroupe les trois raisonnements pour composer une équipe de producteurs.",
+   "lot": "A"
+  },
+  {
+   "id": "A64",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "on aura besoin d'un data ingénieur, d'un front-end développeur et d'un expert CI",
+   "element": "Exemple d'équipe : un data ingénieur, un développeur front-end et un expert CI.",
+   "lot": "A"
+  },
+  {
+   "id": "A65",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "on envoie 3 nouvelles instances Claude différentes qui vont produire les contrats pour chacun des 3 rôles",
+   "element": "Trois nouvelles instances Claude rédigent un contrat Meyer pour chacun des trois rôles.",
+   "lot": "A"
+  },
+  {
+   "id": "A66",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "On essaye aussi de faire une boucle pour voir si on peut désambiguiser le contrat qui a été rédigé",
+   "element": "Une boucle cherche à désambiguïser davantage chaque contrat rédigé.",
+   "lot": "A"
+  },
+  {
+   "id": "A67",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Une fois que les contrats sont rédigés et déposés au bon endroit, on peut lancer les 3 producteurs",
+   "element": "Une fois les contrats déposés au bon endroit, on lance les trois producteurs.",
+   "lot": "A"
+  },
+  {
+   "id": "A68",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Une fois que les 3 producteurs ont terminé de travailler, on lance les juges, les tests",
+   "element": "Quand les producteurs ont fini, on lance les juges et les tests.",
+   "lot": "A"
+  },
+  {
+   "id": "A69",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "l'intégration du travail de tous vers une branche commune sans se marcher dessus",
+   "element": "Le travail de tous est ensuite intégré dans une branche commune sans qu'ils se marchent dessus.",
+   "lot": "A"
+  },
+  {
+   "id": "A70",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "en respectant les règles de la propriété et du respect, etc.",
+   "element": "L'intégration respecte les règles de propriété et de respect.",
+   "lot": "A"
+  },
+  {
+   "id": "A71",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "on voit si la feature qui vient d'être développée, elle est finalisée et on peut lui mettre un feature flag",
+   "element": "Si la fonctionnalité est finie, on lui met un feature flag (ordre que l'IA contestera).",
+   "lot": "A"
+  },
+  {
+   "id": "A72",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "S",
+   "citation": "ou bien elle a ouvert de nouveaux problèmes et il y a du retard qui prend",
+   "element": "Sinon, la fonctionnalité a ouvert de nouveaux problèmes et le retard s'accumule.",
+   "lot": "A"
+  },
+  {
+   "id": "A73",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "M",
+   "citation": "Qu'est-ce que tu penses déjà de ce que je viens de dire ?",
+   "element": "L'utilisateur demande l'avis de l'IA sur la chaîne proposée.",
+   "lot": "A"
+  },
+  {
+   "id": "D97",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "S",
+   "citation": "on aura besoin d'un data ingénieur, d'un front-end développeur et d'un expert CI.",
+   "element": "Exemple de composition d'équipe : trois rôles de producteurs.",
+   "lot": "D"
+  },
+  {
+   "id": "D98",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "S",
+   "citation": "ou bien elle a ouvert de nouveaux problèmes et il y a du retard qui prend, etc.",
+   "element": "L'utilisateur prévoit le cas où la fonctionnalité ouvre de nouveaux problèmes et prend du retard.",
+   "lot": "D"
+  },
+  {
+   "id": "E105",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "I",
+   "citation": "Je suis le producteur de l'intention.",
+   "element": "L'utilisateur se place comme producteur de l'intention.",
+   "lot": "E"
+  },
+  {
+   "id": "E106",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "I",
+   "citation": "je fais passer cette intention dans un protocole IA qui permet de désambiguiser cette intention et de formaliser une DOD.",
+   "element": "Un protocole IA désambiguïse l'intention et formalise une DoD.",
+   "lot": "E"
+  },
+  {
+   "id": "E107",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "J",
+   "citation": "Cette DOD finalisée, avec son contrat selon les modalités de Monsieur Meyer",
+   "element": "La DoD est accompagnée d'un contrat à la Meyer : passage de l'intention au travail.",
+   "lot": "E"
+  },
+  {
+   "id": "E108",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "je la fais passer dans 3 instances Claude indépendantes qui ont une grille de 52 rôles dans l'IT",
+   "element": "Trois instances indépendantes évaluent la DoD contre une grille de 52 rôles IT.",
+   "lot": "E"
+  },
+  {
+   "id": "E109",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Ensuite, on regroupe les 3 raisonnements et on essaye de produire une équipe de producteurs.",
+   "element": "Les trois raisonnements sont regroupés pour composer une équipe de producteurs.",
+   "lot": "E"
+  },
+  {
+   "id": "E110",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "on aura besoin d'un data ingénieur, d'un front-end développeur et d'un expert CI.",
+   "element": "Exemple d'équipe : data ingénieur, développeur front-end, expert CI.",
+   "lot": "E"
+  },
+  {
+   "id": "E111",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "J",
+   "citation": "on envoie 3 nouvelles instances Claude différentes qui vont produire les contrats pour chacun des 3 rôles",
+   "element": "Trois nouvelles instances rédigent un contrat par rôle.",
+   "lot": "E"
+  },
+  {
+   "id": "E112",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "On essaye aussi de faire une boucle pour voir si on peut désambiguiser le contrat qui a été rédigé.",
+   "element": "Boucle de désambiguïsation des contrats rédigés.",
+   "lot": "E"
+  },
+  {
+   "id": "E113",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Une fois que les contrats sont rédigés et déposés au bon endroit, on peut lancer les 3 producteurs.",
+   "element": "Les producteurs sont lancés une fois les contrats déposés.",
+   "lot": "E"
+  },
+  {
+   "id": "E114",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "Une fois que les 3 producteurs ont terminé de travailler, on lance les juges, les tests.",
+   "element": "Les juges et tests sont lancés après les producteurs.",
+   "lot": "E"
+  },
+  {
+   "id": "E115",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "J",
+   "citation": "l'intégration du travail de tous vers une branche commune sans se marcher dessus",
+   "element": "Intégration de tous les travaux vers une branche commune sans se marcher dessus.",
+   "lot": "E"
+  },
+  {
+   "id": "E116",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "P",
+   "citation": "en respectant les règles de la propriété et du respect",
+   "element": "Intégration dans le respect des règles de propriété.",
+   "lot": "E"
+  },
+  {
+   "id": "E117",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "J",
+   "citation": "on voit si la feature qui vient d'être développée, elle est finalisée et on peut lui mettre un feature flag",
+   "element": "L'utilisateur pose le flag sur une feature finalisée.",
+   "lot": "E"
+  },
+  {
+   "id": "E118",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "S",
+   "citation": "ou bien elle a ouvert de nouveaux problèmes et il y a du retard qui prend",
+   "element": "Sinon, de nouveaux problèmes et du retard apparaissent.",
+   "lot": "E"
+  },
+  {
+   "id": "E119",
+   "bloc": 31,
+   "lignes": "273",
+   "module": "M",
+   "citation": "Qu'est-ce que tu penses déjà de ce que je viens de dire",
+   "element": "L'utilisateur demande l'avis de l'IA sur sa chaîne.",
+   "lot": "E"
+  },
+  {
+   "id": "C158",
+   "bloc": 32,
+   "lignes": "277",
+   "module": "P",
+   "citation": "Ta chaîne reprend presque tout ce qu'on a vu, dans un ordre globalement juste.",
+   "element": "La chaîne proposée reprend presque tout ce qui a été vu, dans un ordre globalement juste.",
+   "lot": "C"
+  },
+  {
+   "id": "C159",
+   "bloc": 32,
+   "lignes": "277",
+   "module": "P",
+   "citation": "Mais elle a un défaut de structure, à l'étape des rôles, et trois défauts d'ordre.",
+   "element": "Elle a un défaut de structure à l'étape des rôles et trois défauts d'ordre.",
+   "lot": "C"
+  },
+  {
+   "id": "C160",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "découper par rôle, c'est découper par compétence, pas par jointure",
+   "element": "Défaut principal : découper par rôle, c'est découper par compétence, pas par jointure.",
+   "lot": "C"
+  },
+  {
+   "id": "C161",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "Les métiers existent chez les humains parce qu'apprendre coûte cher : on se spécialise.",
+   "element": "Les métiers existent chez les humains parce qu'apprendre coûte cher ; un agent Claude n'a pas ce coût.",
+   "lot": "C"
+  },
+  {
+   "id": "C162",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "Ton data ingénieur et ton développeur front-end sont le même modèle avec deux consignes différentes.",
+   "element": "Le data ingénieur et le développeur front-end sont le même modèle avec deux consignes.",
+   "lot": "C"
+  },
+  {
+   "id": "C163",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "tu importes la loi de Conway sans en avoir besoin",
+   "element": "Partir des rôles importe inutilement la loi de Conway.",
+   "lot": "C"
+  },
+  {
+   "id": "C164",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "tes contrats vont suivre les métiers au lieu de suivre l'architecture",
+   "element": "Les contrats suivraient les métiers au lieu de suivre l'architecture.",
+   "lot": "C"
+  },
+  {
+   "id": "C165",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "Le front attend l'API du data ingénieur, et l'expert CI touche aux deux.",
+   "element": "Une fonctionnalité découpée par métier traverse les couches et fabrique des jointures.",
+   "lot": "C"
+  },
+  {
+   "id": "C166",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "découper la DoD par périmètre d'écriture, donc par module, puis attacher à chaque contrat le rôle qui convient",
+   "element": "Ordre inverse proposé : découper la DoD par périmètre d'écriture (module), puis attacher un rôle à chaque contrat.",
+   "lot": "C"
+  },
+  {
+   "id": "C167",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "P",
+   "citation": "Le rôle devient un détail du contrat, pas son origine.",
+   "element": "Le rôle devient un détail du contrat, pas son origine.",
+   "lot": "C"
+  },
+  {
+   "id": "C168",
+   "bloc": 32,
+   "lignes": "281",
+   "module": "P",
+   "citation": "Trois instances du même modèle ne sont pas trois avis indépendants.",
+   "element": "Trois instances du même modèle ne donnent pas trois avis indépendants.",
+   "lot": "C"
+  },
+  {
+   "id": "C169",
+   "bloc": 32,
+   "lignes": "281",
+   "module": "P",
+   "citation": "Elles ont les mêmes poids, donc les mêmes biais.",
+   "element": "Mêmes poids, donc mêmes biais.",
+   "lot": "C"
+  },
+  {
+   "id": "C170",
+   "bloc": 32,
+   "lignes": "281",
+   "module": "P",
+   "citation": "Voter réduit le hasard d'une réponse, pas l'erreur systématique.",
+   "element": "Le vote réduit le hasard, pas l'erreur systématique.",
+   "lot": "C"
+  },
+  {
+   "id": "C171",
+   "bloc": 32,
+   "lignes": "281",
+   "module": "P",
+   "citation": "une instance cherche le minimum de rôles, une autre les risques, une autre les jointures",
+   "element": "Pour de la vraie diversité, varier les angles : minimum de rôles, risques, jointures.",
+   "lot": "C"
+  },
+  {
+   "id": "C172",
+   "bloc": 32,
+   "lignes": "281",
+   "module": "P",
+   "citation": "Ou utilise des modèles différents.",
+   "element": "Autre option : utiliser des modèles différents.",
+   "lot": "C"
+  },
+  {
+   "id": "E120",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "J",
+   "citation": "Tu fabriques des jointures.",
+   "element": "Découper par rôle fabrique des jointures.",
+   "lot": "E"
+  },
+  {
+   "id": "E121",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "J",
+   "citation": "découper la DoD par périmètre d'écriture, donc par module, puis attacher à chaque contrat le rôle qui convient.",
+   "element": "Ordre inverse : découper par périmètre d'écriture puis attacher un rôle.",
+   "lot": "E"
+  },
+  {
+   "id": "E122",
+   "bloc": 32,
+   "lignes": "279",
+   "module": "J",
+   "citation": "Le rôle devient un détail du contrat, pas son origine.",
+   "element": "Le rôle est un détail du contrat, pas son origine.",
+   "lot": "E"
+  },
+  {
+   "id": "C173",
+   "bloc": 33,
+   "lignes": "285",
+   "module": "P",
+   "citation": "l'interface entre eux (le format des données, l'API) doit être fixée avant eux, dans un contrat à part",
+   "element": "Défaut d'ordre : il manque le contrat de la jointure, à fixer avant les producteurs parallèles.",
+   "lot": "C"
+  },
+  {
+   "id": "C174",
+   "bloc": 33,
+   "lignes": "285",
+   "module": "P",
+   "citation": "Chez Meyer, l'interface est justement le contrat.",
+   "element": "Chez Meyer, l'interface est justement le contrat.",
+   "lot": "C"
+  },
+  {
+   "id": "C175",
+   "bloc": 33,
+   "lignes": "286",
+   "module": "P",
+   "citation": "Les critères des juges doivent exister avant que les producteurs commencent.",
+   "element": "Défaut d'ordre : les critères des juges doivent exister avant le travail des producteurs.",
+   "lot": "C"
+  },
+  {
+   "id": "C176",
+   "bloc": 33,
+   "lignes": "286",
+   "module": "P",
+   "citation": "leurs tests doivent être tirés de la DoD au moment où tu rédiges les contrats",
+   "element": "L'exécution des juges vient après, mais leurs tests sont tirés de la DoD lors de la rédaction des contrats.",
+   "lot": "C"
+  },
+  {
+   "id": "C177",
+   "bloc": 33,
+   "lignes": "287",
+   "module": "P",
+   "citation": "Le feature flag est à l'envers.",
+   "element": "Défaut d'ordre : l'utilisateur pose le feature flag à l'envers, une fois la fonctionnalité finie.",
+   "lot": "C"
+  },
+  {
+   "id": "C178",
+   "bloc": 33,
+   "lignes": "287",
+   "module": "P",
+   "citation": "le code entre dans la branche commune éteint dès le premier jour, même inachevé",
+   "element": "Le code entre éteint dans la branche commune dès le premier jour, même inachevé.",
+   "lot": "C"
+  },
+  {
+   "id": "C179",
+   "bloc": 33,
+   "lignes": "287",
+   "module": "P",
+   "citation": "Quand c'est fini, on allume, puis on retire le flag.",
+   "element": "Une fois fini, on allume puis on retire le flag.",
+   "lot": "C"
+  },
+  {
+   "id": "C180",
+   "bloc": 33,
+   "lignes": "287",
+   "module": "P",
+   "citation": "S'il y a des problèmes, il reste éteint pendant que tu corriges, et main reste sain.",
+   "element": "En cas de problème, le flag reste éteint pendant la correction et main reste sain.",
+   "lot": "C"
+  },
+  {
+   "id": "C181",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "P",
+   "citation": "Ta boucle de désambiguïsation des contrats a besoin d'une condition d'arrêt, qui relève du squelette",
+   "element": "La boucle de désambiguïsation des contrats a besoin d'une condition d'arrêt de squelette, sinon elle tourne indéfiniment.",
+   "lot": "C"
+  },
+  {
+   "id": "C182",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "P",
+   "citation": "plus aucune question ouverte, tous les champs remplis, et un nombre maximum de tours",
+   "element": "Conditions d'arrêt : plus de question ouverte, tous les champs remplis, nombre maximum de tours.",
+   "lot": "C"
+  },
+  {
+   "id": "C183",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "ta chaîne mobilise une douzaine d'instances, même pour un petit ticket",
+   "element": "Point d'économie : la chaîne mobilise une douzaine d'instances même pour un petit ticket.",
+   "lot": "C"
+  },
+  {
+   "id": "C184",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "P",
+   "citation": "Prévois une voie courte, avec un seul contrat et un seul producteur quand la DoD ne touche qu'un module.",
+   "element": "Voie courte : un seul contrat et un seul producteur quand la DoD ne touche qu'un module.",
+   "lot": "C"
+  },
+  {
+   "id": "C185",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "P",
+   "citation": "Garde le circuit complet pour celles qui traversent plusieurs modules.",
+   "element": "Le circuit complet est réservé aux DoD qui traversent plusieurs modules.",
+   "lot": "C"
+  },
+  {
+   "id": "C186",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "Tes signes vitaux te diront où mettre le seuil.",
+   "element": "Les signes vitaux indiqueront où placer le seuil entre voie courte et circuit complet.",
+   "lot": "C"
+  },
+  {
+   "id": "D100",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "plus aucune question ouverte, tous les champs remplis, et un nombre maximum de tours.",
+   "element": "Critères d'arrêt : plus de question ouverte, champs remplis, nombre maximum de tours.",
+   "lot": "D"
+  },
+  {
+   "id": "D101",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "ta chaîne mobilise une douzaine d'instances, même pour un petit ticket.",
+   "element": "Coût : la chaîne mobilise une douzaine d'instances, même pour un petit ticket.",
+   "lot": "D"
+  },
+  {
+   "id": "D103",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "Tes signes vitaux te diront où mettre le seuil.",
+   "element": "Les signes vitaux fixent le seuil entre voie courte et circuit complet.",
+   "lot": "D"
+  },
+  {
+   "id": "D99",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "Ta boucle de désambiguïsation des contrats a besoin d'une condition d'arrêt, qui relève du squelette",
+   "element": "La boucle de désambiguïsation a besoin d'une condition d'arrêt mécanique.",
+   "lot": "D"
+  },
+  {
+   "id": "E123",
+   "bloc": 33,
+   "lignes": "285",
+   "module": "J",
+   "citation": "Si deux producteurs travaillent en parallèle, l'interface entre eux (le format des données, l'API) doit être fixée avant eux, dans un contrat à part.",
+   "element": "Il manque le contrat de jointure, fixé avant les producteurs.",
+   "lot": "E"
+  },
+  {
+   "id": "E124",
+   "bloc": 33,
+   "lignes": "285",
+   "module": "J",
+   "citation": "Chez Meyer, l'interface est justement le contrat.",
+   "element": "Chez Meyer, l'interface est le contrat.",
+   "lot": "E"
+  },
+  {
+   "id": "E125",
+   "bloc": 33,
+   "lignes": "287",
+   "module": "J",
+   "citation": "le code entre dans la branche commune éteint dès le premier jour, même inachevé.",
+   "element": "Correction : le flag se pose dès le premier jour, pas à la fin.",
+   "lot": "E"
+  },
+  {
+   "id": "E126",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "S",
+   "citation": "Prévois une voie courte, avec un seul contrat et un seul producteur quand la DoD ne touche qu'un module.",
+   "element": "Voie courte quand la DoD ne touche qu'un module.",
+   "lot": "E"
+  },
+  {
+   "id": "E127",
+   "bloc": 33,
+   "lignes": "289",
+   "module": "J",
+   "citation": "Garde le circuit complet pour celles qui traversent plusieurs modules.",
+   "element": "Circuit complet réservé aux DoD qui traversent plusieurs modules.",
+   "lot": "E"
+  },
+  {
+   "id": "A74",
+   "bloc": 34,
+   "lignes": "293",
+   "module": "I",
+   "citation": "Tu formules l'intention, l'IA la désambiguïse, et tu valides toi-même la DoD",
+   "element": "Étape 1 corrigée : l'utilisateur formule l'intention, l'IA la désambiguïse, l'utilisateur valide la DoD.",
+   "lot": "A"
+  },
+  {
+   "id": "A75",
+   "bloc": 34,
+   "lignes": "293",
+   "module": "I",
+   "citation": "et tu valides toi-même la DoD : c'est la chair.",
+   "element": "La validation de la DoD par l'utilisateur relève de la chair.",
+   "lot": "A"
+  },
+  {
+   "id": "A76",
+   "bloc": 34,
+   "lignes": "294",
+   "module": "J",
+   "citation": "On découpe la DoD par périmètre d'écriture, avec les jointures identifiées.",
+   "element": "Étape 2 : découper la DoD par périmètre d'écriture et identifier les jointures.",
+   "lot": "A"
+  },
+  {
+   "id": "A77",
+   "bloc": 34,
+   "lignes": "295",
+   "module": "J",
+   "citation": "On rédige le contrat de chaque jointure et les critères des juges",
+   "element": "Étape 3 : rédiger d'abord le contrat de chaque jointure et les critères des juges.",
+   "lot": "A"
+  },
+  {
+   "id": "A78",
+   "bloc": 34,
+   "lignes": "295",
+   "module": "P",
+   "citation": "puis les contrats des producteurs, avec un rôle attaché à chacun.",
+   "element": "Puis rédiger les contrats des producteurs, chacun avec un rôle attaché.",
+   "lot": "A"
+  },
+  {
+   "id": "A79",
+   "bloc": 34,
+   "lignes": "296",
+   "module": "P",
+   "citation": "Les producteurs travaillent en parallèle.",
+   "element": "Étape 4 : les producteurs travaillent en parallèle.",
+   "lot": "A"
+  },
+  {
+   "id": "A80",
+   "bloc": 34,
+   "lignes": "297",
+   "module": "P",
+   "citation": "Les juges exécutent les tests et rendent leur verdict.",
+   "element": "Étape 5 : les juges exécutent les tests et rendent leur verdict.",
+   "lot": "A"
+  },
+  {
+   "id": "A81",
+   "bloc": 34,
+   "lignes": "298",
+   "module": "P",
+   "citation": "On fusionne une branche à la fois, derrière un flag éteint.",
+   "element": "Étape 6 : fusionner une branche à la fois, derrière un flag éteint.",
+   "lot": "A"
+  },
+  {
+   "id": "A82",
+   "bloc": 34,
+   "lignes": "299",
+   "module": "S",
+   "citation": "On allume le flag, ou on ouvre de nouveaux tickets.",
+   "element": "Étape 7 : allumer le flag ou ouvrir de nouveaux tickets.",
+   "lot": "A"
+  },
+  {
+   "id": "D104",
+   "bloc": 34,
+   "lignes": "299",
+   "module": "S",
+   "citation": "On allume le flag, ou on ouvre de nouveaux tickets.",
+   "element": "Fin de la chaîne : allumer le flag ou ouvrir de nouveaux tickets.",
+   "lot": "D"
+  },
+  {
+   "id": "E128",
+   "bloc": 34,
+   "lignes": "293",
+   "module": "I",
+   "citation": "Tu formules l'intention, l'IA la désambiguïse, et tu valides toi-même la DoD",
+   "element": "Étape 1 : intention formulée, désambiguïsée, DoD validée par l'humain (chair).",
+   "lot": "E"
+  },
+  {
+   "id": "E129",
+   "bloc": 34,
+   "lignes": "294",
+   "module": "J",
+   "citation": "On découpe la DoD par périmètre d'écriture, avec les jointures identifiées.",
+   "element": "Étape 2 : découpage par périmètre d'écriture, jointures identifiées.",
+   "lot": "E"
+  },
+  {
+   "id": "E130",
+   "bloc": 34,
+   "lignes": "295",
+   "module": "J",
+   "citation": "On rédige le contrat de chaque jointure et les critères des juges",
+   "element": "Étape 3a : contrats de jointure et critères des juges d'abord.",
+   "lot": "E"
+  },
+  {
+   "id": "E131",
+   "bloc": 34,
+   "lignes": "295",
+   "module": "P",
+   "citation": "puis les contrats des producteurs, avec un rôle attaché à chacun.",
+   "element": "Étape 3b : contrats des producteurs avec rôle attaché.",
+   "lot": "E"
+  },
+  {
+   "id": "E132",
+   "bloc": 34,
+   "lignes": "296",
+   "module": "P",
+   "citation": "Les producteurs travaillent en parallèle.",
+   "element": "Étape 4 : production en parallèle.",
+   "lot": "E"
+  },
+  {
+   "id": "E133",
+   "bloc": 34,
+   "lignes": "297",
+   "module": "P",
+   "citation": "Les juges exécutent les tests et rendent leur verdict.",
+   "element": "Étape 5 : les juges exécutent et rendent leur verdict.",
+   "lot": "E"
+  },
+  {
+   "id": "E134",
+   "bloc": 34,
+   "lignes": "298",
+   "module": "J",
+   "citation": "On fusionne une branche à la fois, derrière un flag éteint.",
+   "element": "Étape 6 : fusion une par une derrière un flag éteint.",
+   "lot": "E"
+  },
+  {
+   "id": "E135",
+   "bloc": 34,
+   "lignes": "299",
+   "module": "J",
+   "citation": "On allume le flag, ou on ouvre de nouveaux tickets.",
+   "element": "Étape 7 : allumer le flag ou renvoyer de nouveaux tickets au pilotage.",
+   "lot": "E"
+  }
+ ],
+ "desaccords": [
+  {
+   "id": "A14",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "J",
+   "citation": "donc des sous-dossiers créés, ainsi de suite",
+   "element": "Les attributs essentiels donnent des sous-dossiers : l'arbre de l'intention devient l'arbre des dossiers.",
+   "lot": "A",
+   "v1": {
+    "id": "A14",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "A14",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La ligne parle de sous-dossiers impliqués par les attributs, pas d'un « arbre de l'intention » qui deviendrait l'arbre des dossiers."
+   }
+  },
+  {
+   "id": "A27",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "L",
+   "citation": "J'ai compris que c'est la discipline qui permet de travailler sur ces repositories",
+   "element": "L'utilisateur trouve la discipline fascinante et comprend qu'elle sert à travailler sur ces dépôts.",
+   "lot": "A",
+   "v1": {
+    "id": "A27",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "A27",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation ne dit rien de la fascination affirmée par l'élément."
+   }
+  },
+  {
+   "id": "C46",
+   "bloc": 19,
+   "lignes": "121",
+   "module": "P",
+   "citation": "À l'échelle d'agents qui se passent des contrats, le cadre juste est la",
+   "element": "Pour des agents qui se passent des contrats, le cadre juste est la conception par contrat de Bertrand Meyer.",
+   "lot": "C",
+   "v1": {
+    "id": "C46",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "C46",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation s'arrête avant « conception par contrat » et Meyer, qui sont le contenu de l'élément."
+   }
+  },
+  {
+   "id": "C145",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "P",
+   "citation": "Ton intuition sur les erreurs répétées a un nom tout trouvé dans ta métaphore",
+   "element": "Le mouvement des erreurs répétées vers les contrôles s'appelle l'ossification.",
+   "lot": "C",
+   "v1": {
+    "id": "C145",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "C145",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation n'inclut pas le mot « ossification », qui est l'information affirmée par l'élément."
+   }
+  },
+  {
+   "id": "D52",
+   "bloc": 28,
+   "lignes": "223",
+   "module": "S",
+   "citation": "Ton intuition sur les erreurs répétées a un nom tout trouvé dans ta métaphore",
+   "element": "L'intuition de l'utilisateur sur les erreurs répétées reçoit un nom tiré de sa métaphore : l'ossification.",
+   "lot": "D",
+   "v1": {
+    "id": "D52",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "D52",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation n'inclut pas le mot « ossification », que l'élément affirme."
+   }
+  },
+  {
+   "id": "E1",
+   "bloc": 2,
+   "lignes": "20",
+   "module": "J",
+   "citation": "les fichiers qui changent toujours ensemble sont liés, même si le code ne le dit pas",
+   "element": "Le couplage caché entre modules se lit dans l'historique git : des fichiers qui changent ensemble révèlent une jointure non déclarée.",
+   "lot": "E",
+   "v1": {
+    "id": "E1",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E1",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La ligne parle de fichiers liés, pas d'une jointure non déclarée entre modules."
+   }
+  },
+  {
+   "id": "E4",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "S",
+   "citation": "La deuxième brique, c'est le pilotage des tickets où j'essaye de recréer la méthode de management qu'on appelle Scrum.",
+   "element": "Le pilotage des tickets (Scrum) est présenté comme une brique distincte, à joindre aux deux autres.",
+   "lot": "E",
+   "v1": {
+    "id": "E4",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E4",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation ne dit pas que cette brique est « à joindre aux deux autres »."
+   }
+  },
+  {
+   "id": "E5",
+   "bloc": 4,
+   "lignes": "32",
+   "module": "J",
+   "citation": "Selon la théorie de la mesure et les partitions, ces trois briques forment le tout du projet.",
+   "element": "L'utilisateur pose que les trois briques forment une partition du tout, ce qui pose la question de leurs jointures.",
+   "lot": "E",
+   "v1": {
+    "id": "E5",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E5",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La question des jointures est ajoutée, la citation ne la pose pas."
+   }
+  },
+  {
+   "id": "E32",
+   "bloc": 20,
+   "lignes": "137",
+   "module": "J",
+   "citation": "On n'élève jamais trois murs séparément en espérant qu'ils se raccordent à la fin.",
+   "element": "Image du maçon : les angles sont les jointures, montés en premier.",
+   "lot": "E",
+   "v1": {
+    "id": "E32",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E32",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation ne mentionne ni les angles ni leur montage en premier."
+   }
+  },
+  {
+   "id": "E67",
+   "bloc": 27,
+   "lignes": "221",
+   "module": "S",
+   "citation": "La question clé de ta base de données est donc, pour chaque échec",
+   "element": "Pour chaque échec, marquer la faute : contrat, producteur ou juge.",
+   "lot": "E",
+   "v1": {
+    "id": "E67",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E67",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation s'arrête avant l'attribution de la faute au contrat, au producteur ou au juge."
+   }
+  },
+  {
+   "id": "E87",
+   "bloc": 30,
+   "lignes": "257",
+   "module": "J",
+   "citation": "Ton schéma de branches imbriquées a fait apparaître la notion de",
+   "element": "Étape 2, intégration : apparition de la notion de jointure.",
+   "lot": "E",
+   "v1": {
+    "id": "E87",
+    "fidele": true,
+    "module_ok": true,
+    "motif": ""
+   },
+   "v2": {
+    "id": "E87",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La citation s'arrête avant le mot « jointure », qui est le contenu de l'élément."
+   }
+  }
+ ],
+ "rejets": [
+  {
+   "id": "E31",
+   "bloc": 18,
+   "lignes": "119",
+   "module": "J",
+   "citation": "la fusion du code, le tri du backlog et la rédaction du prochain contrat.",
+   "element": "Le fan in mélange trois métiers qui relèvent de modules différents : fusion, tri du backlog, prochain contrat.",
+   "lot": "E",
+   "v1": {
+    "id": "E31",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "Le texte dit seulement que le fan in mélange trois métiers ; l'affirmation qu'ils relèvent de modules différents est une interprétation ajoutée."
+   },
+   "v2": {
+    "id": "E31",
+    "fidele": false,
+    "module_ok": true,
+    "motif": "La ligne ne dit pas que les trois métiers relèvent de modules différents."
+   }
+  }
+ ],
+ "citations_introuvables": [],
+ "manques": [
+  [
+   {
+    "bloc": 25,
+    "lignes": "193",
+    "module": "M",
+    "citation": "J'en ai appris beaucoup grâce à cette conversation",
+    "element": "L'utilisateur fait le bilan de ce que la conversation lui a appris avant de lancer sa nouvelle question."
+   },
+   {
+    "bloc": 30,
+    "lignes": "247",
+    "module": "M",
+    "citation": "Il me semble que dans la première image de la conversation, cela a été mentionné par un livre.",
+    "element": "L'utilisateur croit que le contrat venait d'un livre de la première image (croyance que l'IA corrige ensuite)."
+   },
+   {
+    "bloc": 30,
+    "lignes": "255",
+    "module": "L",
+    "citation": "Ta capture listait les disciplines de la modularité : Parnas, couplage et cohésion, Suh, Conway, Evans.",
+    "element": "Contenu de la capture de départ : Parnas, couplage et cohésion, Suh, Conway et Evans."
+   },
+   {
+    "bloc": 30,
+    "lignes": "263",
+    "module": "L",
+    "citation": "tronc commun, loi de Hyrum, propriété du code, revue, tests, intégration continue et changements à grande échelle",
+    "element": "Software Engineering at Google figurait déjà dans le tableau et couvre le tronc commun, la loi de Hyrum, la propriété du code, la revue, les tests, l'intégration continue et les changements à grande échelle."
+   }
+  ],
+  [
+   {
+    "bloc": 30,
+    "lignes": "255",
+    "module": "L",
+    "citation": "Ta capture listait les disciplines de la modularité : Parnas, couplage et cohésion, Suh, Conway, Evans.",
+    "element": "La capture de départ listait les disciplines de la modularité, dont le couplage et la cohésion, absents de toutes les listes."
+   }
+  ]
+ ],
+ "absences": [
+  {
+   "sujet": "Mesure de la valeur apportée",
+   "pourquoi": "La conversation ne définit aucun indicateur de valeur (valeur métier, impact, priorisation par la valeur) : elle mesure seulement les rejets, les reprises et les accords."
+  },
+  {
+   "sujet": "Décomposition du temps",
+   "pourquoi": "Aucun suivi du temps passé par tâche, par rôle ou par couche, ni aucune répartition du temps de l'humain, n'est proposé ; seule la capacité de relecture est citée comme goulot."
+  },
+  {
+   "sujet": "Estimation et vélocité",
+   "pourquoi": "Rien sur l'estimation des tickets, les story points, la vélocité ou la capacité d'un sprint."
+  },
+  {
+   "sujet": "Rituels Scrum",
+   "pourquoi": "La brique Scrum est nommée, mais la planification de sprint, la revue, la rétrospective et la priorisation du backlog ne sont jamais traitées."
+  },
+  {
+   "sujet": "Comptage des tâches réalisées",
+   "pourquoi": "Aucun indicateur de débit (nombre de tickets livrés par jour ou par sprint) ni de limite de travail en cours n'est discuté."
+  },
+  {
+   "sujet": "Budget de calcul des agents",
+   "pourquoi": "Le coût d'une douzaine d'instances est évoqué, mais sans mesure ni budget (jetons, argent, durée d'exécution)."
+  }
+ ]
+}

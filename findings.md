@@ -150,3 +150,8 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Un schéma qui range au même rang une brique (lancement, ticket) et un motif transversal (apprentissage) fusionne deux axes ; la troisième brique réelle était le pilotage Scrum. Tester l'orthogonalité avant de dessiner des boucles.
 - Les règles d'un système ne seront jamais complètes ; la liste de ses relais, si. Un registre d'écarts « écrit avant » se construit sur les relais (ce que le pilote saute, fuite attendue), pas sur les règles.
 - Compactage automatique à 234 872 tokens sans que l'utilisateur le voie : le chiffre se retrouve dans le `.jsonl` de la session (`compact_boundary`, `preTokens`).
+
+### Séance AC (2026-12-08) : conversation du jogging, décomposition à l'aveugle
+- Un sommaire découpé par tour de parole cache les sujets : 5 blocs pour 34 sujets. Couper par sujet, avec la transition : c'est ce qui dimensionne les producteurs.
+- Une décomposition faite par une seule instance oublie : 10 oublis trouvés par 5 producteurs et 2 juges dans une liste de 14 surprises présentée comme complète. Dire « une passe » tant qu'aucune vérification n'a eu lieu.
+- Coût d'atelier sous-estimé de moitié (3 $ annoncés, 6,62 $ réels) : un juge qui lit 5 listes et toute la conversation coûte environ 1,8 $ en Opus. Estimer chaque agent à partir de la taille de son entrée.
