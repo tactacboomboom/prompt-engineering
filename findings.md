@@ -163,3 +163,10 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Un compte annoncé de tête était faux (51 tags de concepts au lieu de 41) : le compte attendu écrit dans le script l'a arrêté. Mettre le chiffre annoncé à l'utilisateur dans un garde-fou du script.
 - Chaque marche validée (périmètre, tags, atelier) a éloigné du tour pilote sans que l'IA le dise ; c'est l'utilisateur qui l'a vu. À chaque nouvelle marche, redire la distance au but de fond.
 - Un micro but recopié mot pour mot peut contenir un chemin ou un dépôt privés : le garder en local (`.git/info/exclude`) plutôt que le modifier ; choix de l'utilisateur.
+
+### Séance AF (2026-12-08) : système v2, vault et travaux
+- Le vault, exclu en AE (rangé côté « tête »), contenait l'essentiel : 9 des 10 notions « absentes » de la vision étaient des tags du vault. Avant de fixer un périmètre, demander où l'utilisateur a rangé ses connaissances.
+- Cadrage trop long avant le premier lancement (porte, contrôles, coût en plusieurs messages) : l'utilisateur a perdu patience. Quand le coût est déjà accepté, enchaîner porte + contrôles en un message, puis lancer.
+- L'utilisateur lit des schémas, pas des paragraphes (« explique sans mots ») : résultat en grille de symboles d'abord, détail dans un fichier.
+- Lancer en parallèle (4 agents à la fois, sorties écrites par Python avec chemins absolus) n'a perdu aucune sortie : 33 agents, 0 échec de forme. Le problème de X venait du `&` du shell, pas du parallélisme.
+- Le but réel (« renforcer ma vision ou montrer où je me suis trompé ») n'est apparu qu'en cours de séance ; la première chaîne ne cherchait que les renforts. Demander « renforcer, corriger, ou les deux ? » avant de lancer une comparaison.
