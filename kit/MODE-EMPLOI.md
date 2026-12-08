@@ -30,6 +30,7 @@ Si une réponse est non, l'agent recoupe un but plus petit. Je valide le texte f
 ## 4. Atelier : faire le travail
 - Par défaut, on prend la solution la plus simple : l'agent travaille seul, dans la séance.
 - On passe à l'atelier (dépôt privé `atelier`) seulement si le travail demande plusieurs agents ou un jugement indépendant. L'atelier, c'est un contrat (`contrat.json`) qui décrit des étapes, puis des agents neufs qui écrivent chacun dans leur propre dossier de sortie. Le lanceur vérifie chaque sortie et arrête tout au premier échec. Le travail est ensuite jugé par **2 juges neufs** qui ne voient pas ce que le producteur dit de son propre travail.
+- En mode atelier, avant de lancer des agents, l'agent répond à `controles.md` : son équipe, sa stratégie, chaque contrôle (forme ou sens, comparé à quoi) et l'erreur qui passerait en cascade. Je valide sa réponse.
 - Avant de lancer des agents, l'agent annonce leur nombre et leur coût, et il attend mon accord.
 - Pour isoler les agents, on lance l'atelier depuis un dossier sans espace dans le chemin et hors de mes projets.
 
