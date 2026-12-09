@@ -29,8 +29,11 @@ Kernel d'entrée : `seances/AI-briser-les-barrieres/kernel-AJ.md`. Go de l'utili
 | 7 Juges | Le résidu passe de 0 à 36 : chaque décision crée de nouveaux termes. « Résidu ≤ tour précédent » compare les termes de la v0 à ceux de la v1, donc deux objets différents. Le bouton n'est franchi que par le statut « non tranché, renvoyé au PRD », posé par Claude. | critère mal défini |
 | 8 Mesure | Les 7 champs sont proposés par Claude et validés par l'utilisateur : l'étape humaine devient une validation. « Commit antérieur à toute mesure » : commit fait à la clôture. | rôle humain réduit |
 
+**Faite ou franchie ?** Les 8 étapes sont *faites* (chacune a sa sortie). Les boutons 5 et 7 ne sont *pas franchis à la lettre* : dans le vrai SaaS, on serait restés bloqués à l'étape 5. On a continué pour tester la suite, d'où « contourné ». Utilisateur : « C'est pile ça que je veux faire apparaître dans un premier tour du squelette. »
+Pour les franchir pour de vrai : étape 5, l'utilisateur confirme ou change les 14 choix de Claude ; étape 7, revoir la règle du bouton, ou renvoyer les 36 malentendus à l'étape 5.
+
 ## Coût réel
-5 agents, 0,41 $ (plafond : 3 $). Journal : `projet/registres/appels-agent.jsonl`.
+5 agents, 0,41 $ (plafond : 3 $) ; 2 juges de séance, 0,48 $ ; session 3,21 $. Total 4,10 $. Journal : `projet/registres/appels-agent.jsonl`.
 
 ## DoD
 1. Oui : chaque étape de 1 à 8 a sa sortie dans `projet/` (`horizon/` : brut, v0, matrice, décisions, résidus, v1, jugement, contrat).

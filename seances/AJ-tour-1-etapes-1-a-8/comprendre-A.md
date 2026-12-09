@@ -50,6 +50,12 @@ Squelette = la forme de l'étape, la même pour tous les projets. Chair = ce que
 
 ---
 
+## Fait ou franchi ?
+Une étape **faite** = le travail existe. Une étape **franchie** = le contrôle à la sortie a dit « ok ».
+Les 8 étapes sont faites. Les étapes 5 et 7 ne sont pas franchies : le travail est là, mais le contrôle a dit « non ». On est passés quand même, pour voir la suite : c'est ce qu'un premier tour doit faire apparaître.
+- 5 : le contrôle voulait que *chaque* choix vienne de toi ; 14 sur 17 venaient de moi.
+- 7 : le contrôle voulait que les malentendus ne remontent pas ; ils sont passés de 0 à 36.
+
 ## Ce qu'il faut retenir en une ligne
 La partie A sert à **transformer ta phrase en une commande sans malentendu, avec sa façon de juger**. Tout le squelette marche tout seul ; les deux seules étapes qui ont besoin de toi, c'est **5 (le sens)** et **8 (la mesure)**.
 
