@@ -177,3 +177,12 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - L'utilisateur a dit « on fait ce que tu as dit » ; Claude a préparé une séance suivante au lieu de faire le travail. Quand le plan est validé, l'exécuter dans la séance en cours.
 - `/repo-audit` répond à « adopter cet outil ? », pas à « comment l'outil traite tel cas ? ». Pour la seconde question : clone superficiel + recherche dans le code, avec fichier et ligne.
 - Sur un projet test du système, l'utilisateur ne veut pas apprendre le domaine : Claude tranche les questions de domaine sur sources, et ne pose que des questions sur le système.
+
+### Séance AJ (2026-12-09) : tour 1, partie A (étapes 1 à 8)
+- Les étapes humaines du SaaS (5 trancher, 8 mesure) ont été remplies par Claude puis validées par l'utilisateur : le bouton 5 (« provenance = humain ») contredit la consigne « Claude tranche le domaine ». L'utilisateur : « les fuites viennent de moi […] je ne tranche pas sur "la chair" ».
+- La règle « aucun mot sans décision, rien de perdu » (étape 6) produit une concaténation : v1 de 260 mots, fidèle et illisible.
+- Le bouton 7 (« résidu ≤ tour précédent ») compare les termes de v0 à ceux de v1 : 0 → 36, il ne peut passer que par « non tranché ». Critère à redéfinir sur le même objet.
+- Oubli vu par l'utilisateur : l'étape 8 fixe un seuil sans test de mesure ni table qui garde chaque mesure (borner et tracer). Séparer les tests mécaniques (oui/non) et les tests de mesure (alimentent une base).
+- On ne prouve pas l'absence d'oubli (Dijkstra : un test montre la présence d'un bug, jamais son absence) ; 2 juges indépendants permettent de l'estimer par capture-recapture (n1 × n2 / communs).
+- Agents de l'étape 4 à 7 : 5 lancements, 0,41 $ ; entrée courte = 0,03 à 0,13 $ par agent. Coût annoncé 2 $ : 5 fois trop.
+- 2 juges `-p` sur la conversation filtrée (55 000 caractères, 0,48 $) : 16 et 15 points, 9 communs, environ 5 oublis non vus (estimation). Ils ont vu ce que Claude n'avait pas vu : « étapes 1 à 8 franchies » annoncé avec 2 boutons en échec, étapes en échec mal citées (5 et 8 au lieu de 5 et 7), mesure sur le chapitre 1 pour un horizon « lu en entier », aucun commit, branche ni tag demandés par les étapes. Dire « franchi à la lettre » ou « contourné », jamais « franchi » seul.
