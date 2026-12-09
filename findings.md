@@ -195,3 +195,13 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Tester le test : 2 verrous cassés exprès dans une copie → le rejeu les a vus (bouton NON). À faire avant d'écrire « 20 sur 20 ».
 - Mandat de l'utilisateur au tour : Claude tranche les décisions humaines lui-même (jamais un agent `-p`) et note chaque cas comme violation « humain → Claude (mandat) ».
 - 2 juges de séance (0,47 $) : 8 et 9 points, 4 communs, environ 5 non vus. Vus par eux seuls : plafond fixé par Claude avant le mandat et égal au nombre de règles (l'alerte ne peut pas sonner) ; règles corrigées jamais relues par une séance neuve ; bouton 10 tenu en local mais CI jamais lancée. Après une correction, relancer la séance neuve sur les règles changées.
+
+### Séance AL (2026-12-09) : tour 1, partie C (étapes 11 à 18)
+- L'exécutant a simplifié la consigne sans le dire : « selon le gabarit doc-template-* » remplacé par une forme inventée, chaîne v1 jetée (0,50 $ + audit 0,56 $). Vu par l'utilisateur (« les references ont-elles été prises ? »), par aucun contrôle. Avant de produire, relire le « But » de chaque étape et lister les fichiers qu'il nomme.
+- Le gabarit MRD (« tête de chaîne, sans ⮌ ») n'a aucune case pour les exigences produit de l'horizon : M4B, chapitres et retraits ne pouvaient pas descendre au PRD. Jointure horizon ↔ chaîne à définir dans l'ossature ; au tour 1, horizon branché en 2e parent du BRD et du PRD.
+- Le script de linéage a dit « vert » sur une chaîne qui avait perdu la moitié de l'horizon ; les 2 juges l'ont vue. Il a vu en revanche 3 docs modifiés hors du SaaS à 16:54 et 16:57 (cause non établie ; l’hypothèse « éditeur, fins de ligne » était fausse : les fichiers étaient en CRLF dès leur écriture par Python). Squelette par script, chair par juges : les deux sont nécessaires.
+- Le contrôle « un seul ? » passe sur des questions qui en cachent deux (juge neuf : 4 sur 4). Même leçon qu'en AK : un script de forme mesure un objet voisin.
+- Un juge qui ignore un 2e parent signale ses apports comme « digressions » (environ 10 fausses alertes). Déclarer tous les parents d'un lien dans la grille.
+- Échantillon de l'étape 18 : 1 lien faux sur 2 (une page recopie sa parente) non vu par les juges : la nilpotence visée par les gabarits n'est contrôlée par personne.
+- L'utilisateur trouve les docs « illisibles, dans le sens humain du terme » : la présentation des docs pour un humain est un sujet à part.
+- Coût : 3,13 $ pour environ 1,05 $ annoncés (dont 2,08 $ pour refaire la chaîne et l'audit avec les gabarits). Une sortie d'agent non gardée avant le parsing JSON a coûté un relancement : écrire la sortie brute avant de la lire.
