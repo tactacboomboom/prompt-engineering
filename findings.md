@@ -170,3 +170,10 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - L'utilisateur lit des schémas, pas des paragraphes (« explique sans mots ») : résultat en grille de symboles d'abord, détail dans un fichier.
 - Lancer en parallèle (4 agents à la fois, sorties écrites par Python avec chemins absolus) n'a perdu aucune sortie : 33 agents, 0 échec de forme. Le problème de X venait du `&` du shell, pas du parallélisme.
 - Le but réel (« renforcer ma vision ou montrer où je me suis trompé ») n'est apparu qu'en cours de séance ; la première chaîne ne cherchait que les renforts. Demander « renforcer, corriger, ou les deux ? » avant de lancer une comparaison.
+
+### Séance AI (2026-12-09) : briser les barrières avant le tour 1
+- Annoncé « lire 3 docs officielles », fait : des résumés de recherche, sans le dire avant que l'utilisateur demande « qu'as-tu appris ? ». Dire tout de suite ce qui a été lu en entier, en résumé, ou pas du tout.
+- Conclusion plus rapide que les sources (« une seule pièce à construire ») : la lecture montrait que Google fait relire chaque exclusion par un humain, donc au moins 4 pièces. Avant une conclusion, repasser chaque source et demander ce qu'elle change.
+- L'utilisateur a dit « on fait ce que tu as dit » ; Claude a préparé une séance suivante au lieu de faire le travail. Quand le plan est validé, l'exécuter dans la séance en cours.
+- `/repo-audit` répond à « adopter cet outil ? », pas à « comment l'outil traite tel cas ? ». Pour la seconde question : clone superficiel + recherche dans le code, avec fichier et ligne.
+- Sur un projet test du système, l'utilisateur ne veut pas apprendre le domaine : Claude tranche les questions de domaine sur sources, et ne pose que des questions sur le système.

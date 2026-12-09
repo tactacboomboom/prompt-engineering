@@ -22,8 +22,8 @@ Source des freins : `PROMPT ENGINEERING/1 - CONVERSATIONS/steppe-livre-audio/` (
 | 5 | Qui juge le résultat ? | (méthode) | « bah oui c'est moi le juge. » |
 
 ## Restes non tranchés
-- « FDP » : lu comme « PDF » par Claude, pas encore confirmé.
-- Point 4 : notes de bas de page (écrites par l'auteur, mais dans la marge du bas), titres de chapitres, tableaux.
+- « FDP » : confirmé le 2026-12-09, mots de l'utilisateur : « FDP veut dire PDF oui ».
+- Point 4 : notes de bas de page (écrites par l'auteur, mais dans la marge du bas), titres de chapitres, tableaux. Réponse de l'utilisateur le 2026-12-09 : « c'est une bonne question à laquelle il faut voir comment une solution comme "Audible" de Amazon a résolut cela. En effet, tu parles de " notes de bas de page, les titres de chapitres et les tableaux" mais il est possible qu'il existe d'autres choses complexes comme des schémas, images, liens, numéro au dessus de mots genre "xxx²" et autres problèmes à gérer. » → traité en séance AI (barrière B1).
 - Pièges de licence relevés dans la source, à vérifier (non vérifiés, ils viennent d'une IA) : licence qui interdit les modifications (CC ND), édition récente protégée (préface, notes, traduction) alors que le texte d'origine est libre, prolongations de guerre en France.
 
 ## Blocages déjà vus dans le SaaS v1 (avant l'étape 1)

@@ -34,3 +34,4 @@ date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,l
 2026-12-08,AE,prompt-engineering,3.31,9,43,67,134,190,5,0,3,4,4,0,avant_queue,,sous-agents atelier 5.06 USD hors status bar; passe heuristiques non faite (pool introuvable),,67,,
 2026-12-08,AF-AG,prompt-engineering,5.63,16,159,100,199,829,6,0,3,0,0,0,avant_queue,,,,100,,
 2026-12-08,AH,prompt-engineering,0.83,2,17,41,82,,,0,3,0,0,0,avant_queue,,,,41,,
+2026-12-09,AI,prompt-engineering,2.43,8,84,62,124,156,10,0,6,0,0,0,avant_queue,,,,62,,
