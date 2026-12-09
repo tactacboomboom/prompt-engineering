@@ -187,3 +187,11 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Agents de l'étape 4 à 7 : 5 lancements, 0,41 $ ; entrée courte = 0,03 à 0,13 $ par agent. Coût annoncé 2 $ : 5 fois trop.
 - 2 juges `-p` sur la conversation filtrée (55 000 caractères, 0,48 $) : 16 et 15 points, 9 communs, environ 5 oublis non vus (estimation). Ils ont vu ce que Claude n'avait pas vu : « étapes 1 à 8 franchies » annoncé avec 2 boutons en échec, étapes en échec mal citées (5 et 8 au lieu de 5 et 7), mesure sur le chapitre 1 pour un horizon « lu en entier », aucun commit, branche ni tag demandés par les étapes. Dire « franchi à la lettre » ou « contourné », jamais « franchi » seul.
 - « En échec » a été compris comme « pas fait » par l'utilisateur. Distinguer *faite* (la sortie existe) et *franchie* (le bouton a dit oui). Au tour 1, continuer après un bouton en échec, en écrivant « contourné » : c'est ce que l'utilisateur veut faire apparaître.
+
+### Séance AK (2026-12-09) : tour 1, partie B (étapes 9 et 10)
+- La règle de méthode du tour (« bouton en échec → contourné ») annulait toutes les serrures : vu par 2 agents `-p` (0,08 $), pas par le script de mots communs. Un bouton d'étape peut être contourné, une serrure jamais.
+- Un verrou posé à l'étape 10 ne garde pas le passé : V-lineage a refusé 5 sorties de la partie A. Rejouer chaque nouveau verrou sur l'état réel, pas seulement sur ses cas de test.
+- « Commit sans ticket » (étape 10) contredit les commits des étapes 3 à 10, avant les tickets (étape 23) : une serrure doit accepter la référence d'étape tant que le ticket n'existe pas.
+- Tester le test : 2 verrous cassés exprès dans une copie → le rejeu les a vus (bouton NON). À faire avant d'écrire « 20 sur 20 ».
+- Mandat de l'utilisateur au tour : Claude tranche les décisions humaines lui-même (jamais un agent `-p`) et note chaque cas comme violation « humain → Claude (mandat) ».
+- 2 juges de séance (0,47 $) : 8 et 9 points, 4 communs, environ 5 non vus. Vus par eux seuls : plafond fixé par Claude avant le mandat et égal au nombre de règles (l'alerte ne peut pas sonner) ; règles corrigées jamais relues par une séance neuve ; bouton 10 tenu en local mais CI jamais lancée. Après une correction, relancer la séance neuve sur les règles changées.
