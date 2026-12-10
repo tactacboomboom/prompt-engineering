@@ -230,3 +230,12 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Une décision a parfois une seule source, l'utilisateur (quel livre, où est le PDF) : le mandat ne peut pas la prendre.
 - Avant d'accepter un fichier d'entrée, le confronter à l'horizon, pas seulement au SRD : la VO passait tous les contrôles techniques, mais l'horizon exige un livre déjà en français.
 - Annonce de coût des agents : 1,10 $ annoncés, 1,35 $ réels (+23 %).
+
+### Séance AP (2026-12-10) : tour 1, partie E (étapes 28 à 30)
+- Un calcul qui lit un registre qui grandit (la dépense) ne se recalcule plus à l'identique : figer la valeur au moment de la décision et la recalculer à partir de cette valeur.
+- Le script de découpe disait « couverture 100 % » alors que le branchement dans `outil/cli.py` manquait : il voit qu'un numéro de critère est cité, pas que le travail tient dans le périmètre. L'agent l'a vu dans ses « blocages » : demander les blocages à tout agent producteur.
+- Des fichiers autorisés partagés entre tickets parents (`outil/cli.py`) rendent impossible la règle « périmètres disjoints » de l'étape 30 ; l'utilisateur accepte un partage déclaré et séquentiel, s'il est tracé.
+- Une référence qui n'existe que dans l'entrée d'un agent (critères numérotés C1…) devient illisible dans sa sortie : le juge aveugle l'a vue. Les numéros doivent exister dans le fichier source, ou être expliqués dans la sortie.
+- Encore un piège faible : supprimer un ticket redondant ne crée pas de trou. Piéger sur ce que la règle vise (un critère que plus personne ne couvre).
+- Coût dit dans la conversation sans le calculer (0,93 $ annoncés, 0,69 $ réels) : sommer le registre avant d'écrire un coût.
+- L'utilisateur lit mieux un brief en tableau ; mais un message de fin d'étape trop chargé (tableaux, codes, 3 demandes) l'a perdu : « je comprends rien ». Un schéma simple et une seule question ont suffi.

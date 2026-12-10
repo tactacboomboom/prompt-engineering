@@ -1,0 +1,11 @@
+{"tickets": [
+{"id": "T-001-1", "jugeable_le_jour_meme": "oui", "raison": "Chaque critère se vérifie directement sur erreurs.py et licence.py avec des licence.json fabriqués le jour même.", "citation": ""},
+{"id": "T-001-2", "jugeable_le_jour_meme": "oui", "raison": "Les comportements de la commande sont observables le jour même, en tenant T-001-1 pour fait avant et « démarre » pour le passage de la garde sans code 10.", "citation": ""},
+{"id": "T-001-3", "jugeable_le_jour_meme": "non", "raison": "Le contenu des critères C1 à C4 n'est pas donné dans le ticket, donc on ne peut pas dire si chacun a son test (ce serait « oui » si le document qui les définit est fourni au juge).", "citation": "test_licence.py a-t-il au moins un test par critère C1 à C4 ?"},
+{"id": "T-002-1", "jugeable_le_jour_meme": "oui", "raison": "L'écriture de blocs.json, l'arrêt en code 20 et l'absence d'OCR se vérifient le jour même sur le code et des PDF d'essai.", "citation": ""},
+{"id": "T-002-2", "jugeable_le_jour_meme": "oui", "raison": "La présence des PDF, le contenu des tests et leur réussite se constatent le jour même, en tenant T-002-1 pour fait avant.", "citation": ""},
+{"id": "T-002-3", "jugeable_le_jour_meme": "oui", "raison": "Les deux comportements de `extraire` s'observent par exécution, en tenant les tickets précédents pour faits.", "citation": ""},
+{"id": "T-003-1", "jugeable_le_jour_meme": "oui", "raison": "Le contenu de chapters.json et l'arrêt en code 30 se vérifient le jour même au niveau de chapitres.py avec des signets d'essai.", "citation": ""},
+{"id": "T-003-2", "jugeable_le_jour_meme": "non", "raison": "Le contenu des critères C1 à C3 n'est pas donné dans le ticket, donc on ne peut pas dire si chacun a son test (ce serait « oui » si le document qui les définit est fourni au juge).", "citation": "test_chapitres.py a-t-il au moins un test par critère C1 à C3 ?"},
+{"id": "T-003-3", "jugeable_le_jour_meme": "oui", "raison": "Les trois comportements de `extraire` s'observent le jour même avec des PDF d'essai, en tenant les tickets précédents pour faits.", "citation": ""}
+]}

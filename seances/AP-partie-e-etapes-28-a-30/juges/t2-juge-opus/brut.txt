@@ -1,0 +1,7 @@
+```json
+{"capacite": {"conforme": "oui", "defauts": []},
+ "sprint_goal": {"conforme": "oui", "defauts": []},
+ "selection": {"conforme": "oui", "defauts": []},
+ "exigences_ajoutees": [],
+ "decisions_utilisateur": []}
+```

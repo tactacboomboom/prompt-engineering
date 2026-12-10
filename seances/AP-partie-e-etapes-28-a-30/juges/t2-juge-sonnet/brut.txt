@@ -1,0 +1,5 @@
+{"capacite": {"conforme": "oui", "defauts": [{"texte": "Mineur : capacite.json donne des jours et des points, mais pas les heures disponibles prévues à l'écran de l'étape 28.", "citation": "heures et dollars disponibles"}, {"texte": "Mineur : le sprint-backlog affirme comme certain que PG-001 sera manqué, alors que la capacité et la vélocité ne sont que des hypothèses.", "citation": "PG-001 ne sera pas atteint à cette date"}]},
+ "sprint_goal": {"conforme": "oui", "defauts": [{"texte": "Mineur : SG-01 ajoute à la valeur produit un second objectif de mesure du processus, ce qui affaiblit l'unicité du Goal.", "citation": "et on mesure la première vélocité réelle"}]},
+ "selection": {"conforme": "oui", "defauts": []},
+ "exigences_ajoutees": [],
+ "decisions_utilisateur": []}

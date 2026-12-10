@@ -1,0 +1,26 @@
+{
+ "capacite": {
+  "conforme": "non",
+  "defauts": [
+   {
+    "texte": "Le coût jusqu'à PG-001 n'est pas projeté : le champ est vide, et le coût maximal par point qui tient le budget n'est pas une projection.",
+    "citation": "\"cout_projete_jusqu_a_PG_001\": null"
+   }
+  ]
+ },
+ "sprint_goal": {
+  "conforme": "non",
+  "defauts": [
+   {
+    "texte": "SG-01 annonce qu'un échec sera connu 5 jours avant l'échéance, alors que le résultat n'est promis qu'à la fin du sprint, fixée au 16/12, jour même de l'échéance.",
+    "citation": "s'il ne le peut pas, on le sait 5 jours avant l'échéance du 16/12"
+   }
+  ]
+ },
+ "selection": {
+  "conforme": "oui",
+  "defauts": []
+ },
+ "exigences_ajoutees": [],
+ "decisions_utilisateur": []
+}

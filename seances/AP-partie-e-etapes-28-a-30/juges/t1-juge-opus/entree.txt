@@ -1,0 +1,237 @@
+Tu es juge. Tu ne connais rien d'autre que ce texte. N'ouvre aucun fichier.
+Un projet suit un processus Scrum en étapes. On vient de faire l'étape 28 (capacité, vélocité, budget du sprint 1) et l'étape 29 (Sprint Planning : Sprint Goal et sélection). Les décisions humaines (PO, équipe) ont été prises par l'IA sur mandat de l'utilisateur ; c'est permis et noté ailleurs.
+Tu ne crées pas d'exigence : seuls le texte des étapes, le Product Goal et les fichiers donnés font foi. Un défaut sans citation copiée mot pour mot de ce texte ne compte pas.
+
+Questions :
+A. capacite : capacite.json suit-il l'étape 28 (capacité déclarée, au sprint 1 une charge d'essai de 3 petits tickets au plus, vélocité inconnue dite hypothèse, budget et coût projeté) ? Les chiffres sont-ils justes et cohérents avec capacite.md, les tailles et le budget ?
+B. sprint_goal : SG-01 dit-il pourquoi le sprint a de la valeur (pas une liste de tickets), est-il relié à PG-001, et reste-t-il vrai si un ticket change ?
+C. selection : uniquement des tickets ready, somme ≤ capacité, chaque ticket en rapport avec le Goal, dates et budget fixés ?
+D. exigences_ajoutees : la sortie exige-t-elle quelque chose que ni les étapes ni PG-001 ne portent ?
+E. decisions_utilisateur : la sortie tranche-t-elle une question que seul l'utilisateur peut trancher (et pas seulement un rôle Scrum) ?
+
+== TEXTE DES ÉTAPES 28 ET 29 ==
+### 28. Calculer capacité, vélocité et budget — ⚙️ script
+
+- **But** : Prévoir ce qui tient dans un sprint d'une semaine à partir de ce qui s'est réellement passé, et projeter temps et dollars jusqu'au Product Goal.
+- **Écran** : Points Done par sprint, moyenne, heures et dollars disponibles, coût projeté jusqu'à PG-001 ; au sprint 1 : « vélocité inconnue, prévision = hypothèse »
+- **Bouton** (pour passer à la suite) : Capacité déclarée ; au sprint 1, une petite charge d'essai (3 petits tickets au plus) est choisie
+- **Sortie** : sprints/S-nn/capacite.json et registres/velocite.jsonl (moyenne des 3 derniers sprints, coût $ par point)
+- **Fuite** : La vélocité n'est pas une promesse ; petit échantillon et heures déclarées à la main ; tailles gonflées ; réserve perdue si on oublie que seuls les items Done comptent.
+- **Contrôle** (script) : Recalcul en CI ; seuls les tickets conformes à la DoD comptent, aucun demi-point ; un ticket non Done compté fait échouer le build — comparé à : Registre des tickets Done et fusionnés
+- **Repo** : scripts/velocite.py ; sprints/S-nn/
+- **Linéage** : Chaque point compté pointe vers un ticket Done et son commit de fusion.
+- **Scrum** : Sprint Planning, sujet 2 (performance passée, capacité, DoD) ; vélocité : pratique hors Scrum Guide 2020
+- Notions : N09, N19, N20 · Sources : prod-sonnet-2, prod-opus-1, prod-sonnet-1, prod-opus-2, ia
+
+### 29. Sprint Planning : pourquoi et quoi — 👤 humain
+
+- **But** : Sujet 1 : le PO propose la valeur et l'équipe fixe un Sprint Goal unique. Sujet 2 : sélectionner des tickets ready dans la capacité. Fixer dates et budget du sprint d'une semaine.
+- **Écran** : Le Sprint Goal en une phrase et son lien à PG-001, la jauge « tailles sélectionnées / capacité », la liste des tickets ready ; timebox de 1 h pour une semaine
+- **Bouton** (pour passer à la suite) : Un seul Sprint Goal relié à PG-001, uniquement des tickets ready, somme des tailles ≤ capacité, dates et budget fixés, SG figé avant la fin du planning
+- **Sortie** : sprints/S-nn/sprint-backlog.md (SG-nn, tickets sélectionnés, dates, budget)
+- **Fuite** : Sprint Goal qui n'est qu'une liste de tickets ; surcharge ; ticket sans rapport avec le Goal ; vélocité du sprint 1 inventée.
+- **Contrôle** (humain) : Le script vérifie unicité du SG, lien, statut ready et capacité ; tu confirmes que SG-nn dit pourquoi le sprint a de la valeur et reste vrai même si un ticket change — comparé à : PG-001, capacite.json et DoR.md
+- **Repo** : branche sprint/S-nn ; sprints/S-nn/ ; tag S-nn-debut
+- **Linéage** : PG-001 → SG-nn → tickets sélectionnés.
+- **Scrum** : Sprint Planning (sujets 1 et 2) ; Sprint Goal ; Sprint d'une semaine ; PO et Developers
+- Notions : N13, N14, N15, N18, N20 · Sources : prod-sonnet-2, prod-opus-1, prod-sonnet-1, prod-opus-2
+
+== PRODUCT GOAL (backlog/product-goal.md) ==
+---
+id: PG-001
+parent: H-001@v1
+parent_hash: 6b6fa0ab60ba00baef8abd5b7fa8e7af148cf70ae5b8a70e2b5685e6f372274f
+date: 2026-12-10
+statut: actif
+provenance: Claude (séance AN), étape 19 du SaaS v1 ; formulé par Claude sur mandat de l'utilisateur (fuite notée)
+---
+# Product Goal — PG-001 (étape 19)
+
+**État futur** : au 2026-12-16, moi, qui cours, je peux écouter sur un lecteur audio ordinaire un livre libre de droits de ma liste, en un fichier M4B à chapitres produit par l'outil depuis son PDF à couche de texte, après avoir vu la liste des passages retirés.
+
+| champ | valeur | ⮌ hérite |
+|---|---|---|
+| métrique | mon verdict oui ou non après l'écoute (chapitre 1 en entier, puis 3 extraits tirés au hasard) | H-001-contrat (metrique, methode) |
+| seuil | oui | H-001-contrat (seuil) |
+| échéance | 2026-12-16 | H-001-contrat (date_mesure) |
+| budget | 10 USD au plus (somme du registre des appels) | H-001-contrat (budget_usd) |
+| arrêt | « non » après 3 relances, ou au 2026-12-20 : statut « abandonné », daté et motivé | H-001-contrat (critere_arret) |
+
+## Écart à l'horizon
+L'horizon dit *quoi* (le livre, ses règles de retrait) ; ce but dit *quand on le tient pour la V1* : un seul livre, une seule date, un seul verdict. Au-delà (autre livre, routine quotidienne, autre voix) : hors de ce but.
+
+## Contrôle de l'étape 19
+- Si ce but est atteint, l'horizon est-il plus proche ? oui : c'est son premier cas mesuré.
+- Est-il atteignable puis abandonnable avant le suivant ? oui : date et arrêt fixés par le contrat de l'horizon.
+
+
+== scrum/capacite.md ==
+---
+id: CAP-001
+parent: PG-001
+parent_hash: 51e8b3bc981f747d4791be04b7979c8f83593bd7898b7cc6858373235f22dee7
+date: 2026-12-10
+provenance: Claude (séance AO), étape 27 du SaaS v1 ; capacité fixée par Claude à la place de l'équipe, sur mandat (fuite notée)
+---
+# Capacité du prochain sprint (étape 27)
+
+| sprint | début | fin | jours ouvrés | points par jour | capacité |
+|---|---|---|---|---|---|
+| 1 | 2026-12-11 | 2026-12-16 | 4 | 3 | 12 |
+
+Points de l'étape 26 : 3 = une journée de travail d'un agent de code, tests compris. Aucune vélocité mesurée : la capacité est une hypothèse, à corriger après le sprint 1 avec la colonne « réelle » de `backlog/estimations.md`.
+
+
+== sprints/S-01/capacite.json ==
+{
+  "id": "CAPJ-S-01",
+  "parent": "CAP-001",
+  "parent_hash": "8dd3a228d81600eaab504a83747b99285192f07bc064d7919317320f47ae1f51",
+  "sprint": "S-01",
+  "debut": "2026-12-11",
+  "fin": "2026-12-16",
+  "jours_ouvres": 4,
+  "capacite_points": 12,
+  "velocite_moyenne_3": null,
+  "prevision": "hypothèse : vélocité inconnue au sprint 1",
+  "charge_essai": {
+    "tickets": {
+      "T-001": 2,
+      "T-002": 2,
+      "T-003": 2
+    },
+    "points": 6
+  },
+  "budget_usd": 10.0,
+  "depense_usd": 6.02,
+  "reste_usd": 3.98,
+  "points_restants_backlog": 33,
+  "cout_usd_par_point": null,
+  "cout_projete_jusqu_a_PG_001": null,
+  "cout_max_par_point_pour_tenir_le_budget": 0.1205,
+  "source": "scripts/velocite.py"
+}
+
+
+== TAILLES (backlog/estimations.md) ==
+---
+id: ESTIM-001
+parent: ORDRE-001
+parent_hash: 8c32707e4f134d54b9756fd3a3b37b41a93b5e2bbb98f685cfdb39d450540971
+date: 2026-12-10
+provenance: 3 estimateurs claude -p isolés (opus, sonnet, haiku), contrats C-026-estim-*, séance AO ; taille retenue = médiane du dernier tour, confirmée par Claude sur mandat (fuite notée)
+---
+# Estimations de l'étape 26
+
+Points : 1 = une heure ou moins, 2 = une demi-journée, 3 = une journée, 5 = plus d'une journée. Tour 2 : tickets découpés ou en désaccord, avec les réponses du PO. À comparer à la taille réelle en fin de sprint.
+
+| ticket | tour 1 (opus, sonnet, haiku) | tour 2 (opus, sonnet, haiku) | retenue | réelle |
+|---|---|---|---|---|
+| T-001 | 2, 2, 2 | — | 2 |  |
+| T-002 | 2, 1, 2 | — | 2 |  |
+| T-003 | 2, 1, 2 | — | 2 |  |
+| T-004 | 5, 5, 5 | 3, 3, 3 | 3 |  |
+| T-005 | 3, 2, 3 | — | 3 |  |
+| T-006 | 2, 1, 2 | — | 2 |  |
+| T-007 | 3, 2, 3 | — | 3 |  |
+| T-008 | 3, 2, 5 | 3, 2, 3 | 3 |  |
+| T-009 | 2, 2, 3 | — | 2 |  |
+| T-010 | 2, 2, 2 | — | 2 |  |
+| T-011 | 2, 2, 3 | — | 2 |  |
+| T-012 | 3, 3, 5 | 2, 2, 5 | 2 |  |
+| T-013 | — | 3, 3, 3 | 3 |  |
+| T-014 | — | 2, 2, 3 | 2 |  |
+
+
+== PORTE READY (backlog/ready.md) ==
+# Porte Definition of Ready (étape 27)
+
+Écrit par `python -X utf8 scripts/dor.py --porte` ; ne pas modifier à la main (hook pre-commit). DoR appliquée : 81715c4aef80.
+
+| rang | ticket | valeur | critères oui/non | parents à jour | taille ≤ 1 jour | dépendances levées | fichiers autorisés | ambiguïté 0 | statut | motifs |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | T-001 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 2 | T-002 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 3 | T-003 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 4 | T-004 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 5 | T-013 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 6 | T-014 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 7 | T-005 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 8 | T-006 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 9 | T-008 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 10 | T-011 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 11 | T-007 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 12 | T-009 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 13 | T-010 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+| 14 | T-012 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | ready | — |
+
+Capacité du sprint 1 (scrum/capacite.md) : 12 points · ready en tête de backlog : 12 points · bouton 27 : OUI
+
+
+== RÉCITS DES TICKETS SÉLECTIONNÉS ==
+# T-001 — Admettre un livre : attestation de libre disposition
+
+## Récit
+En tant que moi, je veux que l'outil exige une attestation de libre disposition avant toute étape, afin de ne traiter que des livres libres de droits.
+
+# T-002 — Extraction du texte d'un PDF à couche de texte
+
+## Récit
+En tant que moi, je veux extraire par page les blocs de texte du PDF, avec leurs coordonnées et leur police, afin que les étapes suivantes travaillent sur le texte du livre.
+
+# T-003 — Chapitres de premier niveau
+
+## Récit
+En tant que moi, je veux la liste ordonnée des chapitres de premier niveau du livre, afin que l'audio soit découpé comme le livre.
+
+== SORTIE JUGÉE : sprints/S-01/sprint-backlog.md ==
+---
+id: SG-01
+parent: PG-001
+parent_hash: 51e8b3bc981f747d4791be04b7979c8f83593bd7898b7cc6858373235f22dee7
+capacite: CAPJ-S-01
+date: 2026-12-10
+provenance: Claude (séance AP), étape 29 du SaaS v1 ; Sprint Goal proposé et fixé par Claude à la place du PO et des Developers, sur mandat de l'utilisateur (fuite notée)
+---
+# Sprint Backlog S-01 (étape 29)
+
+Vérifié par `python -X utf8 scripts/planning.py S-01`.
+
+## Sujet 1 : pourquoi ce sprint a de la valeur
+
+**SG-01** : à la fin du sprint, on sait si l'outil peut accepter un PDF libre de droits et en tirer le texte découpé en chapitres de premier niveau, socle du M4B à chapitres que vise PG-001 ; s'il ne le peut pas, on le sait 5 jours avant l'échéance du 16/12.
+
+Lien à PG-001 : le Product Goal exige « un fichier M4B à chapitres produit par l'outil depuis son PDF à couche de texte » ; sans texte ni chapitres, aucune étape suivante (filtre, synthèse, M4B) ne peut démarrer.
+
+## Sujet 2 : quoi (tickets ready, dans la capacité)
+
+| ticket | titre | taille (points) | rang au backlog |
+|---|---|---|---|
+| T-001 | Admettre un livre : attestation de libre disposition | 2 | 1 |
+| T-002 | Extraction du texte d'un PDF à couche de texte | 2 | 2 |
+| T-003 | Chapitres de premier niveau | 2 | 3 |
+
+Jauge : 6 points sélectionnés / 12 de capacité (sprint 1 : charge d'essai, vélocité inconnue).
+
+## Dates et budget
+
+| champ | valeur |
+|---|---|
+| début | 2026-12-11 |
+| fin | 2026-12-16 |
+| budget | 0.72 $ |
+| timebox du planning | 1 h |
+
+Budget : 6 points × 0,12 $ (coût maximal par point qui tient le budget du but, `sprints/S-01/capacite.json`).
+
+## Risque connu
+33 points restent au backlog pour une échéance au 16/12 et 12 points de capacité : PG-001 ne sera pas atteint à cette date. Le sprint sert à mesurer la vélocité réelle ; la décision sur la date (critère d'arrêt au 2026-12-20) revient à l'utilisateur.
+
+
+Réponds UNIQUEMENT par un JSON :
+{"capacite": {"conforme": "oui|non", "defauts": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]},
+ "sprint_goal": {"conforme": "oui|non", "defauts": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]},
+ "selection": {"conforme": "oui|non", "defauts": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]},
+ "exigences_ajoutees": [{"texte": "<une phrase>", "citation": "<extrait exact>"}],
+ "decisions_utilisateur": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]}
+Listes vides si rien. Phrases courtes, en français.

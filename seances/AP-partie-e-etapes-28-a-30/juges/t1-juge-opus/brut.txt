@@ -1,0 +1,5 @@
+{"capacite": {"conforme": "non", "defauts": [{"texte": "Le coût projeté jusqu'à PG-001 est exigé à l'écran de l'étape 28, mais il n'est pas calculé.", "citation": "\"cout_projete_jusqu_a_PG_001\": null"}, {"texte": "3,98 / 33 = 0,12061 : arrondi à 4 décimales, cela donne 0,1206 et non 0,1205.", "citation": "\"cout_max_par_point_pour_tenir_le_budget\": 0.1205"}]},
+ "sprint_goal": {"conforme": "non", "defauts": [{"texte": "Le sprint finit le 16/12, le jour même de l'échéance de PG-001 : la phrase « 5 jours avant » est fausse.", "citation": "s'il ne le peut pas, on le sait 5 jours avant l'échéance du 16/12"}, {"texte": "Le but reprend un à un T-001, T-002 et T-003 (accepter, extraire, chapitres) ; si l'un d'eux change, il ne reste plus vrai.", "citation": "accepter un PDF libre de droits et en tirer le texte découpé en chapitres de premier niveau"}]},
+ "selection": {"conforme": "oui", "defauts": []},
+ "exigences_ajoutees": [],
+ "decisions_utilisateur": []}

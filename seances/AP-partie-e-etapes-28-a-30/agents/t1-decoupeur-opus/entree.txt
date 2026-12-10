@@ -1,0 +1,107 @@
+Tu es l'équipe de Developers d'un sprint Scrum (Sprint Planning, sujet 3 : comment). Tu ne connais rien d'autre que ce texte. N'ouvre aucun fichier.
+Découpe chacun des 3 tickets sélectionnés ci-dessous en tickets du jour : chacun fait une journée de travail d'un agent de code au plus (taille 1, 2 ou 3 points ; 1 = une heure, 2 = une demi-journée, 3 = une journée).
+Règles (contrôlées par un script) :
+1. Chaque ticket du jour a un seul parent parmi T-001, T-002, T-003.
+2. Couverture : l'union des tickets du jour d'un parent couvre TOUS ses critères numérotés C1, C2… (règle des 100 %) ; chaque ticket du jour dit lesquels il couvre. Aucun travail hors des critères du parent.
+3. Périmètre : chaque ticket du jour liste les fichiers qu'il crée ou modifie, pris parmi les « Fichiers autorisés » de son parent (un dossier autorisé terminé par « / » permet un fichier dedans).
+4. Les périmètres de TOUS les tickets du jour sont disjoints : aucun fichier dans deux tickets du jour, même de parents différents. Attention : outil/cli.py est autorisé pour les 3 parents, et outil/tests/donnees/ pour T-002 et T-003. Si un partage ne peut pas être évité sans sortir des fichiers autorisés, ne l'invente pas : décris-le dans « blocages ».
+5. Chaque ticket du jour a des critères oui/non (questions finissant par « ? ») qu'on peut juger le jour même, et un ordre d'exécution (1, 2, 3… uniques, sur tout le sprint) compatible avec les dépendances.
+Tu ne crées pas d'exigence : seuls les tickets parents font foi.
+
+== SPRINT GOAL ==
+**SG-01** : à la fin du sprint, on sait si le premier maillon de la chaîne PDF → M4B tient sur un vrai livre libre de droits, c'est-à-dire si l'outil en tire un texte structuré par chapitres, socle du M4B à chapitres que vise PG-001 ; et on mesure la première vélocité réelle.
+
+== T-001 ==
+# T-001 — Admettre un livre : attestation de libre disposition
+
+## Récit
+En tant que moi, je veux que l'outil exige une attestation de libre disposition avant toute étape, afin de ne traiter que des livres libres de droits.
+
+## Critères
+- C1 : Étant donné un dossier de livre sans licence.json, quand je lance une commande autre que `attester` (S-17), alors l'outil s'arrête-t-il avec le code 10 et un message en français qui nomme l'attestation manquante ?
+- C2 : Étant donné un licence.json avec titre, motif, source et date, créé par `attester <pdf>` puis rempli par moi, dont le motif est « domaine public » ou « licence autorisant l'adaptation : <nom de la licence> », quand je lance `extraire`, alors l'étape démarre-t-elle ?
+- C3 : Étant donné un licence.json dont le motif est une licence dont le nom contient « ND », ou dont un des quatre champs manque, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 10 ?
+- C4 : Étant donné un PDF, quand je lance `attester <pdf>`, alors livre.json (id, titre, chemin du PDF) et un licence.json à remplir sont-ils créés dans le dossier de travail du livre, placé à côté du PDF et nommé comme lui sans « .pdf » ?
+
+## Hors périmètre
+- Juger soi-même le statut juridique du livre : l'attestation est remplie par moi.
+- Livres achetés ou non libres de droits (P-001/O-2).
+
+## Fichiers autorisés
+- outil/cli.py
+- outil/erreurs.py
+- outil/licence.py
+- outil/tests/test_licence.py
+
+## Dépendances
+- aucune
+
+## Alternatives rejetées
+- Interroger une base de droits en ligne : aucun parent ne la porte et l'outil tourne hors ligne (S-21).
+
+## Questions ouvertes
+- aucune
+
+== T-002 ==
+# T-002 — Extraction du texte d'un PDF à couche de texte
+
+## Récit
+En tant que moi, je veux extraire par page les blocs de texte du PDF, avec leurs coordonnées et leur police, afin que les étapes suivantes travaillent sur le texte du livre.
+
+## Critères
+- C1 : Étant donné un PDF à couche de texte et une attestation valide, quand je lance `extraire`, alors blocs.json, produit avec PyMuPDF, contient-il, pour chaque page, ses blocs de texte avec coordonnées et police ?
+- C2 : Étant donné un PDF dont aucune page n'a de texte (scan), quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 20 et un message en français qui nomme la cause, sans tenter d'OCR ?
+
+## Hors périmètre
+- OCR d'un PDF scanné (exclu par l'horizon).
+- Tri des blocs gardés ou retirés (T-004).
+
+## Fichiers autorisés
+- outil/extraction.py
+- outil/cli.py
+- outil/tests/test_extraction.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-001 (l'extraction exige l'attestation)
+
+## Alternatives rejetées
+- Extraction par pdftotext : perd les coordonnées et la police dont le filtre a besoin (S-3, S-12).
+
+## Questions ouvertes
+- aucune
+
+== T-003 ==
+# T-003 — Chapitres de premier niveau
+
+## Récit
+En tant que moi, je veux la liste ordonnée des chapitres de premier niveau du livre, afin que l'audio soit découpé comme le livre.
+
+## Critères
+- C1 : Étant donné un PDF dont les signets de premier niveau sont A, B, C, quand je lance `extraire`, alors chapters.json contient-il exactement 3 chapitres numérotés 1, 2, 3, intitulés « Chapitre 1 - A », « Chapitre 2 - B », « Chapitre 3 - C », avec leur page de début ?
+- C2 : Étant donné un PDF qui a des signets de deuxième niveau, quand je lance `extraire`, alors ces signets sont-ils absents de chapters.json ?
+- C3 : Étant donné un PDF sans signets exploitables, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 30 et un message en français qui nomme la cause ?
+
+## Hors périmètre
+- Lire la table des matières imprimée quand les signets manquent (dette S-20).
+- Contrôler l'écart entre signets et table imprimée : il se voit à l'écoute.
+
+## Fichiers autorisés
+- outil/chapitres.py
+- outil/cli.py
+- outil/tests/test_chapitres.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-002 (lit le même PDF après l'attestation)
+
+## Alternatives rejetées
+- Analyser le texte de la table des matières imprimée : plus fragile que les signets au tour 1 (S-4, moyen supposé).
+
+## Questions ouvertes
+- aucune
+
+Réponds UNIQUEMENT par un JSON :
+{"tickets_du_jour": [{"parent": "T-00x", "titre": "<court>", "ordre": 1, "taille": 2, "couvre": ["C1"], "criteres": ["<question oui/non ?>"], "perimetre": ["outil/..."]}],
+ "blocages": [{"texte": "<une phrase>"}]}
+Phrases courtes, en français.

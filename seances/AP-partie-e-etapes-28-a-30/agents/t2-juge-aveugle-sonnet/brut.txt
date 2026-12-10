@@ -1,0 +1,11 @@
+{"tickets": [
+{"id": "T-001-1", "jugeable_le_jour_meme": "oui", "raison": "Les cinq critères se vérifient en appelant erreurs.py et licence.py avec des licence.json fabriqués sur place.", "citation": ""},
+{"id": "T-001-2", "jugeable_le_jour_meme": "oui", "raison": "Les quatre critères s'observent en lançant les commandes sur un PDF quelconque, en supposant livré le ticket précédent (T-001-1).", "citation": ""},
+{"id": "T-001-3", "jugeable_le_jour_meme": "oui", "raison": "La correspondance entre les tests et les critères désignés dans backlog/tickets/T-001.md, puis leur réussite, se constatent le jour même, en supposant livrés les tickets précédents.", "citation": ""},
+{"id": "T-002-1", "jugeable_le_jour_meme": "oui", "raison": "L'écriture de blocs.json, le code 20 et l'absence d'OCR se vérifient par exécution sur des PDF simples et par lecture du code.", "citation": ""},
+{"id": "T-002-2", "jugeable_le_jour_meme": "oui", "raison": "La présence des PDF de test, le contenu des tests et leur réussite se constatent directement, en supposant livré T-002-1.", "citation": ""},
+{"id": "T-002-3", "jugeable_le_jour_meme": "oui", "raison": "Les deux comportements de `extraire` s'observent en exécutant la commande, en supposant livrés les tickets précédents.", "citation": ""},
+{"id": "T-003-1", "jugeable_le_jour_meme": "oui", "raison": "Les trois critères se vérifient sur des PDF avec ou sans signets, fabricables le jour même.", "citation": ""},
+{"id": "T-003-2", "jugeable_le_jour_meme": "oui", "raison": "La présence des PDF de test, la couverture des trois critères et la réussite des tests se constatent directement, en supposant livré T-003-1.", "citation": ""},
+{"id": "T-003-3", "jugeable_le_jour_meme": "oui", "raison": "Les trois comportements de `extraire` s'observent en exécutant la commande sur des PDF de test, en supposant livrés les tickets précédents.", "citation": ""}
+]}
