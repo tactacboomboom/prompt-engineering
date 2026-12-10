@@ -25,3 +25,8 @@ Choix de l'utilisateur au daily : corriger d'abord, partie D ensuite.
 - O-3 et Hors V1 du PRD (routine) : registre des fuites, défaut de structure (les listes Hors V1 n'ont pas d'identifiant).
 - Juges `controle_am2.py` (lignes changées seulement) : 3/3 réglés pour les 2, 0 nouveau défaut → arrêt. Coût 0,11 $ (opus 0,07, sonnet 0,03). Agents AM au total : 0,66 $.
 - Laissés au registre, sans nouvelle boucle : défauts vus par un seul juge au tour 1 (BRD-1 sans nuance de MRD-1, BRD-23, bilan des décisions, code 40, outils de S-21).
+
+## Clôture
+- Status bar : 71 % de contexte, 2,79 $ de session, 2 h 33, +228 lignes ; agents `-p` 0,66 $ en plus (tour 1 : 0,55 $ ; tour 2 : 0,11 $). Annoncé : environ 0,70 $.
+- Fichiers : `comprendre-AM.md`, `kernel-AN.md`, findings (séance AM), ligne du ledger.
+- But suivant : partie D, étapes 19 à 23 (voir kernel AN).

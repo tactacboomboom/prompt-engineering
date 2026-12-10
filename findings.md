@@ -205,4 +205,10 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Échantillon de l'étape 18 : 1 lien faux sur 2 (une page recopie sa parente) non vu par les juges : la nilpotence visée par les gabarits n'est contrôlée par personne.
 - L'utilisateur trouve les docs « illisibles, dans le sens humain du terme » : la présentation des docs pour un humain est un sujet à part.
 - Coût : 3,13 $ pour environ 1,05 $ annoncés (dont 2,08 $ pour refaire la chaîne et l'audit avec les gabarits). Une sortie d'agent non gardée avant le parsing JSON a coûté un relancement : écrire la sortie brute avant de la lire.
+
+### Séance AM (2026-12-10) : corrections de l'étape 18 appliquées
+- Appliquer une décision prise par une règle mécanique (étape 18) oblige à rejuger : 7 sur 18 ont changé (supprimer une section obligatoire pour une phrase fautive ; corriger les mots de l'utilisateur dans l'interview).
+- Le script squelette a trouvé 2 fautes que verrous et linéage n'avaient pas vues (registre cassé, 4 décisions non nommées) ; un de ses contrôles était faux (fenêtre trop étroite) : vérifier chaque ✗ avant de corriger le doc.
 - Un heredoc de Git Bash ajoute des lignes LF ; dans un registre CRLF scellé, le test du verrou réécrit le fichier en mode texte et casse le sceau (séance AM). Ajouter aux registres avec Python, en gardant les fins de ligne du fichier.
+- Convergence : un 2e tour qui ne relit que les lignes changées coûte 5 fois moins (0,11 $ contre 0,55 $, 8 000 caractères contre 57 000) ; la règle « aucun défaut créé » l'a arrêté au 1er tour. Un défaut de structure (O-3) ne converge pas en reformulant.
+- Coût annoncé à partir de la taille de l'entrée : 0,70 $ annoncés, 0,66 $ réels.
