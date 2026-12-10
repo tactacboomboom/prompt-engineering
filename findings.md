@@ -212,3 +212,12 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Un heredoc de Git Bash ajoute des lignes LF ; dans un registre CRLF scellé, le test du verrou réécrit le fichier en mode texte et casse le sceau (séance AM). Ajouter aux registres avec Python, en gardant les fins de ligne du fichier.
 - Convergence : un 2e tour qui ne relit que les lignes changées coûte 5 fois moins (0,11 $ contre 0,55 $, 8 000 caractères contre 57 000) ; la règle « aucun défaut créé » l'a arrêté au 1er tour. Un défaut de structure (O-3) ne converge pas en reformulant.
 - Coût annoncé à partir de la taille de l'entrée : 0,70 $ annoncés, 0,66 $ réels.
+
+### Séance AN (2026-12-10) : tour 1, partie D (étapes 19 à 23)
+- Alerte fausse : « le projet n'a pas de git », écrite depuis l'intérieur du dossier, alors que le dépôt parent le sauvegardait à chaque séance. Elle a créé une urgence inutile. Avant d'annoncer qu'une chose manque, regarder un niveau au-dessus.
+- L'utilisateur ne suit plus quand les messages sont pleins de codes (PG, E-01, T-001, ✓) et ne disent pas où sont les fichiers : résumé en carrés de couleur et tableaux, en mots, une étape à la fois.
+- La lecture du SRD par regex a manqué S-17 (« | » dans le texte) ; les tickets ont inventé des noms de commandes. C'est le script de couverture qui l'a vu ; les juges ont ensuite trouvé 13 autres exigences perdues. Le script voit qu'un élément est cité, pas qu'il est repris en entier.
+- Un juge qui ne lit que le diff signale comme absentes des lignes hors du diff (3 alertes fausses sur 5). Lui donner le ticket entier, ou lui dire que le reste existe.
+- Régénérer tous les tickets avant un tour de convergence fait gonfler le diff (125 lignes, 0,36 $ au lieu d'environ 0,10 $). Modifier seulement les lignes visées.
+- Sous Windows, `core.autocrlf` change les octets, donc les empreintes du linéage : `.gitattributes` avec `* -text` dans le dépôt du projet.
+- Le budget du but (10 $, somme du registre) compte le coût de la méthode : 5,57 $ dépensés avant le moindre code de l'outil.

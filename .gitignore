@@ -32,3 +32,8 @@ seances/*/prive/
 
 # Projet test du livre audio : il a son propre dépôt (privé)
 projet-livre-audio/
+
+# Sorties techniques des agents -p (identifiants de session) et caches Python
+brut-meta.txt
+err.txt
+__pycache__/

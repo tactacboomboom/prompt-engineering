@@ -37,3 +37,8 @@ Scripts ajoutés : `scripts/backlog.py` (squelette 19, 20, 23 ; `--prouver` : 7 
 
 ## Questions ouvertes du kernel (non traitées, hors du micro-point)
 Q1 (O-3 sans parent), Q2 (5 défauts AM), Q3 (jointure horizon ↔ MRD, lisibilité), Q4 (ledger AM) : inchangées.
+
+## Clôture
+- Séance close le 2026-12-10, durée 2 h 02 (barre d'état), contexte 99 % (KR-MISS). Agents -p : 1,04 $ (juges 0,90 $, contrôle du déplacement 0,14 $), en plus de 5,68 $.
+- Projet sorti vers `projet-livre-audio/`, dépôt propre `tactacboomboom/projet-livre-audio` (public, historique AJ à AN). Le dépôt principal ne le suit plus.
+- Fichiers de clôture : `comprendre-D.md`, `kernel-AO.md`, findings (section AN), ligne du ledger.
