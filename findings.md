@@ -239,3 +239,10 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Encore un piège faible : supprimer un ticket redondant ne crée pas de trou. Piéger sur ce que la règle vise (un critère que plus personne ne couvre).
 - Coût dit dans la conversation sans le calculer (0,93 $ annoncés, 0,69 $ réels) : sommer le registre avant d'écrire un coût.
 - L'utilisateur lit mieux un brief en tableau ; mais un message de fin d'étape trop chargé (tableaux, codes, 3 demandes) l'a perdu : « je comprends rien ». Un schéma simple et une seule question ont suffi.
+
+### Séance AQ (2026-12-10) : tour 1, partie F (étapes 31 à 33)
+- Même erreur qu'en AM (lignes LF dans un registre CRLF scellé) : le finding existait, mais je n'avais pas relu `findings.md` avant de planifier. Relire les findings avant d'écrire dans un registre.
+- Le budget d'un sprint fixé au planning, puis payé par les agents du planning lui-même, est vide avant le premier ticket (0,70 $ sur 0,72 $). Compter le coût du planning à part, ou fixer le budget après.
+- Un élément que le plan donne comme existant (« pool de 52 rôles ») peut n'exister que hors du dépôt : demander à l'utilisateur où il est avant de contourner. Sa source a fait foi (54 rôles).
+- Un piège qui modifie la donnée de la règle sans la mettre hors règle (un seul ticket en cours, renommé) ne piège rien : le piège doit créer la situation interdite (deux tickets en cours).
+- L'utilisateur demande « c'est quoi » quand un message liste des règles en nombre (« 9 règles ») sans les dire : écrire les règles en clair, une ligne chacune.
