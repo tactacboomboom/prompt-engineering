@@ -1,0 +1,140 @@
+{
+ "verdicts": [
+  {
+   "decision": "audit-opus-2 · MRD-1 (nuance de CT-3)",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "pour la plupart de mes livres, même si une partie peut s'y trouver",
+   "raison": "La nuance de CT-3 est rétablie."
+  },
+  {
+   "decision": "audit-opus-2 · MRD-7",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "Force dominante à déplacer : inconnu (cotation non faite, voir MRD-8).",
+   "raison": "L'affirmation sans parent est retirée ; le renvoi à MRD-8 n'est pas vérifiable ici."
+  },
+  {
+   "decision": "audit-opus-2 · BRD-20",
+   "verdict": "corrigé",
+   "nouveau_defaut": "La routine quotidienne perd son parent BRD direct, ce qui fragilise O-3 et le Hors V1 du PRD.",
+   "citation": "OUT : les livres non libres de droits, dont l'achat d'un livre en ligne pour le transformer.",
+   "raison": "La phrase que MRD-5 et MRD-11 ne portaient pas est retirée."
+  },
+  {
+   "decision": "audit-opus-2 · BRD-2 (statut de la métrique)",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "Statut de la métrique : candidate (non validée) ; sa corrélation avec une valeur externe n'est pas testée.",
+   "raison": "La réserve de MRD-9 est reprise fidèlement."
+  },
+  {
+   "decision": "audit-opus-2 · BRD-1 / BRD-9 (incertitude n = 1)",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "En n = 1, le besoin est introspecté, non observé chez un tiers : l'incertitude causale est plus élevée.",
+   "raison": "La réserve de MRD-3 est reprise et MRD-3 est déclaré parent."
+  },
+  {
+   "decision": "audit-opus-2 · F-4 (liste importée de H-001@v1 via BRD-17)",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "notes et appels de note, y compris les propres notes de l'auteur",
+   "raison": "La précision de l'horizon est rétablie, avec H-001@v1 comme parent selon D3."
+  },
+  {
+   "decision": "audit-opus-2 · O-3",
+   "verdict": "partiel",
+   "nouveau_defaut": "O-3 et la ligne Hors V1 du PRD sont rattachés à BRD-4, qui ne parle pas de routine quotidienne.",
+   "citation": "Objective de fond : augmenter le nombre de livres que je lis par an grâce à l'écoute pendant la course. Aucun KR chiffré n'est posé",
+   "raison": "Le nouveau parent est plus proche, mais il ne porte toujours pas le contenu d'O-3."
+  },
+  {
+   "decision": "audit-opus-2 · S-4",
+   "verdict": "corrigé",
+   "nouveau_defaut": "« un écart entre les deux se verra à l'écoute » n'est pas garanti : le protocole n'écoute que le chapitre 1 et 3 extraits.",
+   "citation": "Moyen supposé : les signets intégrés au PDF, pris comme reflet de la table des matières imprimée ; un écart entre les deux se verra à l'écoute.",
+   "raison": "L'exigence suit la table des matières et les signets sont déclarés comme une supposition."
+  },
+  {
+   "decision": "audit-opus-2 · S-18",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "un par edge case de W-1 (10, 20, 40), plus deux arrêts venus de S-4 (30) et de S-9 (50)",
+   "raison": "L'origine des codes 30 et 50 est déclarée, sans vider la section."
+  },
+  {
+   "decision": "audit-opus-2 · S-21",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "Environnement unique : ma machine, exécution locale",
+   "raison": "Seul le mot sans parent est retiré et les contraintes sourcées restent."
+  },
+  {
+   "decision": "audit-opus-2 · S-19",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "Then un verdict oui ou non existe, donné par moi.",
+   "raison": "La phrase sans parent est retirée et le modèle de critères est conservé."
+  },
+  {
+   "decision": "audit-opus-2 · Hors V1 du PRD",
+   "verdict": "corrigé",
+   "nouveau_defaut": "",
+   "citation": "- Mesurer l'augmentation du nombre de livres lus par an. (⮌ P-1) : Aucun KR chiffré : métrique, baseline et cible inconnues ; non mesuré en v1.",
+   "raison": "La réserve est reportée dans le SRD ; le contenu de P-1 n'est pas vérifiable ici."
+  },
+  {
+   "decision": "audit-sonnet-2 · Exigences du produit (M4B, chapitres, texte de l'auteur seul)",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "exigences produit reprises par D3 (horizon 2e parent)",
+   "raison": "L'interview n'est pas modifiable et l'horizon alimente directement le BRD et le PRD."
+  },
+  {
+   "decision": "audit-sonnet-2 · Liste des passages retirés et absence de contrôle automatique faisant autorité",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "l'interview contient les mots de l'utilisateur, marqués « oui »",
+   "raison": "L'interview n'est pas modifiable et ces exigences viennent de l'horizon selon D3."
+  },
+  {
+   "decision": "audit-sonnet-2 · INT-5 / CT-16 à CT-18 (apprentissage et méfiance envers l'IA)",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "CT-10 et CT-16 à CT-18 attendent l'horizon v2 (D2)",
+   "raison": "Ce sont des propos de l'utilisateur, non modifiables, et l'horizon v2 est différé."
+  },
+  {
+   "decision": "audit-sonnet-2 · CT-10 (seuil de 10 livres)",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "CT-10 et CT-16 à CT-18 attendent l'horizon v2 (D2)",
+   "raison": "Le propos de l'interview est intouchable et son report suit D2."
+  },
+  {
+   "decision": "audit-sonnet-2 · S-9 (égalité stricte phrases gardées / synthétisées)",
+   "verdict": "corrigé",
+   "nouveau_defaut": "Unité ambiguë : l'écart est compté en phrases, alors que le seuil de 5 % porte sur le texte gardé.",
+   "citation": "Le journal compte les phrases gardées et les phrases synthétisées : l'écart doit rester sous 5 % du texte gardé (tolérance de F-5)",
+   "raison": "L'égalité stricte est remplacée par la tolérance du parent, et la jointure est alignée."
+  },
+  {
+   "decision": "audit-sonnet-2 · S-18 (codes 30 et 50 hors edge cases de W-1)",
+   "verdict": "reclassement justifié",
+   "nouveau_defaut": "",
+   "citation": "W-1, F-3, F-5",
+   "raison": "Les codes 30 et 50 sont désormais rattachés à leurs sources, sans supprimer la spécification."
+  }
+ ],
+ "autres": [
+  {
+   "point": "La nuance ajoutée à MRD-1 n'est pas propagée à BRD-1, qui dit encore les livres absents des catalogues sans réserve.",
+   "citation": "des livres libres de droits de ma liste, absents des catalogues existants"
+  },
+  {
+   "point": "Le lien faux BRD-23 ⮌ MRD-11, trouvé par l'échantillon, ne figure pas parmi les corrections appliquées.",
+   "citation": "**non** : recopie du parent sans transformation ; l'aval re-dérive l'amont"
+  }
+ ]
+}

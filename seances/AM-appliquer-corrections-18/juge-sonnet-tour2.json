@@ -1,0 +1,23 @@
+{
+ "defauts": [
+  {
+   "n": 1,
+   "verdict": "réglé",
+   "citation": "Le journal compte les mots du texte gardé et les mots synthétisés : l'écart doit rester sous 5 % des mots gardés (tolérance de F-5) ; au-delà, l'étape s'arrête avec le code d'erreur 50. Ce compte est un garde-fou de la machine : la tolérance de F-5 reste jugée à l'écoute.",
+   "raison": "Le seuil est compté en mots, aligné dans S-18 et la jointure, et le jugement de F-5 reste à l'écoute."
+  },
+  {
+   "n": 2,
+   "verdict": "réglé",
+   "citation": "| F-3 | « selon les chapitres de premier niveau de la table des matières » | supposée |",
+   "raison": "S-4, qui déclare un moyen supposé, est maintenant marquée « supposée »."
+  },
+  {
+   "n": 3,
+   "verdict": "réglé",
+   "citation": "un écart entre les deux n'est vu à l'écoute que s'il touche le chapitre 1 ou les 3 extraits",
+   "raison": "La ligne ne promet plus que tout écart sera détecté et limite la détection au périmètre écouté."
+  }
+ ],
+ "nouveaux": []
+}

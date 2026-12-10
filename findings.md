@@ -205,3 +205,4 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Échantillon de l'étape 18 : 1 lien faux sur 2 (une page recopie sa parente) non vu par les juges : la nilpotence visée par les gabarits n'est contrôlée par personne.
 - L'utilisateur trouve les docs « illisibles, dans le sens humain du terme » : la présentation des docs pour un humain est un sujet à part.
 - Coût : 3,13 $ pour environ 1,05 $ annoncés (dont 2,08 $ pour refaire la chaîne et l'audit avec les gabarits). Une sortie d'agent non gardée avant le parsing JSON a coûté un relancement : écrire la sortie brute avant de la lire.
+- Un heredoc de Git Bash ajoute des lignes LF ; dans un registre CRLF scellé, le test du verrou réécrit le fichier en mode texte et casse le sceau (séance AM). Ajouter aux registres avec Python, en gardant les fins de ligne du fichier.
