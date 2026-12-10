@@ -246,3 +246,6 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Un élément que le plan donne comme existant (« pool de 52 rôles ») peut n'exister que hors du dépôt : demander à l'utilisateur où il est avant de contourner. Sa source a fait foi (54 rôles).
 - Un piège qui modifie la donnée de la règle sans la mettre hors règle (un seul ticket en cours, renommé) ne piège rien : le piège doit créer la situation interdite (deux tickets en cours).
 - L'utilisateur demande « c'est quoi » quand un message liste des règles en nombre (« 9 règles ») sans les dire : écrire les règles en clair, une ligne chacune.
+- Séance AR : un agent `claude -p` sans `--permission-mode acceptEdits` ne peut rien écrire (refus silencieux, coût payé). Le contenu refusé reste lisible dans `permission_denials` du JSON de sortie.
+- Séance AR : un contrôle peut lui-même créer une exigence (CO-1 « mot pour mot », SE-5 qui acceptait tout mot « consigne ») : relire chaque règle du script contre le contrat avant de la croire.
+- Séance AR : une séance `claude -p` « isolée » reçoit quand même l'e-mail et le prénom du compte, l'état git avec les messages de commit, et la consigne de mémoire. La déclaration de contamination l'a montré ; dépôt public = retirer le prénom avant le commit.

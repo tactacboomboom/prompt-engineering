@@ -44,3 +44,4 @@ date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,l
 2026-12-10,AO,prompt-engineering,6.42,17,202,38,77,625,3,0,6,8,8,0,avant_queue,,"agents -p 1,35 $ en plus ; heuristiques non évaluées (vault introuvable)",,38,,
 2026-12-10,AP,prompt-engineering,3.72,11,163,74,148,801,21,0,3,1,1,0,avant_queue,,,,74,,
 2026-12-10,AQ,prompt-engineering,2.89,8,65,68,136,443,1,0,4,3,3,0,avant_queue,,,,68,,
+2026-12-10,AR,prompt-engineering,4.95,14,36,94,189,799,0,0,3,6,6,0,avant_queue,,,,94,,
