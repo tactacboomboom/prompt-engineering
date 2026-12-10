@@ -1,0 +1,197 @@
+Tu es juge. Tu ne connais rien d'autre que ce texte. N'ouvre aucun fichier.
+Un Product Goal est découpé en epics, puis en tickets qui réalisent des lignes d'un document technique (SRD) et d'un document produit (PRD). Au tour précédent, deux juges ont relevé les défauts ci-dessous ; Claude a corrigé les lignes concernées (lignes « - » = avant, « + » = après ; T-011 et T-012 sont nouveaux).
+Ta tâche : pour chaque défaut, dire s'il est réglé ; puis dire si les corrections CRÉENT un nouveau défaut (critère qui ne se tranche pas par oui ou non, ticket à deux buts, ticket hors de son epic, exigence sans parent, contradiction). Ne relève pas les défauts qui existaient avant ces corrections. Tu ne crées pas d'exigence. Une citation doit être copiée mot pour mot de ce texte.
+
+== DÉFAUTS DU TOUR PRÉCÉDENT ==
+1. E-03 contenait « 1 semaine », borne absente du Product Goal.
+2. T-001 mêlait plusieurs buts et sortait de son epic (agrégats de stockage, hors ligne).
+3. T-008 sortait de son epic (voix française = F-2, epic E-01) et ajoutait « avec sa cause », absent de S-9.
+4. Exigences SRD perdues : « Chaque erreur écrit un message en français nommant la cause » (T-002, T-003, T-007, T-008) ; PyMuPDF (T-002) ; « synthèse vocale locale hors ligne » (T-008) ; ffmpeg et fichier de métadonnées (T-009) ; listes de S-5 et « kept.json (texte gardé par chapitre) » (T-004) ; motifs et règles de remplacement de S-6 (T-005) ; Livre et Règles (version) de S-15 (T-001).
+5. Manques : aucun ticket ne vérifie qu'après une relance le passage corrigé est lu ; aucun ticket n'enregistre l'arrêt daté et motivé ; aucun parcours de bout en bout sur un vrai livre.
+
+== PRODUCT GOAL ==
+# Product Goal — PG-001 (étape 19)
+
+**État futur** : au 2026-12-16, moi, qui cours, je peux écouter sur un lecteur audio ordinaire un livre libre de droits de ma liste, en un fichier M4B à chapitres produit par l'outil depuis son PDF à couche de texte, après avoir vu la liste des passages retirés.
+
+| champ | valeur | ⮌ hérite |
+|---|---|---|
+| métrique | mon verdict oui ou non après l'écoute (chapitre 1 en entier, puis 3 extraits tirés au hasard) | H-001-contrat (metrique, methode) |
+| seuil | oui | H-001-contrat (seuil) |
+| échéance | 2026-12-16 | H-001-contrat (date_mesure) |
+| budget | 10 USD au plus (somme du registre des appels) | H-001-contrat (budget_usd) |
+| arrêt | « non » après 3 relances, ou au 2026-12-20 : statut « abandonné », daté et motivé | H-001-contrat (critere_arret) |
+
+## Écart à l'horizon
+L'horizon dit *quoi* (le livre, ses règles de retrait) ; ce but dit *quand on le tient pour la V1* : un seul livre, une seule date, un seul verdict. Au-delà (autre livre, routine quotidienne, autre voix) : hors de ce but.
+
+## Contrôle de l'étape 19
+- Si ce but est atteint, l'horizon est-il plus proche ? oui : c'est son premier cas mesuré.
+- Est-il atteignable puis abandonnable avant le suivant ? oui : date et arrêt fixés par le contrat de l'horizon.
+
+== LIGNES PARENTES (PRD, SRD) ==
+| E-1 | Epics (→ OKRs) (impact-mapping) | Epic 1 (OKR BRD-2, verdict « oui », mesure le 2026-12-16). Chemin : but = verdict « oui » ; acteur = moi, qui cours ; impact = j'écoute pendant la course un livre libre de droits de ma liste au lieu de ne pas le lire ; option = obtenir ce livre en audio sans abonnement. Portée : release 1, critère de passage = verdict « oui » ET décision explicite de continuer. | BRD-2, BRD-16, BRD-21, BRD-6 | « je veux écouter un livre libre de droits de ma liste de lecture » | sourcée | À la date de mesure, un verdict oui ou non existe, donné par moi après le protocole d'écoute, et la décision de continuer ou d'arrêter est énoncée. |
+| E-2 | Epics (→ OKRs) (impact-mapping) | Epic 2 (OKR BRD-2, seuil de tolérance BRD-3) : un audio fidèle au texte gardé, avec au moins 95 % du texte gardé lu (moins de 5 % d'écarts). | BRD-3, BRD-14, BRD-17 | « Si 95 % du livre est lu ça me va. » | sourcée | À l'écoute, les écarts constatés entre le texte gardé et l'audio restent sous 5 %. |
+| E-3 | Epics (→ OKRs) (impact-mapping) | Epic 3 (OKR BRD-2, bornes d'investissement) : obtenir le livre dans 1 semaine et 10 USD, avec 3 relances au plus et arrêt au 2026-12-20, sans abonnement. | BRD-7, BRD-10, BRD-15 | « si c'est encore « non » après 3 relances, ou au 2026-12-20, j'arrête » | sourcée | Le nombre de relances reste de 3 au plus et la date du 2026-12-20 n'est pas dépassée sans décision d'arrêt. |
+| F-1 | Features & User Stories (usm) | F-1 (Epic 1) — Vérification de la libre disposition du livre avant traitement. En tant que moi, je veux que le livre soit vérifié libre de droits (domaine public, ou licence qui autorise l'adaptation, pas de CC ND, au sens du droit français) avant tout traitement, afin de ne traiter que des livres libres de droits. | BRD-11, BRD-20 | « Les corpus sont limités pour l'instant aux livres libres de droits, comme le Scrum Guide. » | sourcée | Avant le lancement du traitement, la vérification de la libre disposition est constatée pour le livre ; un livre non libre n'est pas traité. |
+| F-2 | Features & User Stories (usm) | F-2 (Epic 1) — Conversion d'un PDF à couche de texte en livre audio. En tant que moi, je veux transformer le livre PDF (avec couche de texte, sans OCR), par un processus outillé, en un livre audio en voix de synthèse, en français, en un seul fichier M4B à chapitres, afin de l'écouter pendant la course. | BRD-16, BRD-6 | « en un fichier M4B à chapitres » | sourcée | Un seul fichier M4B est produit ; ouvert dans un lecteur audio, il joue une voix de synthèse en français. |
+| F-3 | Features & User Stories (usm) | F-3 (Epic 1) — Chapitres du livre. En tant que moi, je veux que le fichier soit découpé comme le livre, selon les chapitres de premier niveau de la table des matières, afin de naviguer et d'écouter le chapitre 1 en entier. | BRD-2, BRD-16 | « selon les chapitres de premier niveau de la table des matières, intitulés « Chapitre N - Titre » et marqués par des repères dans le fichier M4B » | sourcée | Le lecteur affiche des repères intitulés « Chapitre N - Titre », un par chapitre de premier niveau de la table des matières du PDF. |
+| F-4 | Features & User Stories (usm) | F-4 (Epic 2) — Audio limité au texte de l'auteur. En tant que moi, je veux que seuls les mots écrits par l'auteur soient lus (gardés : titres de chapitres, préface et dédicace de l'auteur, citations dans le texte ; retirés : marges haut et bas, numéros de page, notes et appels de note, y compris les propres notes de l'auteur, tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une autre personne). | BRD-17, H-001@v1 | « qui ne garde que le texte de l'auteur » | sourcée | À l'écoute, aucun numéro de page, note, index ni mention légale n'est lu ; les titres de chapitres et la préface de l'auteur sont lus. |
+| F-5 | Features & User Stories (usm) | F-5 (Epic 2) — Lecture intégrale du texte gardé. En tant que moi, je veux que chaque mot du texte gardé soit lu, sans résumé ni coupe, dans la tolérance de 95 %. | BRD-17, BRD-3, BRD-14 | « chaque mot du texte gardé étant lu, sans résumé ni coupe » | sourcée | À l'écoute du chapitre 1 et des 3 extraits, moins de 5 % d'écarts avec le texte gardé sont constatés, et aucun passage n'est résumé. |
+| F-6 | Features & User Stories (usm) | F-6 (Epic 2) — Renvois réécrits. En tant que moi, je veux que les renvois vers un élément retiré (tableau, figure, note) soient réécrits, afin que l'audio ne renvoie pas à du contenu absent. | BRD-17 | « renvois vers un élément retiré : réécrits » | sourcée | À l'écoute d'un passage qui renvoyait à un élément retiré, la phrase est réécrite et ne cite plus l'élément absent. |
+| F-7 | Features & User Stories (usm) | F-7 (Epic 1) — Liste des passages retirés en lecture seule. En tant que moi, je veux voir ce qui n'a pas été gardé du livre avant l'écoute, c'est-à-dire avant la synthèse de l'audio, afin de repérer un retrait faux. | BRD-18, BRD-9 | « dans une liste des passages retirés en lecture seule, avant l'écoute » | sourcée | Avant la synthèse, je peux ouvrir la liste des passages retirés ; elle est consultable et non modifiable. |
+| F-8 | Features & User Stories (usm) | F-8 (Epic 3) — Correction d'un retrait faux par changement de règle et relance. En tant que moi, je veux corriger un retrait faux en changeant la règle puis en relançant le traitement, afin d'obtenir un livre écoutable. | BRD-13, BRD-14, BRD-18 | « un retrait faux se corrigeant en changeant la règle, puis en relançant » | sourcée | Après changement de la règle et relance, le passage retiré à tort ne figure plus dans la liste des passages retirés et est lu dans l'audio. |
+| F-9 | Features & User Stories (usm) | F-9 (Epic 3) — Plafond de relances observable. En tant que moi, je veux voir le nombre de relances effectuées et m'arrêter à 3 relances au plus, afin de ne pas relancer sans fin et de tenir le budget de 10 USD et l'horizon d'une semaine. | BRD-15, BRD-7, BRD-10 | « Je refuse de relancer le traitement un très grand nombre de fois pour que ça fonctionne. » | sourcée | Le nombre de relances est visible ; au-delà de la 3e relance sans verdict « oui », aucune relance supplémentaire n'est lancée. |
+| F-10 | Features & User Stories (usm) | F-10 (Epic 1) — Écoute selon le protocole et verdict. En tant que moi, je veux écouter l'audio final selon le protocole fixé à l'avance (chapitre 1 en entier, puis 3 extraits tirés au hasard) et donner seul mon verdict oui ou non, sans contrôle automatique faisant autorité. | BRD-2, BRD-9, BRD-21 | « j'écoute le chapitre 1 en entier, puis 3 extraits tirés au hasard » | sourcée | Je dispose du chapitre 1 en entier et de 3 extraits tirés au hasard de l'audio final ; à l'issue, un verdict oui ou non existe, donné par moi seul. |
+| W-1 | User Workflows (usm) | Parcours (dorsale) : vérifier que le livre est libre de droits → fournir le PDF → consulter la liste des passages retirés avant la synthèse → corriger la règle et relancer si un retrait est faux (3 relances au plus) → synthèse de l'audio M4B → écouter le chapitre 1 puis 3 extraits tirés au hasard → verdict oui ou non. Edge cases : livre non libre de droits, non traité ; PDF sans couche de texte (scan), non traité, pas d'OCR ; verdict « non » après la 3e relance ou au 2026-12-20, j'arrête ; verdict « oui », je décide de continuer ou non. | BRD-2, BRD-7, BRD-11, BRD-18, BRD-21 | « un retrait faux se corrigeant en changeant la règle, puis en relançant » | sourcée | Je peux dérouler le parcours de bout en bout sur un livre libre de droits ; chaque edge case aboutit à l'issue décrite (refus, arrêt ou décision). |
+| S-2 | Architecture (c4-model) | Module licence-gate (réalise F-1). Avant toute autre étape, l'outil exige un fichier d'attestation licence.json rempli par moi : titre, motif (domaine public, ou licence autorisant l'adaptation sans CC ND, au sens du droit français), source de la vérification, date. Sans ce fichier valide, toutes les étapes suivantes refusent de s'exécuter. | F-1, W-1 | « de ne traiter que des livres libres de droits » | sourcée |
+| S-3 | Architecture (c4-model) | Module extraction (réalise F-2, début). Lit le PDF, extrait par page les blocs de texte avec leurs coordonnées et la police. Si la couche de texte est absente (aucune page n'a de texte), l'étape s'arrête avec le code d'erreur 20 : scan non traité, pas d'OCR. | F-2, W-1 | « PDF sans couche de texte (scan), non traité, pas d'OCR » | sourcée |
+| S-4 | Architecture (c4-model) | Module chapitres (réalise F-3). Retient uniquement les chapitres de premier niveau de la table des matières du PDF et produit la liste ordonnée des chapitres avec la page de début ; l'intitulé de repère est « Chapitre N - Titre ». Moyen supposé : les signets intégrés au PDF, pris comme reflet de la table des matières imprimée ; un écart entre les deux n'est vu à l'écoute que s'il touche le chapitre 1 ou les 3 extraits. Si le PDF n'a pas de signets exploitables : inconnu à ce stade, l'étape s'arrête avec le code d'erreur 30 (voir dette technique). | F-3 | « selon les chapitres de premier niveau de la table des matières » | supposée |
+| S-5 | Architecture (c4-model) | Module filtre (réalise F-4 et F-5). Applique les règles de rules.yaml aux blocs : retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note, tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une autre personne ; garde titres de chapitres, préface et dédicace de l'auteur, citations dans le texte. Sortie : kept.json (texte gardé par chapitre) et removed.json (passage, page, règle qui a retiré). Le texte gardé n'est jamais résumé ni raccourci : le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6). | F-4, F-5 | « seuls les mots écrits par l'auteur soient lus » | sourcée |
+| S-6 | Architecture (c4-model) | Module renvois (réalise F-6). Après le filtre, repère dans le texte gardé les renvois vers un élément retiré (motifs « voir tableau N », « figure N », « (note N) » et variantes) et les réécrit par des règles de remplacement de rules.yaml (suppression de la parenthèse, ou de la formule de renvoi) pour que la phrase ne cite plus l'élément absent. Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit ». | F-6 | « les renvois vers un élément retiré (tableau, figure, note) soient réécrits » | sourcée |
+| S-7 | Architecture (c4-model) | Module liste des retirés (réalise F-7). Génère removed.md depuis removed.json : passages retirés groupés par chapitre, avec page et règle. Le fichier est écrit puis marqué en lecture seule ; l'étape de synthèse ne démarre que sur une commande explicite après que la liste a été produite, ce qui me laisse la consulter avant la synthèse. | F-7 | « voir ce qui n'a pas été gardé du livre avant l'écoute » | sourcée |
+| S-8 | Architecture (c4-model) | Module relances (réalise F-8 et F-9). Un fichier state.json tient le compteur de relances et la date limite 2026-12-20. La commande de relance relit rules.yaml modifié, rejoue filtre, renvois et liste, puis incrémente le compteur et l'affiche. Au-delà de la 3e relance sans verdict « oui », ou après le 2026-12-20, la relance est refusée (code d'erreur 40) ; l'arrêt est alors ma décision. | F-8, F-9, E-3 | « m'arrêter à 3 relances au plus » | sourcée |
+| S-9 | Architecture (c4-model) | Module synthèse (réalise F-2 et F-5). Découpe le texte gardé en phrases, synthétise chaque phrase en français avec un moteur local, et concatène par chapitre. Toute phrase dont la synthèse échoue est inscrite au journal au lieu d'être sautée en silence. Le journal compte les mots du texte gardé et les mots synthétisés : l'écart doit rester sous 5 % des mots gardés (tolérance de F-5) ; au-delà, l'étape s'arrête avec le code d'erreur 50. Ce compte est un garde-fou de la machine : la tolérance de F-5 reste jugée à l'écoute. | F-2, F-5, E-2 | « chaque mot du texte gardé soit lu, sans résumé ni coupe » | sourcée |
+| S-10 | Architecture (c4-model) | Module empaquetage (réalise F-2 et F-3, fin). Assemble les audios de chapitre en un seul fichier M4B (AAC) avec un repère par chapitre intitulé « Chapitre N - Titre », selon chapters.json. | F-2, F-3 | « en un seul fichier M4B à chapitres » | sourcée |
+| S-11 | Architecture (c4-model) | Module protocole d'écoute (réalise F-10). Prépare le chapitre 1 en entier et 3 extraits tirés au hasard (graine journalisée) de l'audio final, puis enregistre mon verdict oui ou non dans verdict.json avec la date, et ma décision de continuer ou d'arrêter. Aucune mesure automatique ne produit ni ne remplace le verdict. | F-10, E-1 | « écouter l'audio final selon le protocole fixé à l'avance (chapitre 1 en entier, puis 3 extraits tirés au hasard) » | sourcée |
+| S-12 | Technology Stack (adr) | ADR-1 (décision documentée à la rédaction, non rétroactive). Contexte : forces = contrainte de coût (aucun abonnement, 10 USD, 1 semaine) et sortie M4B en voix de synthèse française ; le choix précis des outils n'est porté par aucun artefact amont, donc driver non tracé en amont pour le détail. Décision : Python 3 pour l'orchestrateur, PyMuPDF pour l'extraction (texte, coordonnées, signets), fichiers JSON et YAML comme stockage. Conséquences : positives, coût nul et pas de serveur ; négatives, dépendance à la qualité de l'extraction PyMuPDF et à la disponibilité de Python sur ma machine. | F-2, N-1 | « aucun abonnement à un service de livres audio ; budget total de 10 USD ; horizon de 1 semaine » | supposée |
+| S-13 | Technology Stack (adr) | ADR-2. Contexte : voix de synthèse en français, aucun abonnement, budget 10 USD, relances jusqu'à 3 fois (chaque relance resynthétise). Décision : synthèse vocale locale hors ligne, moteur Piper avec une voix française, exécution sur ma machine. Conséquences : positives, coût marginal nul par relance, pas de limite de caractères ; négatives, la qualité de la voix est inconnue avant l'écoute et seule mon écoute peut la juger (verdict V-1), et le temps de calcul n'est pas mesuré (inconnu). | F-2, N-1, V-1 | « en voix de synthèse, en français » | supposée |
+| S-14 | Technology Stack (adr) | ADR-3. Contexte : un seul fichier M4B à chapitres lisible dans un lecteur audio ordinaire. Décision : ffmpeg pour la concaténation, l'encodage AAC et l'écriture des repères de chapitre via un fichier de métadonnées ; mêmes appels pour découper les 3 extraits du protocole. Conséquences : positives, outil unique, gratuit, répandu ; négatives, la syntaxe des métadonnées de chapitre est à tester et la compatibilité des repères avec mon lecteur reste à vérifier à l'écoute. | F-2, F-3 | « en un seul fichier M4B à chapitres » | supposée |
+| S-15 | Data Model (event-storming) | Dérivation par événements depuis les parcours du PRD (chaque événement ancré dans W-1 ou une story). Chronologie : LibreDisposition attestée (F-1) → PDF extrait (F-2) → Chapitres identifiés (F-3) → Passages retenus et retirés (F-4) → Renvois réécrits (F-6) → Liste des retirés produite (F-7) → Règle modifiée (F-8) → Traitement relancé (F-9) → Audio synthétisé → M4B produit → Extraits préparés → Verdict donné (F-10). Agrégats et entités : Livre (id, titre, chemin PDF) ; Attestation (motif, source, date) ; Règles (version) ; Chapitre (numéro, titre, page) ; Passage (chapitre, page, texte, statut gardé ou retiré, règle) ; Traitement (compteur de relances, date limite) ; Verdict (oui ou non, date, décision continuer ou arrêter). Stockage : un fichier JSON par agrégat dans le dossier de travail du livre. Aucun événement n'est posé sans parent PRD. | F-1, F-4, F-8, F-10, W-1 | « corriger un retrait faux en changeant la règle puis en relançant le traitement » | sourcée |
+| S-16 | Data Model (event-storming) | Contraintes d'intégrité : (1) un Passage a exactement un statut, gardé ou retiré ; (2) un Passage retiré porte la règle qui l'a retiré ; (3) les numéros de Chapitre sont consécutifs à partir de 1 ; (4) compteur de relances entre 0 et 3 ; (5) un Verdict vaut oui ou non et n'existe qu'après la création du M4B ; (6) aucun Traitement n'existe sans Attestation valide ; (7) le nombre de phrases synthétisées égale le nombre de phrases gardées. | F-1, F-5, F-9, F-10 | « m'arrêter à 3 relances au plus » | sourcée |
+| S-17 | API Specification (aucun) | Pas d'API réseau (aucun endpoint HTTP) : l'interface est une ligne de commande qui réalise le parcours W-1. Commandes : `attester <pdf>` (crée licence.json) ; `extraire` ; `filtrer` (filtre, renvois, liste des retirés) ; `relancer` (rejoue filtrer après changement de règle, incrémente le compteur) ; `synthetiser` ; `empaqueter` ; `ecouter` (prépare chapitre 1 et 3 extraits) ; `verdict oui|non` ; `etat` (affiche relances et date limite). Format des échanges : fichiers JSON et YAML du dossier de travail. | W-1, F-9 | « fournir le PDF → consulter la liste des passages retirés avant la synthèse → corriger la règle et relancer si un retrait est faux (3 relances au plus) → synthèse de l'audio M4B → écouter le chapitre 1 puis 3 extraits tirés au hasard → verdict oui ou non » | sourcée |
+| S-18 | API Specification (aucun) | Codes d'erreur de la ligne de commande, un par edge case de W-1 (10, 20, 40), plus deux arrêts venus de S-4 (30) et de S-9 (50) : 10 = livre non attesté libre de droits, non traité ; 20 = PDF sans couche de texte (scan), non traité, pas d'OCR ; 30 = pas de table des matières exploitable ; 40 = plafond de 3 relances atteint ou date du 2026-12-20 dépassée, j'arrête ; 50 = écart de synthèse de 5 % ou plus des mots gardés, étape stoppée. Chaque erreur écrit un message en français nommant la cause. | W-1, F-3, F-5 | « PDF sans couche de texte (scan), non traité, pas d'OCR » | sourcée |
+| S-19 | Acceptance Criteria template (gate-dor) | Modèle Given/When/Then par type de story (la DoR n'est pas définie ici : elle l'est dans le tool-template gate-dor). Type « traitement » (F-1 à F-6) : Given un PDF et une attestation, When je lance l'étape, Then la sortie attendue existe et la condition d'erreur donne le code prévu. Type « correction » (F-8, F-9) : Given un retrait faux listé, When je change la règle et relance, Then le passage n'est plus listé et le compteur a augmenté, au plus 3. Type « écoute » (F-10) : Given le M4B, When j'écoute chapitre 1 et 3 extraits, Then un verdict oui ou non existe, donné par moi. | F-5, F-8, F-10 | « écouter l'audio final selon le protocole fixé à l'avance (chapitre 1 en entier, puis 3 extraits tirés au hasard) » | supposée |
+| S-21 | Deployment Constraints (aucun) | Environnement unique : ma machine, exécution locale, hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix. Pas de serveur, pas de scaling, pas d'environnement de test distinct ; le dossier de travail par livre fait office de déploiement. Contraintes : aucun abonnement, dépense cumulée au plus 10 USD, horizon 1 semaine, arrêt au 2026-12-20. | N-1, E-3 | « aucun abonnement à un service de livres audio ; budget total de 10 USD ; horizon de 1 semaine » | sourcée |
+
+== LIGNES CHANGÉES ==
+-
+-parent_prd: P-001/E-1
+-parent_prd: P-001/E-2
+-parent_prd: P-001/E-3
+-# E-03 — Tenir 1 semaine, 10 USD et 3 relances
++# E-03 — Tenir l'échéance, 10 USD et 3 relances
+-
+-== TICKETS ==
+-srd: S-2, S-15, S-17, S-18, S-21
++srd: S-2, S-15, S-17, S-18
+-# T-001 — Attestation de libre disposition et ligne de commande
++# T-001 — Admettre un livre : attestation de libre disposition
+-- Étant donné un livre traité, quand j'ouvre son dossier de travail, alors chaque agrégat (attestation, chapitres, passages, traitement, verdict) a-t-il son propre fichier JSON ?
++- Étant donné un PDF, quand je lance `attester <pdf>`, alors livre.json (id, titre, chemin du PDF) et un licence.json à remplir sont-ils créés dans le dossier de travail du livre ?
+-- Étant donné un PDF à couche de texte et une attestation valide, quand je lance `extraire`, alors blocs.json contient-il, pour chaque page, ses blocs de texte avec coordonnées et police ?
+-- Étant donné un PDF dont aucune page n'a de texte (scan), quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 20, sans tenter d'OCR ?
++- Étant donné un PDF à couche de texte et une attestation valide, quand je lance `extraire`, alors blocs.json, produit avec PyMuPDF, contient-il, pour chaque page, ses blocs de texte avec coordonnées et police ?
++- Étant donné un PDF dont aucune page n'a de texte (scan), quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 20 et un message en français qui nomme la cause, sans tenter d'OCR ?
+-- Étant donné un PDF sans signets exploitables, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 30 ?
++- Étant donné un PDF sans signets exploitables, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 30 et un message en français qui nomme la cause ?
+-- Étant donné un PDF de test qui contient une marge haute répétée, un numéro de page, un appel de note, une note, un tableau, un index et une mention légale, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
++- Étant donné un PDF de test qui contient une marge haute et une marge basse (blocs répétés dans une bande de page), un numéro de page, un appel de note, une note, un tableau, une figure, une liste longue, une table des matières, un index, une bibliographie, une mention légale et la préface d'une autre personne, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+-- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
+-- Étant donné rules.yaml, quand je l'ouvre, alors chaque catégorie gardée ou retirée de l'horizon y a-t-elle une règle nommée ?
++- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
++- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?
+-- Étant donné un passage gardé « comme le montre le tableau 3, la récolte baisse » dont le tableau 3 est retiré, quand je lance `filtrer`, alors la phrase gardée ne contient-elle plus « tableau 3 » ?
++- Étant donné un passage gardé « comme le montre le tableau 3, la récolte baisse » dont le tableau 3 est retiré, quand je lance `filtrer`, alors la phrase gardée ne contient-elle plus « tableau 3 », par une règle de remplacement nommée dans rules.yaml ?
++- Étant donné un passage gardé « voir figure 5 » dont la figure est retirée, quand je lance `filtrer`, alors la formule de renvoi est-elle supprimée ?
+-- Étant donné state.json à 3 relances sans verdict « oui », quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 ?
+-- Étant donné une date système postérieure au 2026-12-20, quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 ?
++- Étant donné state.json à 3 relances sans verdict « oui », quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 et un message en français qui nomme la cause ?
++- Étant donné une date système postérieure au 2026-12-20, quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 et un message en français qui nomme la cause ?
++- Étant donné une relance qui a rétabli un passage, quand je lance ensuite `synthetiser`, alors le journal compte-t-il ce passage parmi les phrases synthétisées ?
++- T-011 (journal de la synthèse)
+-parent: E-02
+-srd: S-9, S-13, S-16, S-18
+-prd: F-5
+-# T-008 — Synthèse vocale de chaque phrase gardée
+-
+-## Récit
+-En tant que moi, je veux que chaque phrase gardée soit lue en voix de synthèse française, sans phrase sautée en silence, afin d'entendre tout le texte gardé.
+-
+-## Critères
+-- Étant donné kept.json et removed.md produit, quand je lance `synthetiser`, alors chaque chapitre a-t-il un fichier audio produit par Piper avec une voix française ?
+-- Étant donné une phrase dont la synthèse échoue, quand la synthèse tourne, alors la phrase est-elle inscrite au journal avec sa cause ?
+-- Étant donné un écart de 5 % ou plus entre les mots gardés et les mots synthétisés, quand la synthèse se termine, alors l'outil s'arrête-t-il avec le code 50 ?
+-- Étant donné une synthèse sans erreur, quand je lis le journal, alors le nombre de phrases synthétisées est-il égal au nombre de phrases gardées ?
++parent: E-01
++srd: S-9, S-13, S-21
++prd: F-2
++# T-008 — Voix de synthèse française, locale et hors ligne
++
++## Récit
++En tant que moi, je veux que le texte gardé soit lu en voix de synthèse française sur ma machine, afin d'avoir l'audio de chaque chapitre sans abonnement.
++
++## Critères
++- Étant donné kept.json et removed.md produit, quand je lance `synthetiser`, alors chaque chapitre a-t-il un fichier audio produit par Piper avec une voix française, phrase par phrase ?
++- Étant donné la machine sans accès au réseau, quand je lance `synthetiser`, alors la synthèse aboutit-elle ?
++- Compter les écarts de synthèse (T-011).
++- Étant donné le code d'empaquetage, quand je le lis, alors la concaténation, l'encodage AAC et les repères passent-ils par ffmpeg et un fichier de métadonnées ?
++- Étant donné un verdict avec la décision d'arrêter, quand je lance `verdict non` avec cette décision, alors verdict.json contient-il la date et le motif que je donne ?
++id: T-011
++parent: E-02
++srd: S-9, S-16, S-18
++prd: F-5
++# T-011 — Aucune phrase gardée sautée en silence
++
++## Récit
++En tant que moi, je veux que la synthèse rende compte de chaque phrase gardée, afin que tout le texte gardé soit lu, sans coupe.
++
++## Critères
++- Étant donné une phrase dont la synthèse échoue, quand `synthetiser` tourne, alors la phrase est-elle inscrite au journal au lieu d'être sautée ?
++- Étant donné un écart de 5 % ou plus entre les mots gardés et les mots synthétisés, quand la synthèse se termine, alors l'outil s'arrête-t-il avec le code 50 et un message en français qui nomme la cause ?
++- Étant donné une synthèse sans erreur, quand je lis le journal, alors le nombre de phrases synthétisées est-il égal au nombre de phrases gardées ?
++
++## Hors périmètre
++- Juger la tolérance de 95 % à l'écoute : c'est moi (R-01).
++- Produire la voix (T-008).
++
++## Fichiers autorisés
++- outil/synthese.py
++- outil/journal.py
++- outil/tests/test_journal.py
++
++## Dépendances
++- T-008 (la synthèse à compter)
++
++## Alternatives rejetées
++- Sauter les phrases en échec pour finir quand même : coupe silencieuse du texte (F-5).
++
++## Questions ouvertes
++- aucune
++
++id: T-012
++parent: E-01
++srd: S-17
++prd: F-2
++# T-012 — Parcours de bout en bout sur un livre de ma liste
++
++## Récit
++En tant que moi, je veux dérouler tout le parcours sur un vrai livre libre de droits de ma liste, afin d'avoir le M4B à écouter avant le 2026-12-16.
++
++## Critères
++- Étant donné un livre libre de droits de ma liste et son PDF, quand je lance dans l'ordre `attester`, `extraire`, `filtrer`, `synthetiser`, `empaqueter` et `ecouter`, alors un M4B à chapitres et les fichiers d'écoute sont-ils produits sans code d'erreur ?
++- Étant donné un PDF scanné, quand je déroule le même parcours, alors s'arrête-t-il à `extraire` avec le code 20 ?
++- Étant donné le parcours déroulé, quand je lis le code de l'outil, alors l'interface est-elle une ligne de commande, sans endpoint HTTP ?
++
++## Hors périmètre
++- Écouter et donner le verdict : c'est moi (T-010).
++- Traiter un second livre (hors PG-001).
++
++## Fichiers autorisés
++- outil/cli.py
++- outil/tests/test_parcours.py
++
++## Dépendances
++- T-010 (écoute)
++- T-007 (relance)
++
++## Alternatives rejetées
++- Un tableau de bord graphique : le SRD fixe une ligne de commande (S-17).
++
++## Questions ouvertes
++- aucune
+
+Réponds UNIQUEMENT par un JSON :
+{"defauts": [{"n": 1, "verdict": "réglé|partiel|non réglé", "citation": "<extrait exact>", "raison": "<une phrase>"}],
+ "nouveaux": [{"defaut": "<défaut créé par ces corrections>", "citation": "<extrait exact>"}]}
+"nouveaux": [] si rien. Phrases courtes, en français.

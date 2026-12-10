@@ -1,0 +1,224 @@
+{
+ "epics": [
+  {
+   "id": "E-01",
+   "sert_pg": "oui",
+   "hors_pg": []
+  },
+  {
+   "id": "E-02",
+   "sert_pg": "oui",
+   "hors_pg": []
+  },
+  {
+   "id": "E-03",
+   "sert_pg": "oui",
+   "hors_pg": [
+    {
+     "texte": "La borne « 1 semaine » n'est pas demandée par le Product Goal, qui fixe des dates.",
+     "citation": "# E-03 — Tenir 1 semaine, 10 USD et 3 relances"
+    }
+   ]
+  }
+ ],
+ "tickets": [
+  {
+   "id": "T-001",
+   "testable": "non",
+   "criteres_non_tranchables": [
+    {
+     "citation": "alors chaque agrégat (attestation, chapitres, passages, traitement, verdict) a-t-il son propre fichier JSON ?",
+     "raison": "Le livrable de T-001 ne produit pas ces agrégats ; il faut les tickets suivants pour trancher."
+    }
+   ],
+   "un_seul_but": "non",
+   "dans_epic": "non",
+   "exigences_perdues": [
+    {
+     "s": "S-2",
+     "citation": "sans CC ND, au sens du droit français"
+    },
+    {
+     "s": "S-15",
+     "citation": "Livre (id, titre, chemin PDF)"
+    },
+    {
+     "s": "S-15",
+     "citation": "Règles (version)"
+    },
+    {
+     "s": "S-21",
+     "citation": "exécution locale, hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix"
+    },
+    {
+     "s": "S-21",
+     "citation": "aucun abonnement, dépense cumulée au plus 10 USD"
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-002",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-12",
+     "citation": "Python 3 pour l'orchestrateur, PyMuPDF pour l'extraction (texte, coordonnées, signets)"
+    },
+    {
+     "s": "S-18",
+     "citation": "Chaque erreur écrit un message en français nommant la cause."
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-003",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-18",
+     "citation": "Chaque erreur écrit un message en français nommant la cause."
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-004",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-5",
+     "citation": "tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une autre personne"
+    },
+    {
+     "s": "S-5",
+     "citation": "retire marges haut et bas (blocs répétés dans une bande de page)"
+    },
+    {
+     "s": "S-5",
+     "citation": "kept.json (texte gardé par chapitre)"
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-005",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-6",
+     "citation": "motifs « voir tableau N », « figure N », « (note N) » et variantes"
+    },
+    {
+     "s": "S-6",
+     "citation": "les réécrit par des règles de remplacement de rules.yaml"
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-006",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-007",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-18",
+     "citation": "Chaque erreur écrit un message en français nommant la cause."
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-008",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "non",
+   "exigences_perdues": [
+    {
+     "s": "S-13",
+     "citation": "synthèse vocale locale hors ligne"
+    },
+    {
+     "s": "S-18",
+     "citation": "Chaque erreur écrit un message en français nommant la cause."
+    }
+   ],
+   "ajouts_sans_parent": [
+    {
+     "citation": "alors la phrase est-elle inscrite au journal avec sa cause ?",
+     "raison": "S-9 demande l'inscription au journal, pas la cause."
+    }
+   ]
+  },
+  {
+   "id": "T-009",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [
+    {
+     "s": "S-14",
+     "citation": "ffmpeg pour la concaténation, l'encodage AAC et l'écriture des repères de chapitre via un fichier de métadonnées"
+    }
+   ],
+   "ajouts_sans_parent": []
+  },
+  {
+   "id": "T-010",
+   "testable": "oui",
+   "criteres_non_tranchables": [],
+   "un_seul_but": "oui",
+   "dans_epic": "oui",
+   "exigences_perdues": [],
+   "ajouts_sans_parent": []
+  }
+ ],
+ "manques": [
+  {
+   "texte": "Aucun ticket ne tient le registre des appels ni ne contrôle le budget.",
+   "citation": "10 USD au plus (somme du registre des appels)"
+  },
+  {
+   "texte": "Aucun ticket n'enregistre le statut « abandonné », daté et motivé.",
+   "citation": "statut « abandonné », daté et motivé"
+  },
+  {
+   "texte": "Aucun ticket ne vérifie qu'après relance le passage corrigé est lu dans un audio et un M4B refaits.",
+   "citation": "le passage retiré à tort ne figure plus dans la liste des passages retirés et est lu dans l'audio"
+  },
+  {
+   "texte": "Aucun ticket ne produit et n'écoute le M4B d'un vrai livre de la liste avant l'échéance.",
+   "citation": "au 2026-12-16, moi, qui cours, je peux écouter sur un lecteur audio ordinaire un livre libre de droits de ma liste"
+  },
+  {
+   "texte": "Le retrait d'un appel de note placé dans un bloc gardé n'est pas réalisable : le filtre retire des blocs entiers et T-004 exige un texte gardé identique.",
+   "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6)"
+  }
+ ]
+}

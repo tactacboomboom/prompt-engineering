@@ -29,3 +29,6 @@ seances/Q-revue-de-la-seance-o/etape7-executer/fuites-script.md
 
 # Mots exacts non publiables (noms privés) : un dossier prive/ par séance
 seances/*/prive/
+
+# Projet test du livre audio : il a son propre dépôt (privé)
+projet-livre-audio/

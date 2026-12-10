@@ -1,0 +1,17 @@
+Tu es un agent de contrôle. Contrat : contrats/C-021-controle-deplacement.json (lis-le d'abord). Le dossier courant est un projet qu'on vient de déplacer.
+Lance, depuis le dossier courant, chacune de ces commandes, une par une, sans rien modifier ni corriger :
+1. python -X utf8 tests/verrous/rejouer.py
+2. python -X utf8 scripts/lineage.py
+3. python -X utf8 scripts/verrous/v_lineage.py
+4. python -X utf8 scripts/verrous/v_figes.py
+5. python -X utf8 scripts/verrous/v_registres.py
+6. python -X utf8 scripts/verrous/v_budget.py
+7. python -X utf8 scripts/backlog.py
+8. python -X utf8 scripts/backlog.py --prouver
+9. python -X utf8 scripts/dor.py --correspondance
+10. python -X utf8 scripts/dor.py --prouver
+11. python -X utf8 scripts/dod.py --prouver
+12. grep -rn "AJ-tour-1-etapes-1-a-8" . --include=*.py --include=*.json --include=*.yml --include=*.md --include=*.txt (cherche l'ancien chemin ; aucun résultat = passe)
+Pour chacune : recopie le code de sortie et la dernière ligne de la sortie, mot pour mot. « passe » = code 0 (pour la 12 : aucun résultat).
+Réponds UNIQUEMENT par un JSON :
+{"controles": [{"n": 1, "commande": "...", "code": 0, "derniere_ligne": "...", "passe": "oui|non"}], "ancien_chemin": ["<lignes trouvées par la 12>"]}

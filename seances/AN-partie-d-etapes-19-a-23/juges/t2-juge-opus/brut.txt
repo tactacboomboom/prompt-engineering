@@ -1,0 +1,14 @@
+```json
+{"defauts": [
+ {"n": 1, "verdict": "réglé", "citation": "# E-03 — Tenir l'échéance, 10 USD et 3 relances", "raison": "La borne « 1 semaine » est remplacée par l'échéance du Product Goal."},
+ {"n": 2, "verdict": "réglé", "citation": "# T-001 — Admettre un livre : attestation de libre disposition", "raison": "Le critère des agrégats et S-21 sont retirés ; il reste un seul but, admettre le livre."},
+ {"n": 3, "verdict": "réglé", "citation": "parent: E-01", "raison": "T-008 passe sous E-01 avec F-2, et « avec sa cause » disparaît du critère du journal, désormais dans T-011."},
+ {"n": 4, "verdict": "partiel", "citation": "alors la formule de renvoi est-elle supprimée ?", "raison": "Le message en français, PyMuPDF, le hors ligne, ffmpeg, les listes de S-5, kept.json, Livre et Règles (version) sont rétablis, mais le motif « (note N) » et la suppression de la parenthèse de S-6 ne sont testés nulle part."},
+ {"n": 5, "verdict": "partiel", "citation": "alors le journal compte-t-il ce passage parmi les phrases synthétisées ?", "raison": "Le parcours de bout en bout existe (T-012), mais la relance n'est vérifiée que par un compte du journal, pas par « est lu dans l'audio » (F-8), et l'arrêt daté n'est couvert que pour `verdict non`, pas pour l'arrêt au 2026-12-20."}
+],
+ "nouveaux": [
+ {"defaut": "Les epics perdent leur ligne parente PRD sans remplacement : exigences sans parent.", "citation": "parent_prd: P-001/E-1"},
+ {"defaut": "Un critère de T-008 n'est pas une question qui se tranche par oui ou non.", "citation": "Compter les écarts de synthèse (T-011)."},
+ {"defaut": "Le critère de rules.yaml dépend de l'ordre des critères : il ne se tranche pas seul, et les catégories gardées de S-5 n'y sont plus exigées.", "citation": "une règle nommée pour chaque catégorie citée dans les deux premiers critères"}
+ ]}
+```

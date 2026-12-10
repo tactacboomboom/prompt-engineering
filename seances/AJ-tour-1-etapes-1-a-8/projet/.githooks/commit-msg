@@ -1,3 +1,0 @@
-#!/bin/sh
-# Applique : R-09. Activer avec : git config core.hooksPath .githooks
-exec python -X utf8 scripts/verrous/v_commit.py "$1"

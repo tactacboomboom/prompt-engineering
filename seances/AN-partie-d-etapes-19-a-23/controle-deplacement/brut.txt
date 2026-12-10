@@ -1,0 +1,15 @@
+{"controles": [
+{"n": 1, "commande": "python -X utf8 tests/verrous/rejouer.py", "code": 0, "derniere_ligne": "Verrous prouvés 8/8 · cas 20/20 · écarts règle↔verrou [] · bouton OUI", "passe": "oui"},
+{"n": 2, "commande": "python -X utf8 scripts/lineage.py", "code": 0, "derniere_ligne": "{\"noeuds\": 110, \"ids_manquants\": [], \"orphelins\": [], \"doublons\": [], \"perimes\": [], \"cycles\": [], \"parents_sans_enfant\": [\"P-001/S-2\"], \"justifies\": {\"P-001/S-2\": \"section « Volatilité » du PRD ; le gabarit SRD (references/doc-template-SRD.md) n a aucune section qui la reprend\"}, \"non_justifies\": [], \"ecartes_explicites\": [\"B-001/BRD-12\", \"B-001/BRD-19\", \"B-001/BRD-20\", \"B-001/BRD-22\", \"B-001/BRD-24\", \"B-001/BRD-4\", \"B-001/BRD-5\", \"B-001/BRD-8\", \"B-001/H-001\", \"INT-H-001/CT-10\", \"INT-H-001/CT-19\", \"INT-H-001/CT-6\", \"INT-H-001/CT-8\", \"INT-H-001/CT-9\", \"INT-H-001/INT-1\", \"INT-H-001/INT-2\", \"INT-H-001/INT-4\", \"INT-H-001/INT-6\", \"M-001/MRD-3\", \"M-001/MRD-4\", \"M-001/MRD-5\", \"P-001/O-1\", \"P-001/O-2\", \"P-001/O-3\", \"P-001/P-1\", \"P-001/S-1\", \"P-001/W-1\"], \"bouton\": \"OUI\"}", "passe": "oui"},
+{"n": 3, "commande": "python -X utf8 scripts/verrous/v_lineage.py", "code": 0, "derniere_ligne": "OK : tous les fichiers produits ont leur linéage", "passe": "oui"},
+{"n": 4, "commande": "python -X utf8 scripts/verrous/v_figes.py", "code": 0, "derniere_ligne": "OK : 4 fichiers figés intacts", "passe": "oui"},
+{"n": 5, "commande": "python -X utf8 scripts/verrous/v_registres.py", "code": 0, "derniere_ligne": "OK : registres en ajout seul", "passe": "oui"},
+{"n": 6, "commande": "python -X utf8 scripts/verrous/v_budget.py", "code": 0, "derniere_ligne": "OK : dépensé 4.53 $ + prévu 0.00 $ ≤ budget 10.00 $", "passe": "oui"},
+{"n": 7, "commande": "python -X utf8 scripts/backlog.py", "code": 0, "derniere_ligne": "{\"bouton\": \"OUI (squelette 19, 20, 23)\"}", "passe": "oui"},
+{"n": 8, "commande": "python -X utf8 scripts/backlog.py --prouver", "code": 0, "derniere_ligne": "sain ✓ · 19-PO ✓ · 19-PG-parent ✓ · 19-PG-métrique ✓ · 20-couverture ✓ · 23-hors-epic-T-001 ✓ · 23-couverture-E-03 ✓ · 23-srd-sans-ticket ✓", "passe": "oui"},
+{"n": 9, "commande": "python -X utf8 scripts/dor.py --correspondance", "code": 0, "derniere_ligne": "correspondance DR ↔ champ ↔ fonction : complète", "passe": "oui"},
+{"n": 10, "commande": "python -X utf8 scripts/dor.py --prouver", "code": 0, "derniere_ligne": "sain ✓ · DR-1 ✓ · DR-2 ✓ · DR-3 ✓ · DR-4 ✓ · DR-5 ✓ · DR-6 ✓ · DR-7 ✓ · DR-8 ✓ · DR-9 ✓", "passe": "oui"},
+{"n": 11, "commande": "python -X utf8 scripts/dod.py --prouver", "code": 0, "derniere_ligne": "sain ✓ · DD-1 ✓ · DD-2 ✓ · DD-3 ✓ · DD-4 ✓ · DD-5 ✓", "passe": "oui"},
+{"n": 12, "commande": "grep -rn \"AJ-tour-1-etapes-1-a-8\" . --include=*.py --include=*.json --include=*.yml --include=*.md --include=*.txt", "code": 1, "derniere_ligne": "", "passe": "oui"}
+],
+"ancien_chemin": []}

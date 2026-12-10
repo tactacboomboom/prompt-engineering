@@ -10,7 +10,7 @@ import time
 from pathlib import Path
 
 R = Path(sys.argv[1]).resolve()
-P = R / "seances/AJ-tour-1-etapes-1-a-8/projet"
+P = R / "projet-livre-audio"
 AT = Path.home() / "ateliers/AL-tour1"
 DATE = "2026-12-09"
 PLAFOND_AGENTS_USD = 3.50  # arrêt annoncé, relevé de 2,50 à 3,50 $ (choix A de l'utilisateur)

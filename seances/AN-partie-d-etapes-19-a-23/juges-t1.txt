@@ -1,0 +1,82 @@
+
+## juge-opus (0.38 $)
+- E-01 sert PG : oui
+- E-02 sert PG : oui
+- E-03 sert PG : oui
+   hors PG : La borne « 1 semaine » ne figure pas dans le Product Goal, qui fixe une échéance, un budget et un arrêt, mais aucune durée.
+- T-001 ✗ un_seul_but,dans_epic
+   perdu S-15 : « Livre (id, titre, chemin PDF) »
+   perdu S-15 : « Règles (version) »
+   perdu S-17 : « Pas d'API réseau (aucun endpoint HTTP) »
+   perdu S-21 : « exécution locale, hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix »
+- T-002 ✓
+   perdu S-12 : « PyMuPDF pour l'extraction (texte, coordonnées, signets) »
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-003 ✓
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-004 ✗ testable
+   critère : La liste des catégories renvoie à l'horizon, que le ticket n'énumère pas : le livrable seul ne suffit pas pour trancher. « chaque catégorie gardée ou retirée de l'horizon y a-t-elle une règle nommée »
+   perdu S-5 : « retire marges haut et bas (blocs répétés dans une bande de page) »
+   perdu S-5 : « figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une au »
+   perdu S-5 : « kept.json (texte gardé par chapitre) »
+- T-005 ✓
+   perdu S-6 : « « figure N » »
+- T-006 ✓
+   perdu S-7 : « l'étape de synthèse ne démarre que sur une commande explicite après que la liste a été produite »
+- T-007 ✓
+   perdu S-8 : « rejoue filtre, renvois et liste »
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-008 ✗ dans_epic
+   perdu S-9 : « Découpe le texte gardé en phrases »
+   perdu S-13 : « synthèse vocale locale hors ligne »
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+   ajout : S-9 demande l'inscription au journal, pas la cause de l'échec. « alors la phrase est-elle inscrite au journal avec sa cause ? »
+- T-009 ✓
+   perdu S-14 : « ffmpeg pour la concaténation, l'encodage AAC »
+- T-010 ✓
+- MANQUE : Aucun ticket ne tient le registre des appels ni la somme dépensée.
+- MANQUE : Aucun ticket n'enregistre le statut d'abandon, daté et motivé.
+- MANQUE : Aucun ticket ne vérifie qu'après la relance, le passage corrigé est lu dans l'audio : T-007 exclut la synthèse.
+- MANQUE : Aucun ticket ne teste le parcours de bout en bout.
+
+## juge-sonnet (0.17 $)
+- E-01 sert PG : oui
+- E-02 sert PG : oui
+- E-03 sert PG : oui
+   hors PG : La borne « 1 semaine » n'est pas demandée par le Product Goal, qui fixe des dates.
+- T-001 ✗ testable,un_seul_but,dans_epic
+   critère : Le livrable de T-001 ne produit pas ces agrégats ; il faut les tickets suivants pour trancher. « alors chaque agrégat (attestation, chapitres, passages, traitement, verdict) a-t »
+   perdu S-2 : « sans CC ND, au sens du droit français »
+   perdu S-15 : « Livre (id, titre, chemin PDF) »
+   perdu S-15 : « Règles (version) »
+   perdu S-21 : « exécution locale, hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix »
+   perdu S-21 : « aucun abonnement, dépense cumulée au plus 10 USD »
+- T-002 ✓
+   perdu S-12 : « Python 3 pour l'orchestrateur, PyMuPDF pour l'extraction (texte, coordonnées, signets) »
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-003 ✓
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-004 ✓
+   perdu S-5 : « tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou note »
+   perdu S-5 : « retire marges haut et bas (blocs répétés dans une bande de page) »
+   perdu S-5 : « kept.json (texte gardé par chapitre) »
+- T-005 ✓
+   perdu S-6 : « motifs « voir tableau N », « figure N », « (note N) » et variantes »
+   perdu S-6 : « les réécrit par des règles de remplacement de rules.yaml »
+- T-006 ✓
+- T-007 ✓
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+- T-008 ✗ dans_epic
+   perdu S-13 : « synthèse vocale locale hors ligne »
+   perdu S-18 : « Chaque erreur écrit un message en français nommant la cause. »
+   ajout : S-9 demande l'inscription au journal, pas la cause. « alors la phrase est-elle inscrite au journal avec sa cause ? »
+- T-009 ✓
+   perdu S-14 : « ffmpeg pour la concaténation, l'encodage AAC et l'écriture des repères de chapitre via un fichier de métadonné »
+- T-010 ✓
+- MANQUE : Aucun ticket ne tient le registre des appels ni ne contrôle le budget.
+- MANQUE : Aucun ticket n'enregistre le statut « abandonné », daté et motivé.
+- MANQUE : Aucun ticket ne vérifie qu'après relance le passage corrigé est lu dans un audio et un M4B refaits.
+- MANQUE : Aucun ticket ne produit et n'écoute le M4B d'un vrai livre de la liste avant l'échéance.
+- MANQUE : Le retrait d'un appel de note placé dans un bloc gardé n'est pas réalisable : le filtre retire des blocs entiers et T-004 exige un texte gardé identique.
+
+Coût : 0.54 $ · entrée : 38888 caractères

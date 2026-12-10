@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 R = Path(sys.argv[1]).resolve()
-P = R / "seances/AJ-tour-1-etapes-1-a-8/projet"
+P = R / "projet-livre-audio"
 AT = Path.home() / "ateliers/AK-tour1"
 DATE = "2026-12-09"
 PLAFOND_AGENTS_USD = 1.0

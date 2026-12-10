@@ -1,0 +1,44 @@
+{
+ "defauts": [
+  {
+   "n": 1,
+   "verdict": "réglé",
+   "citation": "+# E-03 — Tenir l'échéance, 10 USD et 3 relances",
+   "raison": "« 1 semaine » a disparu du titre, seule partie de E-03 montrée."
+  },
+  {
+   "n": 2,
+   "verdict": "réglé",
+   "citation": "+# T-001 — Admettre un livre : attestation de libre disposition",
+   "raison": "Le critère sur les agrégats est retiré, ainsi que le lien à S-21 (hors ligne)."
+  },
+  {
+   "n": 3,
+   "verdict": "réglé",
+   "citation": "+parent: E-01",
+   "raison": "T-008 est rattaché à E-01 et F-2, et « avec sa cause » a disparu."
+  },
+  {
+   "n": 4,
+   "verdict": "partiel",
+   "citation": "+- Étant donné un passage gardé « voir figure 5 » dont la figure est retirée, quand je lance `filtrer`, alors la formule de renvoi est-elle supprimée ?",
+   "raison": "Les autres exigences sont reprises, mais les lignes ajoutées ne couvrent pas le motif « (note N) » de S-6."
+  },
+  {
+   "n": 5,
+   "verdict": "réglé",
+   "citation": "+# T-012 — Parcours de bout en bout sur un livre de ma liste",
+   "raison": "Le parcours complet est ajouté, avec des critères pour la lecture après relance et pour l'arrêt daté et motivé."
+  }
+ ],
+ "nouveaux": [
+  {
+   "defaut": "Le critère de relance ne se tranche pas sûrement : le journal décrit inscrit les échecs et des comptes, sans permettre d'identifier un passage synthétisé.",
+   "citation": "alors le journal compte-t-il ce passage parmi les phrases synthétisées ?"
+  },
+  {
+   "defaut": "Le critère d'arrêt est circulaire : il suppose un verdict déjà donné avant de lancer la commande qui le donne.",
+   "citation": "Étant donné un verdict avec la décision d'arrêter, quand je lance `verdict non` avec cette décision"
+  }
+ ]
+}

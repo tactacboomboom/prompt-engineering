@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 ICI = Path(__file__).resolve().parent
-P = ICI.parent / "AJ-tour-1-etapes-1-a-8/projet"
+P = ICI.parents[1] / "projet-livre-audio"
 AVANT = Path(sys.argv[1]).resolve()
 AT = Path.home() / "ateliers/AM-controle-2"
 
