@@ -1,0 +1,149 @@
+{
+ "tickets": [
+  {
+   "id": "T-004",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Quels réglages de départ pour la bande de page et le nombre de répétitions ? Sans réponse, je les choisis et je les mets dans rules.yaml.",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Un titre courant qui reprend le titre du chapitre en haut de page est-il bien retiré comme marge, le titre d'ouverture du chapitre étant gardé ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La détection des marges est une heuristique : en-têtes variables, pages paires et impaires ou titre de chapitre placé dans la bande peuvent la tromper.",
+     "citation": "blocs répétés dans une bande de page"
+    },
+    {
+     "texte": "Un bloc extrait peut mêler un numéro de page et du texte courant, et le filtre ne peut pas le couper.",
+     "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6)"
+    },
+    {
+     "texte": "Ce socle fixe le format de kept.json et removed.json, dont dépendent les tickets suivants.",
+     "citation": "chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-008",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quel format et quel emplacement pour l'audio d'un chapitre ? Sans réponse : un WAV par chapitre dans le dossier de travail.",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Si removed.md manque, un simple message d'erreur et un arrêt suffisent-ils ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "L'installation de Piper et le téléchargement de la voix sous Windows peuvent prendre plus de temps que le code.",
+     "citation": "moteur Piper avec une voix française"
+    },
+    {
+     "texte": "Le découpage en phrases en français peut se tromper sur les abréviations, les initiales et les guillemets.",
+     "citation": "phrase par phrase"
+    },
+    {
+     "texte": "La durée de synthèse d'un livre entier est inconnue et pèse sur les essais et les relances.",
+     "citation": "le temps de calcul n'est pas mesuré (inconnu)"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-012",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quel livre de la liste, et où est son PDF ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Si ce livre demande un réglage dans rules.yaml (titre d'une préface d'une autre personne), qui le fait, puisque ce fichier n'est pas autorisé ici ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Un défaut révélé par le vrai livre ne peut pas être corrigé dans ce ticket et peut bloquer le critère « sans code d'erreur ».",
+     "citation": "sont-ils produits sans code d'erreur"
+    },
+    {
+     "texte": "Nous sommes le 2026-12-10 : il reste peu de marge pour finir les dépendances et traiter les nouveaux tickets.",
+     "citation": "avoir le M4B à écouter avant le 2026-12-16"
+    },
+    {
+     "texte": "La synthèse d'un livre entier peut être longue et ralentir chaque nouvel essai.",
+     "citation": "le temps de calcul n'est pas mesuré (inconnu)"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-013",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "blocs.json contient-il ce qu'il faut pour repérer tableaux et figures (positions, polices, images) ? Sinon, l'extraction doit-elle faire l'objet d'un autre ticket ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "La légende d'une figure ou d'un tableau est-elle retirée avec lui ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Si blocs.json ne suffit pas, il faudrait toucher à l'extraction, qui n'est pas dans les fichiers autorisés.",
+     "citation": "outil/filtre.py"
+    },
+    {
+     "texte": "Quatre détections heuristiques distinctes peuvent réussir sur le PDF de test et échouer sur un vrai livre.",
+     "citation": "une note, un tableau, une figure et une liste de plus de 5 éléments"
+    },
+    {
+     "texte": "Une liste répartie sur plusieurs blocs ou pages rend le compte des éléments fragile.",
+     "citation": "Étant donné une liste de 5 éléments ou moins"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-014",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quand une section retirée est un chapitre entier, les chapitres restants sont-ils bien renumérotés à partir de 1 ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Les titres qui désignent table des matières, index, bibliographie et mentions légales peuvent-ils être listés dans rules.yaml ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Retirer un chapitre entier peut laisser un trou dans la numérotation.",
+     "citation": "les numéros de Chapitre sont consécutifs à partir de 1"
+    },
+    {
+     "texte": "Les mentions légales n'ont souvent ni titre ni signet, donc leur repérage est fragile.",
+     "citation": "une mention légale"
+    },
+    {
+     "texte": "La fin d'une section sans signet est difficile à trouver et un mot de l'auteur peut être retiré.",
+     "citation": "afin de n'entendre que les mots de l'auteur"
+    }
+   ],
+   "decoupage": []
+  }
+ ]
+}

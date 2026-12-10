@@ -1,0 +1,14 @@
+{"couverture_t004": {"complete": "non", "perdus": [{"citation": "un appel de note"}]},
+ "perimetre": [
+  {"ticket": "T-014", "type": "perdu", "texte": "Aucun des quatre tickets ne demande explicitement de retirer les notes d'une autre personne : T-014 ne reprend que sa préface.", "citation": "préface ou notes d'une autre personne"},
+  {"ticket": "T-004", "type": "agrandi", "texte": "Le critère de texte identique n'excepte pas la réécriture des renvois, que le SRD permet et que T-005 exige au lancement de la même commande.", "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6)"}
+ ],
+ "reponses_srd": [
+  {"reponse": "T-004, appel de note dans un bloc gardé (étiquette corrigée depuis en « mandat »)", "dans_srd": "non", "citation": ""},
+  {"reponse": "T-005, renvoi non réécrit", "dans_srd": "oui", "citation": "Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit »."},
+  {"reponse": "T-005, lien « tableau 3 » → bloc retiré", "dans_srd": "oui", "citation": "notes et appels de note, tableaux, figures, listes longues"}
+ ],
+ "criteres_sans_parent": [
+  {"ticket": "T-004", "citation": "porte-t-il un numéro de version", "raison": "Ni les lignes du SRD ni les réponses du PO ne demandent un numéro de version dans rules.yaml."}
+ ],
+ "ordre": {"dependances_respectees": "oui", "remarques": []}}

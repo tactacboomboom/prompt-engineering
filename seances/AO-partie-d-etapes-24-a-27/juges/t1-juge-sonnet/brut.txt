@@ -1,0 +1,19 @@
+{"couverture_t004": {"complete": "non", "perdus": [
+  {"citation": "un appel de note, une note, un tableau, une figure, une liste longue, une table des matières, un index, une bibliographie, une mention légale et la préface d'une autre personne, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?"},
+  {"citation": "alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?"}
+ ]},
+ "perimetre": [
+  {"ticket": "T-005", "type": "perdu", "texte": "Aucun critère n'exige que l'appel de note retiré soit noté avec sa page et sa règle (seul le premier élément perdu de T-004, l'appel de note, est concerné).", "citation": "Sortie : kept.json (texte gardé par chapitre) et removed.json (passage, page, règle qui a retiré)."},
+  {"ticket": "T-014", "type": "perdu", "texte": "Les règles nommées pour la préface et la dédicace de l'auteur, exigées par T-004 avant affinage, ne sont plus demandées dans rules.yaml, alors que S-5 demande d'appliquer les règles de ce fichier pour garder ces éléments.", "citation": "garde titres de chapitres, préface et dédicace de l'auteur, citations dans le texte"},
+  {"ticket": "T-010", "type": "agrandi", "texte": "Un motif d'arrêt à enregistrer dans verdict.json n'est porté ni par le SRD ni par une réponse du PO.", "citation": "alors verdict.json contient-il la date et le motif que je donne ?"},
+  {"ticket": "T-012", "type": "agrandi", "texte": "L'échéance du 2026-12-16 n'est portée ni par le SRD ni par une réponse du PO.", "citation": "afin d'avoir le M4B à écouter avant le 2026-12-16."}
+ ],
+ "reponses_srd": [
+  {"reponse": "T-004, appel de note dans un bloc gardé : c'est un renvoi", "dans_srd": "non", "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6)."},
+  {"reponse": "T-005, renvoi non réécrit : la phrase reste dans kept.json", "dans_srd": "oui", "citation": "Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit »."},
+  {"reponse": "T-005, lien « tableau 3 » → bloc retiré", "dans_srd": "oui", "citation": "retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note, tableaux, figures"}
+ ],
+ "criteres_sans_parent": [
+  {"ticket": "T-010", "citation": "Étant donné un verdict avec la décision d'arrêter, quand je lance `verdict non` avec cette décision, alors verdict.json contient-il la date et le motif que je donne ?", "raison": "Le motif n'a de parent ni dans le SRD ni chez le PO ; le texte fourni ne permet pas de savoir si ce critère date de l'affinage."}
+ ],
+ "ordre": {"dependances_respectees": "oui", "remarques": []}}

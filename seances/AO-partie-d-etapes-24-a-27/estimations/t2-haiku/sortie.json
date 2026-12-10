@@ -1,0 +1,146 @@
+{
+ "tickets": [
+  {
+   "id": "T-004",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Le PDF de test des marges et numéros de page doit-il être fabriqué pour le test, ou peut-on utiliser un extrait de livre libre ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le filtre dépend du texte gardé rangé par chapitre, livré par T-003.",
+     "citation": "T-003 (le texte gardé est rangé par chapitre)"
+    },
+    {
+     "texte": "Le texte gardé ne doit jamais être modifié, et la comparaison avec blocs.json demande du soin.",
+     "citation": "le texte d'un bloc gardé est-il identique à celui de blocs.json ?"
+    },
+    {
+     "texte": "Le filtre retire des blocs entiers ou réécrit les renvois, sans rien reformuler.",
+     "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6)"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-008",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Le modèle de voix Piper peut-il être téléchargé une fois sur la machine, pour tester ensuite hors ligne ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La qualité de la voix ne se connaît qu'à l'écoute, ce qui peut obliger à changer de voix.",
+     "citation": "la qualité de la voix est inconnue avant l'écoute"
+    },
+    {
+     "texte": "Le temps de calcul de la synthèse n'a pas été mesuré, donc la durée du ticket reste incertaine.",
+     "citation": "le temps de calcul n'est pas mesuré (inconnu)"
+    },
+    {
+     "texte": "Le test hors ligne suppose que le modèle de voix soit déjà installé.",
+     "citation": "hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-012",
+   "taille": 5,
+   "questions": [
+    {
+     "texte": "Quel livre de votre liste, et où est son PDF ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Un PDF scanné de test est-il disponible pour vérifier le code 20 ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le test de bout en bout dépend de la fin de T-010 et de T-007.",
+     "citation": "T-010 (écoute)"
+    },
+    {
+     "texte": "Un défaut trouvé sur le vrai livre devient un ticket à part, ce qui peut allonger le travail.",
+     "citation": "il devient un nouveau ticket"
+    },
+    {
+     "texte": "La date limite est proche de la date du jour, donc peu de marge pour corriger un défaut.",
+     "citation": "avoir le M4B à écouter avant le 2026-12-16"
+    }
+   ],
+   "decoupage": [
+    {
+     "titre": "Parcours réel sur le livre choisi jusqu'à l'écoute",
+     "criteres": "Étant donné un livre libre de droits de ma liste et son PDF, quand je lance dans l'ordre `attester`, `extraire`, `filtrer`, `synthetiser`, `empaqueter` et `ecouter`, alors un M4B à chapitres et les fichiers d'écoute sont-ils produits sans code d'erreur ?"
+    },
+    {
+     "titre": "Arrêt à extraire sur PDF scanné",
+     "criteres": "Étant donné un PDF scanné, quand je déroule le même parcours, alors s'arrête-t-il à `extraire` avec le code 20 ?"
+    },
+    {
+     "titre": "Vérification de l'interface en ligne de commande",
+     "criteres": "Étant donné le parcours déroulé, quand je lis le code de l'outil, alors l'interface est-elle une ligne de commande, sans endpoint HTTP ?"
+    }
+   ]
+  },
+  {
+   "id": "T-013",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Comment reconnaître une note, un tableau ou une figure dans le PDF (mise en forme, position, légende) ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le ticket demande de retirer les notes, tableaux, figures et listes longues, sans méthode de détection fixée.",
+     "citation": "les notes, tableaux, figures et listes longues soient retirés"
+    },
+    {
+     "texte": "Les catégories à retirer sont celles de la ligne S-5, dont la détection reste à définir.",
+     "citation": "notes et appels de note, tableaux, figures, listes longues"
+    },
+    {
+     "texte": "Un renvoi vers un élément retiré est réécrit par T-005, ce qui crée une dépendance.",
+     "citation": "tout renvoi de ces trois types vise un élément retiré"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-014",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Quels titres exacts (préface d'une autre personne, table des matières, index, bibliographie, mentions légales) faut-il mettre dans rules.yaml ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Aucune détection automatique : la préface d'une autre personne doit être reconnue par son titre.",
+     "citation": "pas de détection automatique"
+    },
+    {
+     "texte": "Les préfaces et notes d'autres personnes doivent être repérées avec certitude pour ne pas retirer le texte de l'auteur.",
+     "citation": "préface ou notes d'une autre personne"
+    },
+    {
+     "texte": "Le ticket dépend du filtre de T-013, ce qui allonge la chaîne.",
+     "citation": "T-013 (même filtre, après les éléments dans la page)"
+    }
+   ],
+   "decoupage": []
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{"tickets": [
+{"id": "T-004", "taille": 3,
+ "questions": [
+  {"texte": "Quelle hauteur de bande en haut et en bas de page sert à repérer une marge, et sur combien de pages un bloc doit-il se répéter ? Une valeur réglable dans rules.yaml me convient-elle ?", "bloquante": "non"},
+  {"texte": "Quel est le format exact de blocs.json produit par T-003 (champs page, position, police, chapitre) ?", "bloquante": "oui"},
+  {"texte": "Un numéro de page seul dans la bande est-il une règle distincte de la marge, ou la même règle ?", "bloquante": "non"}
+ ],
+ "risques": [
+  {"texte": "Le format de blocs.json n'est pas décrit ici ; s'il manque la position des blocs, la détection des marges devient impossible.", "citation": "Étant donné blocs.json, quand le filtre a tourné"},
+  {"texte": "Un titre courant qui change à chaque chapitre ne se répète pas sur tout le livre ; la règle de répétition peut le rater.", "citation": "blocs répétés dans une bande de page"},
+  {"texte": "Il faut fabriquer un PDF de test avec marges, numéro, titre et citation, ce qui prend du temps.", "citation": "Étant donné un PDF de test qui contient une marge haute et une marge basse"},
+  {"texte": "Une citation courte en début de page peut tomber dans la bande et être retirée à tort.", "citation": "qui contient aussi un titre de chapitre et une citation dans le texte"}
+ ],
+ "decoupage": []},
+{"id": "T-008", "taille": 3,
+ "questions": [
+  {"texte": "Quel format audio par chapitre attend T-009 (WAV, FLAC) et quel taux d'échantillonnage ?", "bloquante": "non"},
+  {"texte": "Comment la synthèse vérifie-t-elle que removed.md est produit : simple présence du fichier, ou autre marque ?", "bloquante": "non"},
+  {"texte": "Quel découpage en phrases est attendu pour le français (abréviations, points de suspension, dialogues) ?", "bloquante": "non"}
+ ],
+ "risques": [
+  {"texte": "Le modèle de voix doit être téléchargé avant ; le test hors ligne échoue s'il ne l'est pas.", "citation": "hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix"},
+  {"texte": "Le découpage en phrases du français est source d'erreurs et de reprises.", "citation": "Découpe le texte gardé en phrases"},
+  {"texte": "Le temps de calcul de Piper est inconnu ; les tests sur un vrai modèle peuvent être lents.", "citation": "le temps de calcul n'est pas mesuré (inconnu)"},
+  {"texte": "Prouver « sans réseau » dans un test automatique demande de bloquer le réseau, ce qui est délicat sous Windows.", "citation": "Étant donné la machine sans accès au réseau"}
+ ],
+ "decoupage": []},
+{"id": "T-012", "taille": 2,
+ "questions": [
+  {"texte": "Quel livre de ma liste, et où est son PDF ?", "bloquante": "oui"},
+  {"texte": "Où prendre le PDF scanné de test, puisque outil/tests/donnees/ n'est pas dans les fichiers autorisés ?", "bloquante": "oui"},
+  {"texte": "Le test de parcours doit-il appeler Piper réellement, ou peut-il être lancé à la main seulement ?", "bloquante": "non"}
+ ],
+ "risques": [
+  {"texte": "Sans le livre, le premier critère ne peut pas être joué.", "citation": "Quel livre de ma liste, et où est son PDF ? (seul l'utilisateur le sait)"},
+  {"texte": "Un vrai livre révèle souvent des défauts ; chacun devient un ticket et retarde la fin.", "citation": "avant le 2026-12-16"},
+  {"texte": "Le dossier de données de test n'est pas autorisé, donc le PDF scanné n'a pas de place prévue.", "citation": "outil/tests/test_parcours.py"},
+  {"texte": "La synthèse d'un livre entier peut durer des heures, temps non mesuré.", "citation": "le temps de calcul n'est pas mesuré (inconnu)"}
+ ],
+ "decoupage": []},
+{"id": "T-013", "taille": 3,
+ "questions": [
+  {"texte": "Comment reconnaître une note : police plus petite en bas de page, numéro en tête, ou autre indice ?", "bloquante": "non"},
+  {"texte": "Qu'est-ce qu'un élément de liste : une ligne qui commence par une puce, un tiret ou un numéro ?", "bloquante": "non"},
+  {"texte": "Une légende de figure est-elle retirée avec la figure ?", "bloquante": "non"}
+ ],
+ "risques": [
+  {"texte": "Repérer un tableau à partir de blocs de texte est peu fiable ; les heuristiques peuvent demander plusieurs essais.", "citation": "une note, un tableau, une figure et une liste de plus de 5 éléments"},
+  {"texte": "Le filtre ne retire que des blocs entiers ; si une liste est éclatée en plusieurs blocs, la compter devient délicat.", "citation": "le filtre ne fait que retirer des blocs entiers"},
+  {"texte": "Le PDF de test doit contenir quatre types d'éléments en plus de ceux de T-004.", "citation": "Étant donné un PDF de test qui contient une note, un tableau, une figure"}
+ ],
+ "decoupage": []},
+{"id": "T-014", "taille": 2,
+ "questions": [
+  {"texte": "Repère-t-on ces sections par le titre du signet de chapitre, par un titre dans la page, ou les deux ?", "bloquante": "non"},
+  {"texte": "Une mention légale sans titre (page de copyright) se repère-t-elle par des mots clés listés dans rules.yaml ?", "bloquante": "non"},
+  {"texte": "Préface et dédicace de l'auteur sont-elles gardées par défaut, faute d'être désignées comme hors auteur ?", "bloquante": "non"}
+ ],
+ "risques": [
+  {"texte": "Les titres réels varient (« Sommaire », « Table », « Index des noms ») ; une liste de titres trop courte rate des sections.", "citation": "une règle nommée pour chacune de ces cinq sections"},
+  {"texte": "Une mention légale n'a souvent ni titre ni signet, ce qui rend sa détection incertaine.", "citation": "une mention légale"},
+  {"texte": "Retirer une section entière suppose de savoir où elle finit, ce que les blocs ne disent pas forcément.", "citation": "le filtre ne fait que retirer des blocs entiers"}
+ ],
+ "decoupage": []}
+]}

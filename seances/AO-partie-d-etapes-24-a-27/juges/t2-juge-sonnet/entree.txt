@@ -1,0 +1,202 @@
+Tu es juge. Tu ne connais rien d'autre que ce texte. N'ouvre aucun fichier.
+Des tickets de backlog (Scrum) viennent d'être affinés : des Developers ont posé des questions, le PO a répondu, un ticket trop gros (T-004) a été découpé en T-004, T-013 et T-014, et des critères ont été précisés. Les tickets réalisent des éléments S-xx d'un document technique (SRD), donné ci-dessous réduit aux lignes liées.
+Tu ne crées pas d'exigence : seuls le SRD et les réponses du PO font foi. Un défaut sans citation copiée mot pour mot de ce texte ne compte pas.
+
+Questions (tour de convergence : un premier tour de juges avait trouvé deux défauts, corrigés depuis) :
+A. couverture_t004 : chaque critère de T-004 AVANT affinage est-il couvert par l'union de T-004, T-013, T-014 et T-005 après affinage ? Liste chaque élément perdu.
+B. perimetre : un de ces quatre tickets demande-t-il quelque chose que ni le SRD ni une réponse du PO ne porte ? Ou a-t-il perdu une exigence de S-5 ou S-6 ?
+C. reponses_srd : chaque réponse du PO marquée « SRD » est-elle vraiment écrite dans les lignes du SRD données ? (oui/non pour chacune)
+D. criteres_sans_parent : critères de ces quatre tickets qui n'ont de parent ni dans le SRD ni dans une réponse du PO.
+E. ordre : laisse « oui » et une liste vide (hors de ce tour).
+
+== T-004 AVANT AFFINAGE ==
+# T-004 — Filtre : garder le texte de l'auteur, rien d'autre
+
+## Récit
+En tant que moi, je veux que seuls les mots de l'auteur soient gardés, chaque passage retiré étant noté avec sa page et sa règle, afin d'écouter le livre sans marges, notes ni index.
+
+## Critères
+- Étant donné un PDF de test qui contient une marge haute et une marge basse (blocs répétés dans une bande de page), un numéro de page, un appel de note, une note, un tableau, une figure, une liste longue, une table des matières, un index, une bibliographie, une mention légale et la préface d'une autre personne, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi un titre de chapitre, une préface et une dédicace de l'auteur et une citation dans le texte, quand je lance `filtrer`, alors chacun est-il dans kept.json ?
+- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?
+
+## Hors périmètre
+- Réécrire les renvois (T-005).
+- Résumer, raccourcir ou reformuler un passage gardé.
+- Produire removed.md (T-006).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-003 (le texte gardé est rangé par chapitre)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+== RÉPONSES DU PO ==
+Réponses du PO (Claude sur mandat de l'utilisateur) aux questions bloquantes du tour 1. « SRD » = la réponse est déjà écrite dans le SRD ; « mandat » = décision du PO.
+
+- T-001, motif : liste fermée, « domaine public » ou « licence autorisant l'adaptation : <nom de la licence> » ; refus si le nom de la licence contient « ND ». (mandat, depuis S-2)
+- T-001, dossier de travail : à côté du PDF, même nom que le PDF sans « .pdf ». (mandat)
+- T-003, signets exploitables : au moins un signet de premier niveau qui pointe vers une page ; sinon code 30. Tous les signets de premier niveau sont des chapitres ; si leur texte n'est pas de l'auteur (index, bibliographie), c'est le filtre qui le retire. (mandat, depuis S-4)
+- T-004, préface d'une autre personne : désignée par son titre dans rules.yaml ; pas de détection automatique. (mandat)
+- T-004, liste longue : seuil réglable dans rules.yaml, valeur de départ « plus de 5 éléments ». (mandat)
+- T-004, appel de note dans un bloc gardé : c'est un renvoi ; il est réécrit par T-005 (S-6), pas retiré par le filtre, qui ne retire que des blocs entiers. (SRD, S-5 et S-6)
+- T-004 : découpé en trois tickets (proposition commune des trois estimateurs) : T-004 socle et marges, T-013 éléments dans la page, T-014 sections hors auteur.
+- T-005, renvoi non réécrit : la phrase reste dans kept.json ; removed.json le signale seulement. (SRD, S-5 : le texte gardé n'est jamais raccourci)
+- T-005, lien « tableau 3 » → bloc retiré : le filtre retire tous les tableaux, figures et notes, donc tout renvoi de ces trois types vise un élément retiré. (SRD, S-5)
+- T-006, removed.md en lecture seule : la relance lève la lecture seule, réécrit le fichier, puis la remet. (mandat)
+- T-007, rules.yaml relu : outil/rules.yaml, le seul fichier de règles. (mandat)
+- T-008, Piper : paquet Python installé par le développeur (l'installation est permise par S-21) ; voix française au choix du développeur, nom et chemin du modèle passés en option `--voix`, avec une valeur par défaut. Le PO la changera après écoute s'il le faut. (mandat)
+- T-010, durée d'un extrait : 60 secondes. (mandat)
+- T-011, compter un mot : une suite de caractères entre deux espaces, hors ponctuation seule ; mots synthétisés = mots des phrases dont la synthèse a réussi. (mandat, depuis S-9)
+- T-012, quel livre et où est son PDF : **sans réponse**, seul l'utilisateur le sait. La question reste ouverte dans le ticket.
+- T-012, défaut trouvé sur le vrai livre : il devient un nouveau ticket ; pas de correction hors des fichiers autorisés. (gabarit, « Fichiers autorisés »)
+
+## Correction après les juges (tour 1, les deux juges)
+- T-004, appel de note : l'étiquette « SRD » était fausse. S-5 dit que le filtre retire les appels de note, et aussi qu'il ne retire que des blocs entiers : le SRD se contredit. Décision (mandat) : l'appel est retiré par la réécriture des renvois (T-005), qui le note dans removed.json avec sa page et sa règle.
+
+
+== LIGNES DU SRD ==
+| S-5 | Architecture (c4-model) | Module filtre (réalise F-4 et F-5). Applique les règles de rules.yaml aux blocs : retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note, tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une autre personne ; garde titres de chapitres, préface et dédicace de l'auteur, citations dans le texte. Sortie : kept.json (texte gardé par chapitre) et removed.json (passage, page, règle qui a retiré). Le texte gardé n'est jamais résumé ni raccourci : le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6). | F-4, F-5 | « seuls les mots écrits par l'auteur soient lus » | sourcée |
+| S-6 | Architecture (c4-model) | Module renvois (réalise F-6). Après le filtre, repère dans le texte gardé les renvois vers un élément retiré (motifs « voir tableau N », « figure N », « (note N) » et variantes) et les réécrit par des règles de remplacement de rules.yaml (suppression de la parenthèse, ou de la formule de renvoi) pour que la phrase ne cite plus l'élément absent. Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit ». | F-6 | « les renvois vers un élément retiré (tableau, figure, note) soient réécrits » | sourcée |
+
+== TICKETS APRÈS AFFINAGE (entiers) ==
+# T-004 — Filtre, socle : partition, marges et numéros de page
+
+## Récit
+En tant que moi, je veux que seuls les mots de l'auteur soient gardés, chaque passage retiré étant noté avec sa page et sa règle, afin d'écouter le livre sans marges ni numéros de page.
+
+## Critères
+- Étant donné un PDF de test qui contient une marge haute et une marge basse (blocs répétés dans une bande de page) et un numéro de page, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi un titre de chapitre et une citation dans le texte, quand je lance `filtrer`, alors chacun est-il dans kept.json ?
+- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?
+- Étant donné un appel de note dans un bloc gardé, quand je lance `filtrer`, alors le bloc reste-t-il entier dans kept.json, l'appel étant laissé à la réécriture des renvois (T-005) ?
+
+## Hors périmètre
+- Réécrire les renvois (T-005).
+- Notes, tableaux, figures, listes longues (T-013) ; table des matières, index, bibliographie, mentions légales, préfaces (T-014).
+- Résumer, raccourcir ou reformuler un passage gardé.
+- Produire removed.md (T-006).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-003 (le texte gardé est rangé par chapitre)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+# T-005 — Renvois vers un élément retiré réécrits
+
+## Récit
+En tant que moi, je veux que les renvois vers un tableau, une figure ou une note retirés soient réécrits, afin que l'audio ne cite pas un élément absent.
+
+## Critères
+- Étant donné un passage gardé « comme le montre le tableau 3, la récolte baisse » dont le tableau 3 est retiré, quand je lance `filtrer`, alors la phrase gardée ne contient-elle plus « tableau 3 », par une règle de remplacement nommée dans rules.yaml ?
+- Étant donné un passage gardé qui contient « (note 4) » dont la note est retirée, quand je lance `filtrer`, alors la parenthèse est-elle supprimée, et l'appel retiré est-il dans removed.json avec sa page et sa règle ?
+- Étant donné un passage gardé « voir figure 5 » dont la figure est retirée, quand je lance `filtrer`, alors la formule de renvoi est-elle supprimée ?
+- Étant donné un renvoi repéré sans règle de remplacement applicable, quand je lance `filtrer`, alors removed.json contient-il ce passage avec la mention « renvoi non réécrit », la phrase restant dans kept.json ?
+
+## Hors périmètre
+- Réécrire autre chose que la formule de renvoi.
+- Renvois vers un élément gardé : laissés tels quels.
+
+## Fichiers autorisés
+- outil/renvois.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_renvois.py
+
+## Dépendances
+- T-014 (agit sur kept.json une fois le filtre complet)
+
+## Alternatives rejetées
+- Supprimer toute la phrase qui contient un renvoi : coupe du texte de l'auteur (F-5).
+
+## Questions ouvertes
+- aucune
+
+# T-013 — Filtre : notes, tableaux, figures, listes longues
+
+## Récit
+En tant que moi, je veux que les notes, tableaux, figures et listes longues soient retirés et notés avec leur page et leur règle, afin de n'entendre que le texte courant de l'auteur.
+
+## Critères
+- Étant donné un PDF de test qui contient une note, un tableau, une figure et une liste de plus de 5 éléments, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné une liste de 5 éléments ou moins, quand je lance `filtrer`, alors est-elle dans kept.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors le seuil d'une liste longue y est-il réglable, avec la valeur de départ 5, et une règle nommée pour la note, le tableau, la figure et la liste longue ?
+
+## Hors périmètre
+- Réécrire les renvois vers ces éléments (T-005).
+- Sections hors auteur (T-014).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-004 (même filtre, après son socle)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+# T-014 — Filtre : sections qui ne sont pas de l'auteur
+
+## Récit
+En tant que moi, je veux que la table des matières, l'index, la bibliographie, les mentions légales et la préface d'une autre personne soient retirés, et que la préface et la dédicace de l'auteur soient gardées, afin de n'entendre que les mots de l'auteur.
+
+## Critères
+- Étant donné un PDF de test qui contient une table des matières, un index, une bibliographie, une mention légale et une préface d'une autre personne désignée par son titre dans rules.yaml, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi une préface et une dédicace de l'auteur, quand je lance `filtrer`, alors sont-elles dans kept.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il une règle nommée pour chacune de ces cinq sections, une règle nommée pour garder la préface et la dédicace de l'auteur, et la liste des titres de préfaces d'une autre personne ?
+
+## Hors périmètre
+- Détecter seul qui a écrit une préface : son titre est donné dans rules.yaml.
+- Réécrire les renvois (T-005).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-013 (même filtre, après les éléments dans la page)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+Réponds UNIQUEMENT par un JSON :
+{"couverture_t004": {"complete": "oui|non", "perdus": [{"citation": "<extrait exact de T-004 avant>"}]},
+ "perimetre": [{"ticket": "T-xxx", "type": "agrandi|perdu", "texte": "<une phrase>", "citation": "<extrait exact>"}],
+ "reponses_srd": [{"reponse": "<début de la réponse>", "dans_srd": "oui|non", "citation": "<extrait exact du SRD ou vide>"}],
+ "criteres_sans_parent": [{"ticket": "T-xxx", "citation": "<extrait exact>", "raison": "<une phrase>"}],
+ "ordre": {"dependances_respectees": "oui|non", "remarques": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]}}
+Listes vides si rien. Phrases courtes, en français.

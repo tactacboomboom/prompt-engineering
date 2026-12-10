@@ -1,0 +1,535 @@
+Tu es juge. Tu ne connais rien d'autre que ce texte. N'ouvre aucun fichier.
+Des tickets de backlog (Scrum) viennent d'être affinés : des Developers ont posé des questions, le PO a répondu, un ticket trop gros (T-004) a été découpé en T-004, T-013 et T-014, et des critères ont été précisés. Les tickets réalisent des éléments S-xx d'un document technique (SRD), donné ci-dessous réduit aux lignes liées.
+Tu ne crées pas d'exigence : seuls le SRD et les réponses du PO font foi. Un défaut sans citation copiée mot pour mot de ce texte ne compte pas.
+
+Questions :
+A. couverture_t004 : chaque critère de T-004 AVANT affinage est-il couvert par l'union de T-004, T-013, T-014 et T-005 après affinage ? Liste chaque élément perdu.
+B. perimetre : un ticket affiné demande-t-il quelque chose que ni son SRD ni une réponse du PO ne porte (périmètre agrandi pendant la discussion) ? Ou a-t-il perdu une exigence de son SRD ?
+C. reponses_srd : chaque réponse du PO marquée « SRD » est-elle vraiment écrite dans les lignes du SRD données ? (oui/non pour chacune)
+D. criteres_sans_parent : critères ajoutés ou modifiés à l'affinage qui n'ont de parent ni dans le SRD ni dans une réponse du PO.
+E. ordre : l'ordre du backlog respecte-t-il les dépendances écrites dans les tickets ? Un ticket aurait-il dû être placé plus haut pour réduire un risque, si les dépendances le permettaient ?
+
+== T-004 AVANT AFFINAGE ==
+# T-004 — Filtre : garder le texte de l'auteur, rien d'autre
+
+## Récit
+En tant que moi, je veux que seuls les mots de l'auteur soient gardés, chaque passage retiré étant noté avec sa page et sa règle, afin d'écouter le livre sans marges, notes ni index.
+
+## Critères
+- Étant donné un PDF de test qui contient une marge haute et une marge basse (blocs répétés dans une bande de page), un numéro de page, un appel de note, une note, un tableau, une figure, une liste longue, une table des matières, un index, une bibliographie, une mention légale et la préface d'une autre personne, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi un titre de chapitre, une préface et une dédicace de l'auteur et une citation dans le texte, quand je lance `filtrer`, alors chacun est-il dans kept.json ?
+- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?
+
+## Hors périmètre
+- Réécrire les renvois (T-005).
+- Résumer, raccourcir ou reformuler un passage gardé.
+- Produire removed.md (T-006).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-003 (le texte gardé est rangé par chapitre)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+== RÉPONSES DU PO ==
+Réponses du PO (Claude sur mandat de l'utilisateur) aux questions bloquantes du tour 1. « SRD » = la réponse est déjà écrite dans le SRD ; « mandat » = décision du PO.
+
+- T-001, motif : liste fermée, « domaine public » ou « licence autorisant l'adaptation : <nom de la licence> » ; refus si le nom de la licence contient « ND ». (mandat, depuis S-2)
+- T-001, dossier de travail : à côté du PDF, même nom que le PDF sans « .pdf ». (mandat)
+- T-003, signets exploitables : au moins un signet de premier niveau qui pointe vers une page ; sinon code 30. Tous les signets de premier niveau sont des chapitres ; si leur texte n'est pas de l'auteur (index, bibliographie), c'est le filtre qui le retire. (mandat, depuis S-4)
+- T-004, préface d'une autre personne : désignée par son titre dans rules.yaml ; pas de détection automatique. (mandat)
+- T-004, liste longue : seuil réglable dans rules.yaml, valeur de départ « plus de 5 éléments ». (mandat)
+- T-004, appel de note dans un bloc gardé : c'est un renvoi ; il est réécrit par T-005 (S-6), pas retiré par le filtre, qui ne retire que des blocs entiers. (SRD, S-5 et S-6)
+- T-004 : découpé en trois tickets (proposition commune des trois estimateurs) : T-004 socle et marges, T-013 éléments dans la page, T-014 sections hors auteur.
+- T-005, renvoi non réécrit : la phrase reste dans kept.json ; removed.json le signale seulement. (SRD, S-5 : le texte gardé n'est jamais raccourci)
+- T-005, lien « tableau 3 » → bloc retiré : le filtre retire tous les tableaux, figures et notes, donc tout renvoi de ces trois types vise un élément retiré. (SRD, S-5)
+- T-006, removed.md en lecture seule : la relance lève la lecture seule, réécrit le fichier, puis la remet. (mandat)
+- T-007, rules.yaml relu : outil/rules.yaml, le seul fichier de règles. (mandat)
+- T-008, Piper : paquet Python installé par le développeur (l'installation est permise par S-21) ; voix française au choix du développeur, nom et chemin du modèle passés en option `--voix`, avec une valeur par défaut. Le PO la changera après écoute s'il le faut. (mandat)
+- T-010, durée d'un extrait : 60 secondes. (mandat)
+- T-011, compter un mot : une suite de caractères entre deux espaces, hors ponctuation seule ; mots synthétisés = mots des phrases dont la synthèse a réussi. (mandat, depuis S-9)
+- T-012, quel livre et où est son PDF : **sans réponse**, seul l'utilisateur le sait. La question reste ouverte dans le ticket.
+- T-012, défaut trouvé sur le vrai livre : il devient un nouveau ticket ; pas de correction hors des fichiers autorisés. (gabarit, « Fichiers autorisés »)
+
+
+== LIGNES DU SRD ==
+| S-2 | Architecture (c4-model) | Module licence-gate (réalise F-1). Avant toute autre étape, l'outil exige un fichier d'attestation licence.json rempli par moi : titre, motif (domaine public, ou licence autorisant l'adaptation sans CC ND, au sens du droit français), source de la vérification, date. Sans ce fichier valide, toutes les étapes suivantes refusent de s'exécuter. | F-1, W-1 | « de ne traiter que des livres libres de droits » | sourcée |
+| S-3 | Architecture (c4-model) | Module extraction (réalise F-2, début). Lit le PDF, extrait par page les blocs de texte avec leurs coordonnées et la police. Si la couche de texte est absente (aucune page n'a de texte), l'étape s'arrête avec le code d'erreur 20 : scan non traité, pas d'OCR. | F-2, W-1 | « PDF sans couche de texte (scan), non traité, pas d'OCR » | sourcée |
+| S-4 | Architecture (c4-model) | Module chapitres (réalise F-3). Retient uniquement les chapitres de premier niveau de la table des matières du PDF et produit la liste ordonnée des chapitres avec la page de début ; l'intitulé de repère est « Chapitre N - Titre ». Moyen supposé : les signets intégrés au PDF, pris comme reflet de la table des matières imprimée ; un écart entre les deux n'est vu à l'écoute que s'il touche le chapitre 1 ou les 3 extraits. Si le PDF n'a pas de signets exploitables : inconnu à ce stade, l'étape s'arrête avec le code d'erreur 30 (voir dette technique). | F-3 | « selon les chapitres de premier niveau de la table des matières » | supposée |
+| S-5 | Architecture (c4-model) | Module filtre (réalise F-4 et F-5). Applique les règles de rules.yaml aux blocs : retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note, tableaux, figures, listes longues, table des matières, index, bibliographie, mentions légales, préface ou notes d'une autre personne ; garde titres de chapitres, préface et dédicace de l'auteur, citations dans le texte. Sortie : kept.json (texte gardé par chapitre) et removed.json (passage, page, règle qui a retiré). Le texte gardé n'est jamais résumé ni raccourci : le filtre ne fait que retirer des blocs entiers ou réécrire les renvois (S-6). | F-4, F-5 | « seuls les mots écrits par l'auteur soient lus » | sourcée |
+| S-6 | Architecture (c4-model) | Module renvois (réalise F-6). Après le filtre, repère dans le texte gardé les renvois vers un élément retiré (motifs « voir tableau N », « figure N », « (note N) » et variantes) et les réécrit par des règles de remplacement de rules.yaml (suppression de la parenthèse, ou de la formule de renvoi) pour que la phrase ne cite plus l'élément absent. Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit ». | F-6 | « les renvois vers un élément retiré (tableau, figure, note) soient réécrits » | sourcée |
+| S-7 | Architecture (c4-model) | Module liste des retirés (réalise F-7). Génère removed.md depuis removed.json : passages retirés groupés par chapitre, avec page et règle. Le fichier est écrit puis marqué en lecture seule ; l'étape de synthèse ne démarre que sur une commande explicite après que la liste a été produite, ce qui me laisse la consulter avant la synthèse. | F-7 | « voir ce qui n'a pas été gardé du livre avant l'écoute » | sourcée |
+| S-8 | Architecture (c4-model) | Module relances (réalise F-8 et F-9). Un fichier state.json tient le compteur de relances et la date limite 2026-12-20. La commande de relance relit rules.yaml modifié, rejoue filtre, renvois et liste, puis incrémente le compteur et l'affiche. Au-delà de la 3e relance sans verdict « oui », ou après le 2026-12-20, la relance est refusée (code d'erreur 40) ; l'arrêt est alors ma décision. | F-8, F-9, E-3 | « m'arrêter à 3 relances au plus » | sourcée |
+| S-9 | Architecture (c4-model) | Module synthèse (réalise F-2 et F-5). Découpe le texte gardé en phrases, synthétise chaque phrase en français avec un moteur local, et concatène par chapitre. Toute phrase dont la synthèse échoue est inscrite au journal au lieu d'être sautée en silence. Le journal compte les mots du texte gardé et les mots synthétisés : l'écart doit rester sous 5 % des mots gardés (tolérance de F-5) ; au-delà, l'étape s'arrête avec le code d'erreur 50. Ce compte est un garde-fou de la machine : la tolérance de F-5 reste jugée à l'écoute. | F-2, F-5, E-2 | « chaque mot du texte gardé soit lu, sans résumé ni coupe » | sourcée |
+| S-10 | Architecture (c4-model) | Module empaquetage (réalise F-2 et F-3, fin). Assemble les audios de chapitre en un seul fichier M4B (AAC) avec un repère par chapitre intitulé « Chapitre N - Titre », selon chapters.json. | F-2, F-3 | « en un seul fichier M4B à chapitres » | sourcée |
+| S-11 | Architecture (c4-model) | Module protocole d'écoute (réalise F-10). Prépare le chapitre 1 en entier et 3 extraits tirés au hasard (graine journalisée) de l'audio final, puis enregistre mon verdict oui ou non dans verdict.json avec la date, et ma décision de continuer ou d'arrêter. Aucune mesure automatique ne produit ni ne remplace le verdict. | F-10, E-1 | « écouter l'audio final selon le protocole fixé à l'avance (chapitre 1 en entier, puis 3 extraits tirés au hasard) » | sourcée |
+| S-12 | Technology Stack (adr) | ADR-1 (décision documentée à la rédaction, non rétroactive). Contexte : forces = contrainte de coût (aucun abonnement, 10 USD, 1 semaine) et sortie M4B en voix de synthèse française ; le choix précis des outils n'est porté par aucun artefact amont, donc driver non tracé en amont pour le détail. Décision : Python 3 pour l'orchestrateur, PyMuPDF pour l'extraction (texte, coordonnées, signets), fichiers JSON et YAML comme stockage. Conséquences : positives, coût nul et pas de serveur ; négatives, dépendance à la qualité de l'extraction PyMuPDF et à la disponibilité de Python sur ma machine. | F-2, N-1 | « aucun abonnement à un service de livres audio ; budget total de 10 USD ; horizon de 1 semaine » | supposée |
+| S-13 | Technology Stack (adr) | ADR-2. Contexte : voix de synthèse en français, aucun abonnement, budget 10 USD, relances jusqu'à 3 fois (chaque relance resynthétise). Décision : synthèse vocale locale hors ligne, moteur Piper avec une voix française, exécution sur ma machine. Conséquences : positives, coût marginal nul par relance, pas de limite de caractères ; négatives, la qualité de la voix est inconnue avant l'écoute et seule mon écoute peut la juger (verdict V-1), et le temps de calcul n'est pas mesuré (inconnu). | F-2, N-1, V-1 | « en voix de synthèse, en français » | supposée |
+| S-14 | Technology Stack (adr) | ADR-3. Contexte : un seul fichier M4B à chapitres lisible dans un lecteur audio ordinaire. Décision : ffmpeg pour la concaténation, l'encodage AAC et l'écriture des repères de chapitre via un fichier de métadonnées ; mêmes appels pour découper les 3 extraits du protocole. Conséquences : positives, outil unique, gratuit, répandu ; négatives, la syntaxe des métadonnées de chapitre est à tester et la compatibilité des repères avec mon lecteur reste à vérifier à l'écoute. | F-2, F-3 | « en un seul fichier M4B à chapitres » | supposée |
+| S-15 | Data Model (event-storming) | Dérivation par événements depuis les parcours du PRD (chaque événement ancré dans W-1 ou une story). Chronologie : LibreDisposition attestée (F-1) → PDF extrait (F-2) → Chapitres identifiés (F-3) → Passages retenus et retirés (F-4) → Renvois réécrits (F-6) → Liste des retirés produite (F-7) → Règle modifiée (F-8) → Traitement relancé (F-9) → Audio synthétisé → M4B produit → Extraits préparés → Verdict donné (F-10). Agrégats et entités : Livre (id, titre, chemin PDF) ; Attestation (motif, source, date) ; Règles (version) ; Chapitre (numéro, titre, page) ; Passage (chapitre, page, texte, statut gardé ou retiré, règle) ; Traitement (compteur de relances, date limite) ; Verdict (oui ou non, date, décision continuer ou arrêter). Stockage : un fichier JSON par agrégat dans le dossier de travail du livre. Aucun événement n'est posé sans parent PRD. | F-1, F-4, F-8, F-10, W-1 | « corriger un retrait faux en changeant la règle puis en relançant le traitement » | sourcée |
+| S-16 | Data Model (event-storming) | Contraintes d'intégrité : (1) un Passage a exactement un statut, gardé ou retiré ; (2) un Passage retiré porte la règle qui l'a retiré ; (3) les numéros de Chapitre sont consécutifs à partir de 1 ; (4) compteur de relances entre 0 et 3 ; (5) un Verdict vaut oui ou non et n'existe qu'après la création du M4B ; (6) aucun Traitement n'existe sans Attestation valide ; (7) le nombre de phrases synthétisées égale le nombre de phrases gardées. | F-1, F-5, F-9, F-10 | « m'arrêter à 3 relances au plus » | sourcée |
+| S-17 | API Specification (aucun) | Pas d'API réseau (aucun endpoint HTTP) : l'interface est une ligne de commande qui réalise le parcours W-1. Commandes : `attester <pdf>` (crée licence.json) ; `extraire` ; `filtrer` (filtre, renvois, liste des retirés) ; `relancer` (rejoue filtrer après changement de règle, incrémente le compteur) ; `synthetiser` ; `empaqueter` ; `ecouter` (prépare chapitre 1 et 3 extraits) ; `verdict oui` ou `verdict non` ; `etat` (affiche relances et date limite). Format des échanges : fichiers JSON et YAML du dossier de travail. | W-1, F-9 | « fournir le PDF → consulter la liste des passages retirés avant la synthèse → corriger la règle et relancer si un retrait est faux (3 relances au plus) → synthèse de l'audio M4B → écouter le chapitre 1 puis 3 extraits tirés au hasard → verdict oui ou non » | sourcée |
+| S-18 | API Specification (aucun) | Codes d'erreur de la ligne de commande, un par edge case de W-1 (10, 20, 40), plus deux arrêts venus de S-4 (30) et de S-9 (50) : 10 = livre non attesté libre de droits, non traité ; 20 = PDF sans couche de texte (scan), non traité, pas d'OCR ; 30 = pas de table des matières exploitable ; 40 = plafond de 3 relances atteint ou date du 2026-12-20 dépassée, j'arrête ; 50 = écart de synthèse de 5 % ou plus des mots gardés, étape stoppée. Chaque erreur écrit un message en français nommant la cause. | W-1, F-3, F-5 | « PDF sans couche de texte (scan), non traité, pas d'OCR » | sourcée |
+| S-21 | Deployment Constraints (aucun) | Environnement unique : ma machine, exécution locale, hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix. Pas de serveur, pas de scaling, pas d'environnement de test distinct ; le dossier de travail par livre fait office de déploiement. Contraintes : aucun abonnement, dépense cumulée au plus 10 USD, horizon 1 semaine, arrêt au 2026-12-20. | N-1, E-3 | « aucun abonnement à un service de livres audio ; budget total de 10 USD ; horizon de 1 semaine » | sourcée |
+
+== ORDRE DU BACKLOG ==
+# Ordre du Product Backlog (étape 25)
+
+Vérifié par `python -X utf8 scripts/ordre.py`. Valeur et réduction de risque de 1 à 5. Score indicatif = (valeur + risque) / taille ; la taille est en points de l'étape 26 (1 = une heure ou moins, 2 = une demi-journée, 3 = une journée, 5 = plus d'une journée), médiane de trois estimations neuves.
+
+| rang | id | valeur | risque | taille | raison | dépendances | provenance |
+|---|---|---|---|---|---|---|---|
+| 1 | T-001 | 3 | 2 | 2 | porte légale : sans attestation, aucune étape ne démarre (premier rang) | aucune | Claude (mandat) |
+| 2 | T-002 | 4 | 4 | 2 | tout le reste lit ce texte ; risque PDF réel levé tôt (deuxième rang) | T-001 | Claude (mandat) |
+| 3 | T-003 | 3 | 4 | 2 | signets du PDF inconnus à ce stade (S-4) : risque levé avant le filtre (troisième rang) | T-002 | Claude (mandat) |
+| 4 | T-004 | 5 | 5 | 3 | socle du filtre (partition, marges) ; découpé à l'étape 26 | T-003 | Claude (mandat) |
+| 5 | T-013 | 5 | 4 | 3 | retire notes, tableaux, figures, listes longues : cœur de F-4 | T-004 | Claude (mandat) |
+| 6 | T-014 | 5 | 3 | 2 | sections hors auteur : cœur de F-4 | T-013 | Claude (mandat) |
+| 7 | T-005 | 2 | 2 | 3 | utile mais secondaire ; placé ici par la dépendance de T-006 | T-014 | Claude (mandat) |
+| 8 | T-006 | 4 | 2 | 2 | le PG exige d'avoir vu la liste avant la synthèse | T-005 | Claude (mandat) |
+| 9 | T-008 | 5 | 5 | 3 | plus gros risque (qualité de la voix, S-20) ; ne peut pas monter plus haut : dépend de T-006 | T-006 | Claude (mandat) |
+| 10 | T-011 | 4 | 3 | 2 | fidélité : aucune phrase sautée | T-008 | Claude (mandat) |
+| 11 | T-007 | 3 | 2 | 3 | relances : utiles seulement après un premier audio | T-006, T-011 | Claude (mandat) |
+| 12 | T-009 | 5 | 3 | 2 | le M4B est le livrable du PG | T-008, T-003, T-007 | Claude (mandat) |
+| 13 | T-010 | 5 | 2 | 2 | la métrique du PG (verdict) | T-009 | Claude (mandat) |
+| 14 | T-012 | 5 | 4 | 2 | preuve de bout en bout sur un vrai livre | T-010, T-007 | Claude (mandat) |
+
+## Chaîne jusqu'à l'horizon
+Chaque rang → T-xxx → son epic (E-01, E-02, E-03) → PG-001 → H-001@v1 ; contrôlée par `scripts/check_ticket.py` (étape 24).
+
+== TICKETS APRÈS AFFINAGE (entiers) ==
+# T-001 — Admettre un livre : attestation de libre disposition
+
+## Récit
+En tant que moi, je veux que l'outil exige une attestation de libre disposition avant toute étape, afin de ne traiter que des livres libres de droits.
+
+## Critères
+- Étant donné un dossier de livre sans licence.json, quand je lance une commande autre que `attester` (S-17), alors l'outil s'arrête-t-il avec le code 10 et un message en français qui nomme l'attestation manquante ?
+- Étant donné un licence.json avec titre, motif, source et date, créé par `attester <pdf>` puis rempli par moi, dont le motif est « domaine public » ou « licence autorisant l'adaptation : <nom de la licence> », quand je lance `extraire`, alors l'étape démarre-t-elle ?
+- Étant donné un licence.json dont le motif est une licence dont le nom contient « ND », ou dont un des quatre champs manque, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 10 ?
+- Étant donné un PDF, quand je lance `attester <pdf>`, alors livre.json (id, titre, chemin du PDF) et un licence.json à remplir sont-ils créés dans le dossier de travail du livre, placé à côté du PDF et nommé comme lui sans « .pdf » ?
+
+## Hors périmètre
+- Juger soi-même le statut juridique du livre : l'attestation est remplie par moi.
+- Livres achetés ou non libres de droits (P-001/O-2).
+
+## Fichiers autorisés
+- outil/cli.py
+- outil/erreurs.py
+- outil/licence.py
+- outil/tests/test_licence.py
+
+## Dépendances
+- aucune
+
+## Alternatives rejetées
+- Interroger une base de droits en ligne : aucun parent ne la porte et l'outil tourne hors ligne (S-21).
+
+## Questions ouvertes
+- aucune
+
+# T-002 — Extraction du texte d'un PDF à couche de texte
+
+## Récit
+En tant que moi, je veux extraire par page les blocs de texte du PDF, avec leurs coordonnées et leur police, afin que les étapes suivantes travaillent sur le texte du livre.
+
+## Critères
+- Étant donné un PDF à couche de texte et une attestation valide, quand je lance `extraire`, alors blocs.json, produit avec PyMuPDF, contient-il, pour chaque page, ses blocs de texte avec coordonnées et police ?
+- Étant donné un PDF dont aucune page n'a de texte (scan), quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 20 et un message en français qui nomme la cause, sans tenter d'OCR ?
+
+## Hors périmètre
+- OCR d'un PDF scanné (exclu par l'horizon).
+- Tri des blocs gardés ou retirés (T-004).
+
+## Fichiers autorisés
+- outil/extraction.py
+- outil/cli.py
+- outil/tests/test_extraction.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-001 (l'extraction exige l'attestation)
+
+## Alternatives rejetées
+- Extraction par pdftotext : perd les coordonnées et la police dont le filtre a besoin (S-3, S-12).
+
+## Questions ouvertes
+- aucune
+
+# T-003 — Chapitres de premier niveau
+
+## Récit
+En tant que moi, je veux la liste ordonnée des chapitres de premier niveau du livre, afin que l'audio soit découpé comme le livre.
+
+## Critères
+- Étant donné un PDF dont les signets de premier niveau sont A, B, C, quand je lance `extraire`, alors chapters.json contient-il exactement 3 chapitres numérotés 1, 2, 3, intitulés « Chapitre 1 - A », « Chapitre 2 - B », « Chapitre 3 - C », avec leur page de début ?
+- Étant donné un PDF qui a des signets de deuxième niveau, quand je lance `extraire`, alors ces signets sont-ils absents de chapters.json ?
+- Étant donné un PDF sans signets exploitables, quand je lance `extraire`, alors l'outil s'arrête-t-il avec le code 30 et un message en français qui nomme la cause ?
+
+## Hors périmètre
+- Lire la table des matières imprimée quand les signets manquent (dette S-20).
+- Contrôler l'écart entre signets et table imprimée : il se voit à l'écoute.
+
+## Fichiers autorisés
+- outil/chapitres.py
+- outil/cli.py
+- outil/tests/test_chapitres.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-002 (lit le même PDF après l'attestation)
+
+## Alternatives rejetées
+- Analyser le texte de la table des matières imprimée : plus fragile que les signets au tour 1 (S-4, moyen supposé).
+
+## Questions ouvertes
+- aucune
+
+# T-004 — Filtre, socle : partition, marges et numéros de page
+
+## Récit
+En tant que moi, je veux que seuls les mots de l'auteur soient gardés, chaque passage retiré étant noté avec sa page et sa règle, afin d'écouter le livre sans marges ni numéros de page.
+
+## Critères
+- Étant donné un PDF de test qui contient une marge haute et une marge basse (blocs répétés dans une bande de page) et un numéro de page, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi un titre de chapitre et une citation dans le texte, quand je lance `filtrer`, alors chacun est-il dans kept.json ?
+- Étant donné blocs.json, quand le filtre a tourné, alors chaque bloc est-il dans kept.json (rangé par chapitre) ou dans removed.json, jamais dans les deux, et le texte d'un bloc gardé est-il identique à celui de blocs.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?
+- Étant donné un appel de note dans un bloc gardé, quand je lance `filtrer`, alors le bloc reste-t-il entier dans kept.json, l'appel étant laissé à la réécriture des renvois (T-005) ?
+
+## Hors périmètre
+- Réécrire les renvois (T-005).
+- Notes, tableaux, figures, listes longues (T-013) ; table des matières, index, bibliographie, mentions légales, préfaces (T-014).
+- Résumer, raccourcir ou reformuler un passage gardé.
+- Produire removed.md (T-006).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-003 (le texte gardé est rangé par chapitre)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+# T-005 — Renvois vers un élément retiré réécrits
+
+## Récit
+En tant que moi, je veux que les renvois vers un tableau, une figure ou une note retirés soient réécrits, afin que l'audio ne cite pas un élément absent.
+
+## Critères
+- Étant donné un passage gardé « comme le montre le tableau 3, la récolte baisse » dont le tableau 3 est retiré, quand je lance `filtrer`, alors la phrase gardée ne contient-elle plus « tableau 3 », par une règle de remplacement nommée dans rules.yaml ?
+- Étant donné un passage gardé qui contient « (note 4) » dont la note est retirée, quand je lance `filtrer`, alors la parenthèse est-elle supprimée ?
+- Étant donné un passage gardé « voir figure 5 » dont la figure est retirée, quand je lance `filtrer`, alors la formule de renvoi est-elle supprimée ?
+- Étant donné un renvoi repéré sans règle de remplacement applicable, quand je lance `filtrer`, alors removed.json contient-il ce passage avec la mention « renvoi non réécrit », la phrase restant dans kept.json ?
+
+## Hors périmètre
+- Réécrire autre chose que la formule de renvoi.
+- Renvois vers un élément gardé : laissés tels quels.
+
+## Fichiers autorisés
+- outil/renvois.py
+- outil/rules.yaml
+- outil/cli.py
+- outil/tests/test_renvois.py
+
+## Dépendances
+- T-014 (agit sur kept.json une fois le filtre complet)
+
+## Alternatives rejetées
+- Supprimer toute la phrase qui contient un renvoi : coupe du texte de l'auteur (F-5).
+
+## Questions ouvertes
+- aucune
+
+# T-006 — Liste des passages retirés, en lecture seule, avant la synthèse
+
+## Récit
+En tant que moi, je veux lire la liste des passages retirés avant la synthèse, afin de repérer un retrait faux.
+
+## Critères
+- Étant donné removed.json, quand je lance `filtrer`, alors removed.md range-t-il les passages retirés par chapitre, chacun avec sa page et sa règle ?
+- Étant donné removed.md produit, quand je tente de l'écrire, alors le système refuse-t-il l'écriture (fichier en lecture seule) ?
+- Étant donné un dossier sans removed.md, quand je lance `synthetiser`, alors l'outil refuse-t-il de démarrer la synthèse ?
+
+## Hors périmètre
+- Modifier un retrait depuis la liste : un retrait se corrige par la règle (T-007).
+- Juger les retraits à part : ils sont vus, pas jugés.
+
+## Fichiers autorisés
+- outil/liste.py
+- outil/cli.py
+- outil/tests/test_liste.py
+
+## Dépendances
+- T-005 (la liste comprend les renvois non réécrits)
+
+## Alternatives rejetées
+- Une page HTML interactive : la lecture seule suffit et un fichier texte s'ouvre partout.
+
+## Questions ouvertes
+- aucune
+
+# T-007 — Relance après changement de règle, 3 au plus
+
+## Récit
+En tant que moi, je veux corriger un retrait faux en changeant rules.yaml puis en relançant, sans dépasser 3 relances ni le 2026-12-20, afin d'obtenir un livre écoutable dans le budget.
+
+## Critères
+- Étant donné un passage retiré à tort par une règle, quand je retire cette règle de rules.yaml et lance `relancer`, alors le passage est-il absent de removed.md et présent dans kept.json ?
+- Étant donné state.json à 1 relance, quand je lance `relancer`, alors le compteur passe-t-il à 2 et l'outil l'affiche-t-il ?
+- Étant donné state.json à 3 relances sans verdict « oui », quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 et un message en français qui nomme la cause ?
+- Étant donné une date système postérieure au 2026-12-20, quand je lance `relancer`, alors l'outil refuse-t-il avec le code 40 et un message en français qui nomme la cause ?
+- Étant donné state.json, quand je lance `etat`, alors l'outil affiche-t-il le nombre de relances et la date limite ?
+- Étant donné une relance qui a rétabli un passage, quand je lance ensuite `synthetiser`, alors le journal compte-t-il ce passage parmi les phrases synthétisées ?
+
+- Étant donné outil/rules.yaml modifié et removed.md en lecture seule, quand je lance `relancer`, alors les règles relues sont-elles celles de outil/rules.yaml, et removed.md est-il réécrit puis remis en lecture seule ?
+
+## Hors périmètre
+- Décider de l'arrêt : c'est ma décision.
+- Relancer la synthèse audio (T-008 la rejoue sur commande).
+
+## Fichiers autorisés
+- outil/relance.py
+- outil/cli.py
+- outil/tests/test_relance.py
+
+## Dépendances
+- T-006 (la relance rejoue filtre, renvois et liste)
+- T-011 (journal de la synthèse)
+
+## Alternatives rejetées
+- Corriger un retrait à la main dans kept.json : non rejouable, contraire à l'horizon (« en changeant la règle »).
+
+## Questions ouvertes
+- aucune
+
+# T-008 — Voix de synthèse française, locale et hors ligne
+
+## Récit
+En tant que moi, je veux que le texte gardé soit lu en voix de synthèse française sur ma machine, afin d'avoir l'audio de chaque chapitre sans abonnement.
+
+## Critères
+- Étant donné kept.json et removed.md produit, quand je lance `synthetiser`, alors chaque chapitre a-t-il un fichier audio produit par Piper avec une voix française, phrase par phrase ?
+- Étant donné la machine sans accès au réseau, quand je lance `synthetiser`, alors la synthèse aboutit-elle ?
+- Étant donné l'option `--voix <modèle Piper>`, quand je lance `synthetiser`, alors ce modèle est-il utilisé, et sans l'option la voix française par défaut écrite dans outil/synthese.py ?
+
+## Hors périmètre
+- Juger la qualité de la voix : seule mon écoute la juge (R-01).
+- Compter les écarts de synthèse (T-011).
+- Assembler le M4B (T-009).
+
+## Fichiers autorisés
+- outil/synthese.py
+- outil/cli.py
+- outil/tests/test_synthese.py
+
+## Dépendances
+- T-006 (la synthèse ne démarre qu'après la liste)
+
+## Alternatives rejetées
+- Service de synthèse en ligne payant : abonnement et coût par relance (S-13).
+
+## Questions ouvertes
+- aucune
+
+# T-009 — Un seul M4B à repères de chapitre
+
+## Récit
+En tant que moi, je veux un seul fichier M4B avec un repère par chapitre, afin de l'écouter et d'y naviguer dans un lecteur audio ordinaire.
+
+## Critères
+- Étant donné les audios de chapitre et chapters.json à N chapitres, quand je lance `empaqueter`, alors un seul fichier .m4b en AAC est-il produit ?
+- Étant donné ce fichier, quand je lis ses métadonnées avec ffprobe, alors a-t-il N repères intitulés « Chapitre N - Titre » dans l'ordre de chapters.json ?
+- Étant donné le code d'empaquetage, quand je le lis, alors la concaténation, l'encodage AAC et les repères passent-ils par ffmpeg et un fichier de métadonnées ?
+
+## Hors périmètre
+- Vérifier la compatibilité avec mon lecteur : elle se voit à l'écoute.
+- Couverture, illustrations ou autres métadonnées que les chapitres.
+
+## Fichiers autorisés
+- outil/empaquetage.py
+- outil/cli.py
+- outil/tests/test_empaquetage.py
+
+## Dépendances
+- T-008 (audios de chapitre)
+- T-003 (chapters.json)
+- T-007 (même fichier outil/cli.py : à modifier après la relance)
+
+## Alternatives rejetées
+- Un fichier MP3 par chapitre : l'horizon demande un seul M4B à chapitres.
+
+## Questions ouvertes
+- aucune
+
+# T-010 — Protocole d'écoute et verdict
+
+## Récit
+En tant que moi, je veux le chapitre 1 en entier et 3 extraits tirés au hasard, puis enregistrer mon verdict, afin de juger seul le livre audio.
+
+## Critères
+- Étant donné le M4B produit, quand je lance `ecouter`, alors un fichier du chapitre 1 en entier et 3 extraits de 60 secondes tirés au hasard sont-ils produits, et la graine du tirage est-elle journalisée ?
+- Étant donné les extraits écoutés, quand je lance `verdict oui` ou `verdict non` avec ma décision de continuer ou d'arrêter, alors verdict.json contient-il ce verdict, la date et la décision ?
+- Étant donné un verdict avec la décision d'arrêter, quand je lance `verdict non` avec cette décision, alors verdict.json contient-il la date et le motif que je donne ?
+- Étant donné un dossier sans M4B, quand je lance `verdict`, alors l'outil refuse-t-il d'écrire un verdict ?
+- Étant donné le code de l'outil, quand on cherche ce qui écrit verdict.json, alors la seule source est-elle la commande `verdict` que je tape ?
+
+## Hors périmètre
+- Toute mesure automatique de la qualité qui produirait ou remplacerait le verdict.
+- Intégrer l'écoute à ma routine quotidienne (P-001/O-3).
+
+## Fichiers autorisés
+- outil/ecoute.py
+- outil/cli.py
+- outil/tests/test_ecoute.py
+
+## Dépendances
+- T-009 (M4B)
+
+## Alternatives rejetées
+- Écouter le livre entier avant le verdict : le contrat de l'horizon fixe chapitre 1 + 3 extraits.
+
+## Questions ouvertes
+- aucune
+
+# T-011 — Aucune phrase gardée sautée en silence
+
+## Récit
+En tant que moi, je veux que la synthèse rende compte de chaque phrase gardée, afin que tout le texte gardé soit lu, sans coupe.
+
+## Critères
+- Étant donné une phrase dont la synthèse échoue, quand `synthetiser` tourne, alors la phrase est-elle inscrite au journal au lieu d'être sautée ?
+- Étant donné un écart de 5 % ou plus entre les mots gardés et les mots synthétisés (un mot = une suite de caractères entre deux espaces, hors ponctuation seule ; mots synthétisés = mots des phrases dont la synthèse a réussi), quand la synthèse se termine, alors l'outil s'arrête-t-il avec le code 50 et un message en français qui nomme la cause ?
+- Étant donné une synthèse sans erreur, quand je lis le journal, alors le nombre de phrases synthétisées est-il égal au nombre de phrases gardées ?
+
+## Hors périmètre
+- Juger la tolérance de 95 % à l'écoute : c'est moi (R-01).
+- Produire la voix (T-008).
+
+## Fichiers autorisés
+- outil/synthese.py
+- outil/journal.py
+- outil/tests/test_journal.py
+
+## Dépendances
+- T-008 (la synthèse à compter)
+
+## Alternatives rejetées
+- Sauter les phrases en échec pour finir quand même : coupe silencieuse du texte (F-5).
+
+## Questions ouvertes
+- aucune
+
+# T-012 — Parcours de bout en bout sur un livre de ma liste
+
+## Récit
+En tant que moi, je veux dérouler tout le parcours sur un vrai livre libre de droits de ma liste, afin d'avoir le M4B à écouter avant le 2026-12-16.
+
+## Critères
+- Étant donné un livre libre de droits de ma liste et son PDF, quand je lance dans l'ordre `attester`, `extraire`, `filtrer`, `synthetiser`, `empaqueter` et `ecouter`, alors un M4B à chapitres et les fichiers d'écoute sont-ils produits sans code d'erreur ?
+- Étant donné un PDF scanné, quand je déroule le même parcours, alors s'arrête-t-il à `extraire` avec le code 20 ?
+- Étant donné le parcours déroulé, quand je lis le code de l'outil, alors l'interface est-elle une ligne de commande, sans endpoint HTTP ?
+
+## Hors périmètre
+- Écouter et donner le verdict : c'est moi (T-010).
+- Traiter un second livre (hors PG-001).
+
+## Fichiers autorisés
+- outil/cli.py
+- outil/tests/test_parcours.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-010 (écoute)
+- T-007 (relance)
+
+## Alternatives rejetées
+- Un tableau de bord graphique : le SRD fixe une ligne de commande (S-17).
+
+## Questions ouvertes
+- Quel livre de ma liste, et où est son PDF ? (seul l'utilisateur le sait)
+
+# T-013 — Filtre : notes, tableaux, figures, listes longues
+
+## Récit
+En tant que moi, je veux que les notes, tableaux, figures et listes longues soient retirés et notés avec leur page et leur règle, afin de n'entendre que le texte courant de l'auteur.
+
+## Critères
+- Étant donné un PDF de test qui contient une note, un tableau, une figure et une liste de plus de 5 éléments, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné une liste de 5 éléments ou moins, quand je lance `filtrer`, alors est-elle dans kept.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors le seuil d'une liste longue y est-il réglable, avec la valeur de départ 5, et une règle nommée pour la note, le tableau, la figure et la liste longue ?
+
+## Hors périmètre
+- Réécrire les renvois vers ces éléments (T-005).
+- Sections hors auteur (T-014).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-004 (même filtre, après son socle)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+# T-014 — Filtre : sections qui ne sont pas de l'auteur
+
+## Récit
+En tant que moi, je veux que la table des matières, l'index, la bibliographie, les mentions légales et la préface d'une autre personne soient retirés, et que la préface et la dédicace de l'auteur soient gardées, afin de n'entendre que les mots de l'auteur.
+
+## Critères
+- Étant donné un PDF de test qui contient une table des matières, un index, une bibliographie, une mention légale et une préface d'une autre personne désignée par son titre dans rules.yaml, quand je lance `filtrer`, alors chacun est-il dans removed.json avec sa page et sa règle, et absent de kept.json ?
+- Étant donné le même PDF, qui contient aussi une préface et une dédicace de l'auteur, quand je lance `filtrer`, alors sont-elles dans kept.json ?
+- Étant donné rules.yaml, quand je l'ouvre, alors porte-t-il une règle nommée pour chacune de ces cinq sections et la liste des titres de préfaces d'une autre personne ?
+
+## Hors périmètre
+- Détecter seul qui a écrit une préface : son titre est donné dans rules.yaml.
+- Réécrire les renvois (T-005).
+
+## Fichiers autorisés
+- outil/filtre.py
+- outil/rules.yaml
+- outil/tests/test_filtre.py
+- outil/tests/donnees/
+
+## Dépendances
+- T-013 (même filtre, après les éléments dans la page)
+
+## Alternatives rejetées
+- Un modèle de langue qui choisit les passages : non rejouable et peut résumer (horizon : « sans résumé ni coupe »).
+
+## Questions ouvertes
+- aucune
+
+Réponds UNIQUEMENT par un JSON :
+{"couverture_t004": {"complete": "oui|non", "perdus": [{"citation": "<extrait exact de T-004 avant>"}]},
+ "perimetre": [{"ticket": "T-xxx", "type": "agrandi|perdu", "texte": "<une phrase>", "citation": "<extrait exact>"}],
+ "reponses_srd": [{"reponse": "<début de la réponse>", "dans_srd": "oui|non", "citation": "<extrait exact du SRD ou vide>"}],
+ "criteres_sans_parent": [{"ticket": "T-xxx", "citation": "<extrait exact>", "raison": "<une phrase>"}],
+ "ordre": {"dependances_respectees": "oui|non", "remarques": [{"texte": "<une phrase>", "citation": "<extrait exact>"}]}}
+Listes vides si rien. Phrases courtes, en français.

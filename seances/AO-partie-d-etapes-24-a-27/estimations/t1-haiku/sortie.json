@@ -1,0 +1,351 @@
+{
+ "tickets": [
+  {
+   "id": "T-001",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quelles licences, en dehors du domaine public, comptent comme autorisant l'adaptation sans CC ND ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Quel est le format exact de licence.json (nom et format de chaque champ, format de la date) ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Comment l'id de livre.json est-il produit ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La liste des motifs admis doit être précise pour que la vérification soit fiable.",
+     "citation": "dont le motif est « domaine public » ou une licence qui autorise l'adaptation"
+    },
+    {
+     "texte": "Le contrôle des quatre champs doit couvrir les champs manquants.",
+     "citation": "ou dont un des quatre champs manque"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-002",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quel niveau de détail pour blocs.json (bloc, ligne ou span) et quels champs exacts ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Quel PDF à couche de texte utiliser pour les tests ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La qualité de l'extraction PyMuPDF peut limiter le filtre.",
+     "citation": "dépendance à la qualité de l'extraction PyMuPDF"
+    },
+    {
+     "texte": "Un PDF scanné doit être arrêté avant tout traitement, sans OCR.",
+     "citation": "« PDF sans couche de texte (scan), non traité, pas d'OCR »"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-003",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Les signets de premier niveau qui ne sont pas des chapitres (préface, index, bibliographie) sont-ils à exclure ou à compter ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Quel texte exact pour le message d'erreur 30 ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Les chapitres dépendent des signets, pas directement de la table imprimée.",
+     "citation": "selon les chapitres de premier niveau de la table des matières"
+    },
+    {
+     "texte": "Un écart entre signets et table imprimée n'apparaît qu'à l'écoute.",
+     "citation": "un écart entre les deux n'est vu à l'écoute que s'il touche le chapitre 1 ou les 3 extraits"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-004",
+   "taille": 5,
+   "questions": [
+    {
+     "texte": "Comment distinguer une préface de l'auteur d'une préface d'une autre personne ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Quel seuil définit une liste longue ?",
+     "bloquante": "oui"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Les marges répétées doivent être détectées bloc par bloc.",
+     "citation": "retire marges haut et bas (blocs répétés dans une bande de page)"
+    },
+    {
+     "texte": "Le filtre ne doit jamais raccourcir un passage gardé.",
+     "citation": "Le texte gardé n'est jamais résumé ni raccourci"
+    },
+    {
+     "texte": "Le PDF de test doit couvrir chaque catégorie de retrait.",
+     "citation": "un PDF de test qui contient une marge haute et une marge basse"
+    }
+   ],
+   "decoupage": [
+    {
+     "titre": "Filtre A : retraits structurels",
+     "criteres": "Critère 1 : chaque élément retiré (marges, numéros, notes, tableaux, figures, listes, table, index, bibliographie, mentions légales, préface d'une autre personne) est dans removed.json avec sa page et sa règle, et absent de kept.json."
+    },
+    {
+     "titre": "Filtre B : passages gardés et partition",
+     "criteres": "Critère 2 : titres, préface et dédicace de l'auteur, citations sont dans kept.json ; critère 3 : chaque bloc est dans kept.json ou removed.json, jamais dans les deux, texte identique à blocs.json."
+    },
+    {
+     "titre": "Filtre C : rules.yaml versionné",
+     "criteres": "Critère 4 : rules.yaml porte un numéro de version et une règle nommée pour chaque catégorie citée dans les critères 1 et 2."
+    }
+   ]
+  },
+  {
+   "id": "T-005",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Quelles variantes de renvois faut-il reconnaître en plus de tableau, figure et note ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Quel format exact des règles de remplacement dans rules.yaml ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Réécrire une phrase sans casser sa grammaire est délicat.",
+     "citation": "les réécrit par des règles de remplacement de rules.yaml"
+    },
+    {
+     "texte": "Un renvoi sans règle doit être inscrit, sinon il passe inaperçu.",
+     "citation": "« renvoi non réécrit »"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-006",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Comment la relance réécrit-elle removed.md si le fichier est en lecture seule ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Le refus de synthétiser sans removed.md doit-il porter un code d'erreur précis ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La lecture seule peut bloquer la relance qui régénère le fichier.",
+     "citation": "Le fichier est écrit puis marqué en lecture seule"
+    },
+    {
+     "texte": "La lecture seule est un attribut Windows à vérifier sur ma machine.",
+     "citation": "alors le système refuse-t-il l'écriture (fichier en lecture seule) ?"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-007",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Si verdict.json n'existe pas encore, la relance est-elle permise tant que le compteur est sous 3 ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Quel fuseau horaire pour comparer la date système au 2026-12-20 ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La relance dépend du journal de synthèse, qui n'existe pas encore.",
+     "citation": "T-011 (journal de la synthèse)"
+    },
+    {
+     "texte": "L'outil ne décide pas de l'arrêt, seul le PO le fait.",
+     "citation": "l'arrêt est alors ma décision"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-008",
+   "taille": 5,
+   "questions": [
+    {
+     "texte": "Quel modèle de voix française Piper, précisément (nom et version) ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Où est stocké le modèle de voix téléchargé ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La qualité de la voix ne se connaît qu'à l'écoute.",
+     "citation": "la qualité de la voix est inconnue avant l'écoute"
+    },
+    {
+     "texte": "Le temps de calcul reste inconnu tant qu'il n'est pas mesuré.",
+     "citation": "le temps de calcul n'est pas mesuré (inconnu)"
+    },
+    {
+     "texte": "Le modèle de voix doit être téléchargé une fois, avant le mode hors ligne.",
+     "citation": "hors ligne après installation de Python, PyMuPDF, ffmpeg et du modèle de voix"
+    }
+   ],
+   "decoupage": [
+    {
+     "titre": "Piper A : synthèse d'une phrase",
+     "criteres": "Critère 1 : une phrase de test est synthétisée par Piper avec une voix française, phrase par phrase."
+    },
+    {
+     "titre": "Piper B : fichier par chapitre et hors ligne",
+     "criteres": "Critère 1 : chaque chapitre de kept.json a son fichier audio ; critère 2 : la synthèse aboutit sans accès au réseau."
+    }
+   ]
+  },
+  {
+   "id": "T-009",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Quel débit AAC attendre pour le M4B ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Quel encodage pour le fichier de métadonnées, puisque les titres de chapitre ont des accents ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "La syntaxe des métadonnées de chapitre doit être testée avant usage.",
+     "citation": "la syntaxe des métadonnées de chapitre est à tester"
+    },
+    {
+     "texte": "Le lecteur de ma machine peut ne pas afficher les repères.",
+     "citation": "la compatibilité des repères avec mon lecteur reste à vérifier à l'écoute"
+    },
+    {
+     "texte": "ffmpeg doit être installé et disponible sur ma machine.",
+     "citation": "ffmpeg pour la concaténation"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-010",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quelle durée et quel point de départ pour chaque extrait tiré au hasard ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Le motif est-il requis quand je décide d'arrêter ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le verdict doit rester une décision humaine, sans mesure automatique.",
+     "citation": "Aucune mesure automatique ne produit ni ne remplace le verdict."
+    },
+    {
+     "texte": "Le motif d'arrêt n'apparaît pas dans le SRD, seulement dans le ticket.",
+     "citation": "alors verdict.json contient-il la date et le motif que je donne ?"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-011",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Comment compter un mot (séparateurs, ponctuation, nombres) pour le seuil de 5 % ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Quels échecs de synthèse Piper compte-t-on comme échec ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Une phrase en échec doit rester visible au journal.",
+     "citation": "Toute phrase dont la synthèse échoue est inscrite au journal au lieu d'être sautée en silence."
+    },
+    {
+     "texte": "Le fichier synthese.py est partagé avec T-008, donc les deux tickets se touchent.",
+     "citation": "outil/synthese.py"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-012",
+   "taille": 5,
+   "questions": [
+    {
+     "texte": "Quel livre de ma liste utiliser pour le parcours ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "La date du 2026-12-16 est-elle une cible interne ou une limite ferme ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le parcours doit finir avant la date cible du 2026-12-16.",
+     "citation": "avant le 2026-12-16"
+    },
+    {
+     "texte": "Le scan doit s'arrêter à extraire avec le code 20, sans erreur imprévue.",
+     "citation": "alors s'arrête-t-il à `extraire` avec le code 20 ?"
+    }
+   ],
+   "decoupage": [
+    {
+     "titre": "Parcours A : attester à empaqueter",
+     "criteres": "Critère 1 (partie attester à empaqueter) : un M4B à chapitres est produit sans code d'erreur sur un livre libre de ma liste."
+    },
+    {
+     "titre": "Parcours B : écouter, scan et CLI",
+     "criteres": "Critère 1 (partie ecouter) ; critère 2 : le scan s'arrête à extraire avec le code 20 ; critère 3 : l'interface est une ligne de commande sans endpoint HTTP."
+    }
+   ]
+  }
+ ]
+}

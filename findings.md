@@ -221,3 +221,12 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Régénérer tous les tickets avant un tour de convergence fait gonfler le diff (125 lignes, 0,36 $ au lieu d'environ 0,10 $). Modifier seulement les lignes visées.
 - Sous Windows, `core.autocrlf` change les octets, donc les empreintes du linéage : `.gitattributes` avec `* -text` dans le dépôt du projet.
 - Le budget du but (10 $, somme du registre) compte le coût de la méthode : 5,57 $ dépensés avant le moindre code de l'outil.
+
+### Séance AO (2026-12-10) : tour 1, partie D (étapes 24 à 27)
+- Un dépôt peut être sain sur le disque et cassé sur GitHub : git gardait les fins de ligne Unix, les empreintes du linéage lisent le disque (Windows). Seul un clone neuf l'a montré. Vérifier sur un clone neuf avant d'annoncer « c'est sur GitHub ».
+- Enchaîner des contrôles avec « ; » laisse passer un échec : le commit de l'étape 26 est parti sur un contrôle rouge. Utiliser « && ».
+- Un contrôle d'une autre étape trouve ce que le contrôle dédié rate : S-17 manquait au linéage depuis l'étape 16, c'est le contrôle des tickets (24) qui l'a vu.
+- Un cas piégé qui dépend d'un détail variable (le rang d'un ticket) casse dès que l'ordre change : piéger sur ce que la règle vise, pas sur un détail de l'exemple.
+- Une décision a parfois une seule source, l'utilisateur (quel livre, où est le PDF) : le mandat ne peut pas la prendre.
+- Avant d'accepter un fichier d'entrée, le confronter à l'horizon, pas seulement au SRD : la VO passait tous les contrôles techniques, mais l'horizon exige un livre déjà en français.
+- Annonce de coût des agents : 1,10 $ annoncés, 1,35 $ réels (+23 %).

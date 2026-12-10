@@ -1,0 +1,15 @@
+```json
+{"couverture_t004": {"complete": "non", "perdus": [{"citation": "alors porte-t-il un numéro de version et une règle nommée pour chaque catégorie citée dans les deux premiers critères ?"}]},
+ "perimetre": [],
+ "reponses_srd": [
+  {"reponse": "T-004, appel de note dans un bloc gardé : c'est un renvoi", "dans_srd": "non", "citation": "notes et appels de note"},
+  {"reponse": "T-005, renvoi non réécrit : la phrase reste dans kept.json", "dans_srd": "oui", "citation": "Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit »."},
+  {"reponse": "T-005, lien « tableau 3 » → bloc retiré", "dans_srd": "oui", "citation": "notes et appels de note, tableaux, figures"}
+ ],
+ "criteres_sans_parent": [
+  {"ticket": "T-004", "citation": "alors porte-t-il un numéro de version", "raison": "Ni S-5, ni S-6, ni une réponse du PO ne parlent d'un numéro de version pour rules.yaml (le parent est peut-être dans une ligne du SRD non donnée)."}
+ ],
+ "ordre": {"dependances_respectees": "oui", "remarques": []}}
+```
+
+Note sur le seul élément perdu en A : avant l'affinage, le critère sur rules.yaml couvrait aussi l'appel de note. Après l'affinage, aucun ticket ne demande d'ouvrir rules.yaml pour vérifier qu'il contient une règle nommée pour l'appel de note. Le critère de T-005 qui le mentionne (« avec sa page et sa règle ») ne vérifie que removed.json. C'est une perte partielle, mineure.

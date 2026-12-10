@@ -1,0 +1,27 @@
+```json
+{"couverture_t004": {"complete": "non", "perdus": [
+  {"citation": "un appel de note"},
+  {"citation": "une règle nommée pour chaque catégorie citée dans les deux premiers critères"}
+ ]},
+ "perimetre": [
+  {"ticket": "T-004", "type": "perdu", "texte": "Le SRD fait retirer les appels de note par le filtre. Après affinage, l'appel reste dans kept.json et n'est plus noté dans removed.json avec sa page et sa règle.", "citation": "retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note"},
+  {"ticket": "T-014", "type": "perdu", "texte": "La règle nommée pour la préface et la dédicace de l'auteur, exigée avant affinage, ne figure plus dans aucun critère.", "citation": "alors porte-t-il une règle nommée pour chacune de ces cinq sections"},
+  {"ticket": "T-010", "type": "agrandi", "texte": "Un motif d'arrêt est ajouté à verdict.json ; S-11 ne porte que le verdict, la date et la décision.", "citation": "alors verdict.json contient-il la date et le motif que je donne ?"},
+  {"ticket": "T-007", "type": "agrandi", "texte": "Un critère sur le journal de synthèse est ajouté à la relance ; S-8 ne parle pas de synthèse.", "citation": "alors le journal compte-t-il ce passage parmi les phrases synthétisées ?"},
+  {"ticket": "T-012", "type": "agrandi", "texte": "L'échéance du 2026-12-16 n'est portée ni par le SRD fourni (2026-12-20) ni par une réponse du PO.", "citation": "afin d'avoir le M4B à écouter avant le 2026-12-16"}
+ ],
+ "reponses_srd": [
+  {"reponse": "T-004, appel de note dans un bloc gardé : c'est un renvoi", "dans_srd": "non", "citation": "retire marges haut et bas (blocs répétés dans une bande de page), numéros de page, notes et appels de note"},
+  {"reponse": "T-005, renvoi non réécrit : la phrase reste dans kept.json", "dans_srd": "oui", "citation": "Tout renvoi repéré sans règle applicable est inscrit dans removed.json avec la mention « renvoi non réécrit »"},
+  {"reponse": "T-005, lien « tableau 3 » → bloc retiré", "dans_srd": "oui", "citation": "notes et appels de note, tableaux, figures"}
+ ],
+ "criteres_sans_parent": [
+  {"ticket": "T-010", "citation": "alors verdict.json contient-il la date et le motif que je donne ?", "raison": "Le « motif » n'est ni dans S-11 ni dans une réponse du PO."},
+  {"ticket": "T-007", "citation": "Étant donné une relance qui a rétabli un passage, quand je lance ensuite `synthetiser`, alors le journal compte-t-il ce passage parmi les phrases synthétisées ?", "raison": "S-8 ne porte pas la synthèse, et aucune réponse du PO ne l'ajoute à la relance."}
+ ],
+ "ordre": {"dependances_respectees": "oui", "remarques": [
+  {"texte": "T-005 (valeur 2, risque 2) passe avant T-008 (risque 5) à cause de la seule dépendance de T-006 envers T-005. Or S-7 exige seulement la liste avant la synthèse : T-006 pourrait partir de removed.json dès T-014, ce qui ferait monter T-006 et T-008.", "citation": "placé ici par la dépendance de T-006"},
+  {"texte": "La dépendance de T-007 envers T-011 vient du critère de journal sans parent ; sans ce critère, la relance pourrait être faite plus tôt.", "citation": "T-011 (journal de la synthèse)"},
+  {"texte": "La raison de rang de T-008 cite S-20, absent des lignes du SRD fournies : ce risque n'est pas vérifiable ici.", "citation": "plus gros risque (qualité de la voix, S-20)"}
+ ]}}
+```

@@ -1,0 +1,361 @@
+{
+ "tickets": [
+  {
+   "id": "T-001",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quelles valeurs exactes puis-je écrire dans « motif » ? Liste fermée (domaine public, CC0, CC BY, CC BY-SA…) ou texte libre ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Comment les autres commandes désignent-elles le dossier de travail, et où `attester` le crée-t-il ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "`etat` doit-il aussi sortir en code 10 sans licence.json ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Si `attester` est relancé, faut-il garder le licence.json déjà rempli ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Reconnaître en texte libre une licence qui autorise l'adaptation est ambigu.",
+     "citation": "ou une licence qui autorise l'adaptation"
+    },
+    {
+     "texte": "Le contrôle porte sur des commandes qui n'existent pas encore : il doit être central dans la ligne de commande.",
+     "citation": "quand je lance une commande autre que `attester` (S-17)"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-002",
+   "taille": 1,
+   "questions": [
+    {
+     "texte": "Un PDF mixte, avec quelques pages scannées, continue-t-il sans alerte ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Le livre réel a-t-il des colonnes ou une mise en page particulière ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "L'ordre de lecture et le découpage des blocs de PyMuPDF peuvent gêner les étapes suivantes.",
+     "citation": "dépendance à la qualité de l'extraction PyMuPDF"
+    },
+    {
+     "texte": "Un scan avec une couche OCR passe le contrôle et produit un texte de mauvaise qualité.",
+     "citation": "aucune page n'a de texte"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-003",
+   "taille": 1,
+   "questions": [
+    {
+     "texte": "Les signets de premier niveau comme « Index » ou « Bibliographie » comptent-ils comme chapitres ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Si un signet s'intitule déjà « Chapitre 1 : A », faut-il quand même ajouter le préfixe ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Où ranger le texte situé avant le premier signet ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Votre livre a-t-il des signets, et sont-ils au premier niveau (et non sous des « Parties ») ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Un livre sans signets bloque tout le parcours.",
+     "citation": "Si le PDF n'a pas de signets exploitables"
+    },
+    {
+     "texte": "Deux chapitres peuvent partager une page, et la page de début ne suffit alors pas à les séparer.",
+     "citation": "produit la liste ordonnée des chapitres avec la page de début"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-004",
+   "taille": 5,
+   "questions": [
+    {
+     "texte": "Un appel de note est à l'intérieur d'un bloc gardé : comment le retirer si le texte gardé doit rester identique à blocs.json ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Comment reconnaître la préface d'une autre personne : détection automatique, ou pages et titres indiqués dans rules.yaml ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "À partir de combien d'éléments une liste est-elle « longue » ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Puis-je avoir le PDF réel pour régler les règles ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Treize catégories à détecter par mise en page font beaucoup d'heuristiques.",
+     "citation": "un tableau, une figure, une liste longue, une table des matières, un index, une bibliographie"
+    },
+    {
+     "texte": "Retirer des blocs entiers ne permet pas d'ôter un élément fondu dans un paragraphe.",
+     "citation": "le filtre ne fait que retirer des blocs entiers ou réécrire les renvois"
+    },
+    {
+     "texte": "Des règles réussies sur un PDF de test fabriqué peuvent échouer sur le vrai livre.",
+     "citation": "Étant donné un PDF de test qui contient une marge haute et une marge basse"
+    }
+   ],
+   "decoupage": [
+    {
+     "titre": "Socle : rules.yaml versionné, partition gardé ou retiré par chapitre, marges et numéros de page",
+     "criteres": "Critère 3 ; critère 4 (version et règles de ce lot) ; critère 1 (marge haute, marge basse, numéro de page) ; critère 2 (titre de chapitre)"
+    },
+    {
+     "titre": "Éléments dans la page : notes, appels, tableaux, figures, listes longues",
+     "criteres": "Critère 1 (appel de note, note, tableau, figure, liste longue) ; critère 2 (citation dans le texte) ; critère 4 (règles de ce lot)"
+    },
+    {
+     "titre": "Sections liminaires et finales",
+     "criteres": "Critère 1 (table des matières, index, bibliographie, mention légale, préface d'une autre personne) ; critère 2 (préface et dédicace de l'auteur) ; critère 4 (règles de ce lot)"
+    }
+   ]
+  },
+  {
+   "id": "T-005",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Pour « comme le montre le tableau 3, », quelle phrase attendez-vous exactement après réécriture ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Un passage au « renvoi non réécrit » reste-t-il dans kept.json tout en figurant dans removed.json ?",
+     "bloquante": "oui"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Inscrire un passage gardé dans removed.json contredit la règle d'un seul statut par passage.",
+     "citation": "un Passage a exactement un statut, gardé ou retiré"
+    },
+    {
+     "texte": "Supprimer une formule peut casser la grammaire de la phrase, et les variantes sont sans fin.",
+     "citation": "« voir tableau N », « figure N », « (note N) » et variantes"
+    },
+    {
+     "texte": "Savoir si l'élément cité a été retiré exige de relier son numéro à un bloc retiré.",
+     "citation": "Renvois vers un élément gardé : laissés tels quels."
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-006",
+   "taille": 1,
+   "questions": [
+    {
+     "texte": "Un removed.md plus ancien que le dernier filtrage doit-il aussi bloquer la synthèse ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Sous Windows, il faut lever la lecture seule avant de régénérer le fichier lors d'une relance.",
+     "citation": "Le fichier est écrit puis marqué en lecture seule"
+    },
+    {
+     "texte": "Le critère de refus vise une commande de synthèse qui n'existe qu'au ticket T-008.",
+     "citation": "quand je lance `synthetiser`, alors l'outil refuse-t-il de démarrer la synthèse"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-007",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Une relance qui échoue (rules.yaml invalide, par exemple) compte-t-elle dans les 3 ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Relancer `filtrer` directement est-il permis sans incrémenter le compteur ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Après un verdict « oui », une relance au-delà de la 3e est-elle permise, alors que le compteur est borné à 3 ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le dernier critère dépend de T-008 et T-011, ce qui retarde le ticket et T-009 derrière lui.",
+     "citation": "alors le journal compte-t-il ce passage parmi les phrases synthétisées"
+    },
+    {
+     "texte": "Retirer une règle entière peut contredire l'exigence d'une règle par catégorie et rétablir d'autres passages.",
+     "citation": "quand je retire cette règle de rules.yaml et lance `relancer`"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-008",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quelle voix française de Piper voulez-vous, ou puis-je choisir ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Piper, le modèle de voix et ffmpeg sont-ils installés, et puis-je les télécharger sinon ?",
+     "bloquante": "oui"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "L'installation de Piper sous Windows peut prendre du temps.",
+     "citation": "moteur Piper avec une voix française"
+    },
+    {
+     "texte": "La durée de synthèse d'un livre entier est inconnue et pèse sur l'échéance.",
+     "citation": "le temps de calcul n'est pas mesuré (inconnu)"
+    },
+    {
+     "texte": "Le découpage en phrases françaises peut se tromper sur les abréviations et les chiffres romains.",
+     "citation": "Découpe le texte gardé en phrases"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-009",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quel lecteur audio utiliserez-vous ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Les métadonnées de chapitre de ffmpeg (horodatages, caractères spéciaux, accents) demandent des essais.",
+     "citation": "la syntaxe des métadonnées de chapitre est à tester"
+    },
+    {
+     "texte": "La dépendance à T-007 pour un simple fichier partagé peut retarder l'empaquetage.",
+     "citation": "T-007 (même fichier outil/cli.py : à modifier après la relance)"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-010",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "Quelle durée pour chacun des 3 extraits ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Les extraits doivent-ils exclure le chapitre 1 et ne pas se chevaucher ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Comment saisir la décision et le motif : options, ou questions interactives ? Le motif est-il obligatoire ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le motif d'arrêt n'apparaît ni dans S-11 ni dans l'entité Verdict, d'où un format à préciser.",
+     "citation": "alors verdict.json contient-il la date et le motif que je donne"
+    },
+    {
+     "texte": "La longueur des extraits n'est pas définie.",
+     "citation": "3 extraits tirés au hasard"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-011",
+   "taille": 2,
+   "questions": [
+    {
+     "texte": "En cas d'échec sous 5 %, la synthèse se termine-t-elle avec succès alors que des phrases manquent ?",
+     "bloquante": "non"
+    },
+    {
+     "texte": "Puis-je toucher à cli.py ou erreurs.py, absents des fichiers autorisés, si le code 50 l'exige ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Un écart toléré de moins de 5 % semble s'opposer à la contrainte d'égalité des phrases.",
+     "citation": "le nombre de phrases synthétisées égale le nombre de phrases gardées"
+    },
+    {
+     "texte": "Piper peut produire un audio vide ou tronqué sans erreur, que le compte de mots ne verra pas.",
+     "citation": "Toute phrase dont la synthèse échoue est inscrite au journal"
+    }
+   ],
+   "decoupage": []
+  },
+  {
+   "id": "T-012",
+   "taille": 3,
+   "questions": [
+    {
+     "texte": "Quel livre, et où est son PDF ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Si le vrai livre révèle un défaut dans un module, puis-je le corriger ici malgré les fichiers autorisés ?",
+     "bloquante": "oui"
+    },
+    {
+     "texte": "Les relances faites pendant cet essai comptent-elles dans vos 3 ?",
+     "bloquante": "non"
+    }
+   ],
+   "risques": [
+    {
+     "texte": "Le premier vrai livre arrive à la fin et peut révéler des défauts de signets ou de filtre.",
+     "citation": "dérouler tout le parcours sur un vrai livre libre de droits de ma liste"
+    },
+    {
+     "texte": "Il reste 6 jours au 10 décembre pour douze tickets en chaîne.",
+     "citation": "afin d'avoir le M4B à écouter avant le 2026-12-16"
+    },
+    {
+     "texte": "Les corrections nécessaires sortent des deux seuls fichiers autorisés.",
+     "citation": "outil/tests/test_parcours.py"
+    }
+   ],
+   "decoupage": []
+  }
+ ]
+}
