@@ -45,3 +45,4 @@ date,seance,phase,cost_usd,api_min,wall_min_raw,ctx_pct,ctx_tokens_k,lines_add,l
 2026-12-10,AP,prompt-engineering,3.72,11,163,74,148,801,21,0,3,1,1,0,avant_queue,,,,74,,
 2026-12-10,AQ,prompt-engineering,2.89,8,65,68,136,443,1,0,4,3,3,0,avant_queue,,,,68,,
 2026-12-10,AR,prompt-engineering,4.95,14,36,94,189,799,0,0,3,6,6,0,avant_queue,,,,94,,
+2026-12-11,AS,prompt-engineering,1.82,2,72,49,97,52,0,0,0,2,2,0,avant_queue,,"laptop, branche flix-bus ; ligne écrite à la main (CLAUDE.local.md absent) ; heuristiques non évaluées",,49,,

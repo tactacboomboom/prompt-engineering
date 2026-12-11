@@ -249,3 +249,10 @@ Contrôle partiel sur la doc officielle : revérifier avant usage.
 - Séance AR : un agent `claude -p` sans `--permission-mode acceptEdits` ne peut rien écrire (refus silencieux, coût payé). Le contenu refusé reste lisible dans `permission_denials` du JSON de sortie.
 - Séance AR : un contrôle peut lui-même créer une exigence (CO-1 « mot pour mot », SE-5 qui acceptait tout mot « consigne ») : relire chaque règle du script contre le contrat avant de la croire.
 - Séance AR : une séance `claude -p` « isolée » reçoit quand même l'e-mail et le prénom du compte, l'état git avec les messages de commit, et la consigne de mémoire. La déclaration de contamination l'a montré ; dépôt public = retirer le prénom avant le commit.
+
+### Séance AS (2026-12-11) : préparer une décomposition sur le laptop
+- Le vault est hors git et hors Drive : en déplacement, tout ce qui en dépend est injoignable (décompositions, concepts, sources). Avant un départ, copier le vault sur un support privé accessible.
+- Une décomposition contient les mots de la conversation : elle ne va jamais sur la branche d'un dépôt public, même provisoire. Travailler dans un dossier privé synchronisé, et ne commiter que contrat, bilan, findings, ledger.
+- Un fichier vidé par couper-coller sur le Drive se retrouve par l'historique des versions (clic droit dans la liste des fichiers, « Gérer les versions »). Le connecteur Drive liste les versions mais ne les télécharge pas : c'est à l'utilisateur de le faire.
+- Chemin d'un menu donné de mémoire, faux (la visionneuse n'a pas ce menu) : dire « de mémoire » et donner le chemin le plus sûr d'abord.
+- « C'est bon » de l'utilisateur pris deux fois pour « le fichier est déposé » : vérifier le dossier avant de continuer, et ne poser que la question du fichier manquant.
